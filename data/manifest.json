@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T12:06:05.347934+00:00",
+  "generatedAt": "2026-11-29T20:39:29.233298+00:00",
   "feeds": {
     "gdacs7d": {
       "source": "gdacs",
       "file": "gdacs7d.xml",
-      "checkedAt": "2026-11-29T12:06:05.347934+00:00",
-      "lastSuccessAt": "2026-11-29T12:06:05.347934+00:00",
-      "count": 294,
-      "sha256": "da937b12dd7afdab30f5d70205ad8afa423671bb118229133093e003ae0ad76d",
+      "checkedAt": "2026-11-29T20:39:29.233298+00:00",
+      "lastSuccessAt": "2026-11-29T20:39:29.233298+00:00",
+      "count": 306,
+      "sha256": "d9d83913fe7b5609fb23ba67f764b3c6205138b6a8f5609f33fbe35b3aaa12fa",
       "available": true,
       "status": "ok",
       "error": null
@@ -16,10 +16,10 @@
     "gdacsEq3m": {
       "source": "gdacs",
       "file": "gdacsEq3m.xml",
-      "checkedAt": "2026-11-29T12:06:05.347934+00:00",
-      "lastSuccessAt": "2026-11-29T12:06:05.347934+00:00",
+      "checkedAt": "2026-11-29T20:39:29.233298+00:00",
+      "lastSuccessAt": "2026-11-29T20:39:29.233298+00:00",
       "count": 3,
-      "sha256": "8fe9be894eb45ddeda52319fd5bed97e238effe72f36b61c1786ca3bb17554f9",
+      "sha256": "ca2a191b4354baf43e4eb4a3f92bce2953df4b3723e6f4b22218f1401a4c8c67",
       "available": true,
       "status": "ok",
       "error": null
@@ -27,10 +27,10 @@
     "gdacsTc3m": {
       "source": "gdacs",
       "file": "gdacsTc3m.xml",
-      "checkedAt": "2026-11-29T12:06:05.347934+00:00",
-      "lastSuccessAt": "2026-11-29T12:06:05.347934+00:00",
+      "checkedAt": "2026-11-29T20:39:29.233298+00:00",
+      "lastSuccessAt": "2026-11-29T20:39:29.233298+00:00",
       "count": 42,
-      "sha256": "3e117bf6057ca35ab1ef77201e6215faf2afc05150ad9b64e6668a1682b7d4b9",
+      "sha256": "0d79fb9e560b1b8d1ded72d29b6d992b3829ae335b78b5bf290ac96ed961413f",
       "available": true,
       "status": "ok",
       "error": null
@@ -38,10 +38,10 @@
     "gdacsFl3m": {
       "source": "gdacs",
       "file": "gdacsFl3m.xml",
-      "checkedAt": "2026-11-29T12:06:05.347934+00:00",
-      "lastSuccessAt": "2026-11-29T12:06:05.347934+00:00",
+      "checkedAt": "2026-11-29T20:39:29.233298+00:00",
+      "lastSuccessAt": "2026-11-29T20:39:29.233298+00:00",
       "count": 184,
-      "sha256": "b80e3127436e5a437e6856ef1027b297cbe8aa3522a20347d09866f49fd2214c",
+      "sha256": "53fd4957173331ccc000aa26e6b6b2f062f75b5be37121170354cbc2bf7dca0a",
       "available": true,
       "status": "ok",
       "error": null
@@ -49,10 +49,10 @@
     "ercc": {
       "source": "ercc",
       "file": "ercc.xml",
-      "checkedAt": "2026-11-29T12:06:05.347934+00:00",
-      "lastSuccessAt": "2026-11-29T12:06:05.347934+00:00",
+      "checkedAt": "2026-11-29T20:39:29.233298+00:00",
+      "lastSuccessAt": "2026-11-29T20:39:29.233298+00:00",
       "count": 10,
-      "sha256": "372ff4081fbe536fa087f2be06a0e62e76f817107c62d77536dffed173135c46",
+      "sha256": "3f32c04da52d4e4de06663f11af990cd1b0d1c065cfddb38397ec4eb05b0bce8",
       "available": true,
       "status": "ok",
       "error": null
@@ -60,10 +60,10 @@
     "usgs": {
       "source": "usgs",
       "file": "usgs.xml",
-      "checkedAt": "2026-11-29T12:06:05.347934+00:00",
-      "lastSuccessAt": "2026-11-29T12:06:05.347934+00:00",
-      "count": 474,
-      "sha256": "8489ba87b41121364cd5d8bd3c2329d3de879f3ca5a117020493f1d5a8052fa6",
+      "checkedAt": "2026-11-29T20:39:29.233298+00:00",
+      "lastSuccessAt": "2026-11-29T20:39:29.233298+00:00",
+      "count": 471,
+      "sha256": "a781bddd6d3aade79cb5965634bc6d9ef6c5b19a1d67781c9f005b22cea0ba45",
       "available": true,
       "status": "ok",
       "error": null
@@ -71,8 +71,8 @@
     "reliefweb": {
       "source": "reliefweb",
       "file": "reliefweb.json",
-      "checkedAt": "2026-11-29T12:06:05.347934+00:00",
-      "lastSuccessAt": "2026-11-29T12:06:05.347934+00:00",
+      "checkedAt": "2026-11-29T20:39:29.233298+00:00",
+      "lastSuccessAt": "2026-11-29T20:39:29.233298+00:00",
       "count": 150,
       "sha256": "e2f9adf2733476cc5333a10f6a03691aec7f325e70ee03721541118f27dc8358",
       "available": true,
