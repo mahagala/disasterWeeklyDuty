@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T19:57:10.208952+00:00",
+  "generatedAt": "2026-12-02T16:14:11.230289+00:00",
   "feeds": {
     "gdacs7d": {
       "source": "gdacs",
       "file": "gdacs7d.xml",
-      "checkedAt": "2026-12-01T19:57:10.208952+00:00",
-      "lastSuccessAt": "2026-12-01T19:57:10.208952+00:00",
-      "count": 320,
-      "sha256": "f6d09a0e1cd82f655e98b2a817c56d49eae4ac493739e6f44fc14e8bfc2c8574",
+      "checkedAt": "2026-12-02T16:14:11.230289+00:00",
+      "lastSuccessAt": "2026-12-02T16:14:11.230289+00:00",
+      "count": 331,
+      "sha256": "14dd9688c5e9b0b76329e1b72996c706ed4177d11f578556b2abd08a33d72df9",
       "available": true,
       "status": "ok",
       "error": null
@@ -16,10 +16,10 @@
     "gdacsEq3m": {
       "source": "gdacs",
       "file": "gdacsEq3m.xml",
-      "checkedAt": "2026-12-01T19:57:10.208952+00:00",
-      "lastSuccessAt": "2026-12-01T19:57:10.208952+00:00",
+      "checkedAt": "2026-12-02T16:14:11.230289+00:00",
+      "lastSuccessAt": "2026-12-02T16:14:11.230289+00:00",
       "count": 3,
-      "sha256": "8848329cbdf0e03313d27e953abed180662854158d2e780583188a4ce238fe9b",
+      "sha256": "8a313b8bdc68f85c9c852d2737a76d235f659e89ab984b7b9a8cb173b1ed0746",
       "available": true,
       "status": "ok",
       "error": null
@@ -27,10 +27,10 @@
     "gdacsTc3m": {
       "source": "gdacs",
       "file": "gdacsTc3m.xml",
-      "checkedAt": "2026-12-01T19:57:10.208952+00:00",
-      "lastSuccessAt": "2026-12-01T19:57:10.208952+00:00",
+      "checkedAt": "2026-12-02T16:14:11.230289+00:00",
+      "lastSuccessAt": "2026-12-02T16:14:11.230289+00:00",
       "count": 40,
-      "sha256": "a48d5136dce913fadb0f284e8f9accfc5aaaf972ac61275cc285ef0d4f19be58",
+      "sha256": "39d33ab8cc2d1affa5608676610b4dd482dbfd0dc52b8a72b220a5bd66343b65",
       "available": true,
       "status": "ok",
       "error": null
@@ -38,10 +38,10 @@
     "gdacsFl3m": {
       "source": "gdacs",
       "file": "gdacsFl3m.xml",
-      "checkedAt": "2026-12-01T19:57:10.208952+00:00",
-      "lastSuccessAt": "2026-12-01T19:57:10.208952+00:00",
-      "count": 181,
-      "sha256": "0aeec9778f24cafdc73aa5290664b4570ee81cd2facacf519dd8a22835d4c366",
+      "checkedAt": "2026-12-02T16:14:11.230289+00:00",
+      "lastSuccessAt": "2026-12-02T16:14:11.230289+00:00",
+      "count": 182,
+      "sha256": "2d6dd1e828a08d0c6ab60adca6066add502e8d974a58640ae7682d432434fabd",
       "available": true,
       "status": "ok",
       "error": null
@@ -49,21 +49,21 @@
     "ercc": {
       "source": "ercc",
       "file": "ercc.xml",
-      "checkedAt": "2026-12-01T19:57:10.208952+00:00",
+      "checkedAt": "2026-12-02T16:14:11.230289+00:00",
       "lastSuccessAt": "2026-12-01T19:57:10.208952+00:00",
       "count": 10,
       "sha256": "5e6c462732074b6e3f20eaa55a31c94bd45247ea31d29108716dd9c10383c766",
       "available": true,
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "連線失敗或逾時，已嘗試三次"
     },
     "usgs": {
       "source": "usgs",
       "file": "usgs.xml",
-      "checkedAt": "2026-12-01T19:57:10.208952+00:00",
-      "lastSuccessAt": "2026-12-01T19:57:10.208952+00:00",
+      "checkedAt": "2026-12-02T16:14:11.230289+00:00",
+      "lastSuccessAt": "2026-12-02T16:14:11.230289+00:00",
       "count": 478,
-      "sha256": "63fe1e1e136aba93873c8ff4b079cad76c76fe3a25a6f2013c1758fee3a0421b",
+      "sha256": "b9556223fa2f292367fe857574912fbbaee41d79f9ef7ce4df67855f50a90b0a",
       "available": true,
       "status": "ok",
       "error": null
@@ -71,10 +71,10 @@
     "reliefweb": {
       "source": "reliefweb",
       "file": "reliefweb.json",
-      "checkedAt": "2026-12-01T19:57:10.208952+00:00",
-      "lastSuccessAt": "2026-12-01T19:57:10.208952+00:00",
+      "checkedAt": "2026-12-02T16:14:11.230289+00:00",
+      "lastSuccessAt": "2026-12-02T16:14:11.230289+00:00",
       "count": 150,
-      "sha256": "58e087ae6b1bd0be709a06288e2824e7860eaa9a23830345f8ad269ed11b81fd",
+      "sha256": "48c972b66972b07de4d53f0884ce10d109353ef1b416c5f6a055ab653b23c713",
       "available": true,
       "status": "ok",
       "error": null
