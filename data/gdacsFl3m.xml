@@ -7,10 +7,10 @@
     <description>Near real-time notification about natural disaster with a potential humanitarian impact</description>
     <managingEditor>stefano.paris@ext.ec.europa.eu</managingEditor>
     <!--Records number 180-->
-    <!--Start 12/6/2026 1:57:14 AM-->
-    <!--=Start 12/6/2026 1:57:14 AM-->
+    <!--Start 12/6/2026 9:57:19 AM-->
+    <!--=Start 12/6/2026 9:57:19 AM-->
     <webMaster>stefano.paris@ext.ec.europa.eu</webMaster>
-    <pubDate>Sun, 06 Dec 2026 00:57:14 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 08:57:19 GMT</pubDate>
     <atom:link href="http://www.gdacs.org/xml/rss_fl_3m.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Green flood alert in Indonesia</title>
@@ -59,6 +59,60 @@
       <gdacs:gtslink />
       <gdacs:resources>
         <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/FL/1104310/rss_1104310.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Green flood alert in United States</title>
+      <description>On 17/11/2026, a flood started in United States, lasting until 04/12/2026 (last update). The flood caused 0 deaths and 56 displaced .</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2026_1104290.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104290</link>
+      <pubDate>Fri, 20 Nov 2026 09:07:26 GMT</pubDate>
+      <gdacs:dateadded>Fri, 20 Nov 2026 09:07:26 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Sun, 06 Dec 2026 08:13:58 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Tue, 17 Nov 2026 01:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Sun, 06 Dec 2026 01:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>3</gdacs:durationinweek>
+      <gdacs:year>2026</gdacs:year>
+      <dc:subject>FL1</dc:subject>
+      <guid isPermaLink="false">FL1104290</guid>
+      <geo:Point>
+        <geo:lat>33.7544657</geo:lat>
+        <geo:long>-84.3898151</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-88.3898151 -80.3898151 29.7544657 37.7544657</gdacs:bbox>
+      <georss:point>33.7544657 -84.3898151</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/FL/1104290/cap_1104290.xml</gdacs:cap>
+      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/FL.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>FL</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1104290</gdacs:eventid>
+      <gdacs:episodeid>8</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="" value="0">Magnitude 0 </gdacs:severity>
+      <gdacs:population unit="Population Affected" value="0">0 deaths </gdacs:population>
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>USA</gdacs:iso3>
+      <gdacs:country>United States</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/FL/1104290/rss_1104290.xml" type="rss">
           <gdacs:title>Event in rss format</gdacs:title>
           <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
           <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
@@ -121,60 +175,6 @@
       </gdacs:resources>
     </item>
     <item>
-      <title>Green flood alert in United States</title>
-      <description>On 17/11/2026, a flood started in United States, lasting until 04/12/2026 (last update). The flood caused 0 deaths and 56 displaced .</description>
-      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2026_1104290.png" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104290</link>
-      <pubDate>Fri, 20 Nov 2026 09:07:26 GMT</pubDate>
-      <gdacs:dateadded>Fri, 20 Nov 2026 09:07:26 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 04 Dec 2026 08:18:41 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
-      <gdacs:fromdate>Tue, 17 Nov 2026 01:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 04 Dec 2026 01:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>FL1</dc:subject>
-      <guid isPermaLink="false">FL1104290</guid>
-      <geo:Point>
-        <geo:lat>33.8333333</geo:lat>
-        <geo:long>-111.950833</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-115.950833 -107.950833 29.8333333 37.8333333</gdacs:bbox>
-      <georss:point>33.8333333 -111.950833</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/FL/1104290/cap_1104290.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/FL.png</gdacs:icon>
-      <gdacs:version>1</gdacs:version>
-      <gdacs:eventtype>FL</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1104290</gdacs:eventid>
-      <gdacs:episodeid>7</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="" value="0">Magnitude 0 </gdacs:severity>
-      <gdacs:population unit="Population Affected" value="0">0 deaths </gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>USA</gdacs:iso3>
-      <gdacs:country>United States</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/FL/1104290/rss_1104290.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
       <title>Green flood alert in Indonesia</title>
       <description>On 24/10/2026, a flood started in Indonesia, lasting until 04/12/2026 (last update). The flood caused 5 deaths and 7238 displaced .</description>
       <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2026_1104253.png" />
@@ -182,7 +182,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104253</link>
       <pubDate>Thu, 29 Oct 2026 09:29:04 GMT</pubDate>
       <gdacs:dateadded>Thu, 29 Oct 2026 09:29:04 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 05 Dec 2026 08:24:56 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Sun, 06 Dec 2026 08:13:16 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 24 Oct 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Fri, 04 Dec 2026 01:00:00 GMT</gdacs:todate>
@@ -191,12 +191,12 @@
       <dc:subject>FL1</dc:subject>
       <guid isPermaLink="false">FL1104253</guid>
       <geo:Point>
-        <geo:lat>0.4830189</geo:lat>
-        <geo:long>121.2213007</geo:long>
+        <geo:lat>-2.2332881</geo:lat>
+        <geo:long>113.9089617</geo:long>
       </geo:Point>
       <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>117.2213007 125.2213007 -3.5169811 4.4830189</gdacs:bbox>
-      <georss:point>0.4830189 121.2213007</georss:point>
+      <gdacs:bbox>109.9089617 117.9089617 -6.2332881 1.7667119</gdacs:bbox>
+      <georss:point>-2.2332881 113.9089617</georss:point>
       <gdacs:cap>https://www.gdacs.org/contentdata/resources/FL/1104253/cap_1104253.xml</gdacs:cap>
       <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/FL.png</gdacs:icon>
       <gdacs:version>1</gdacs:version>
@@ -207,7 +207,7 @@
       <gdacs:episodealertscore>1</gdacs:episodealertscore>
       <gdacs:eventname />
       <gdacs:eventid>1104253</gdacs:eventid>
-      <gdacs:episodeid>92</gdacs:episodeid>
+      <gdacs:episodeid>93</gdacs:episodeid>
       <gdacs:calculationtype />
       <gdacs:severity unit="" value="0">Magnitude 0 </gdacs:severity>
       <gdacs:population unit="Population Affected" value="0">0 deaths </gdacs:population>
@@ -290,7 +290,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104311</link>
       <pubDate>Wed, 02 Dec 2026 08:19:22 GMT</pubDate>
       <gdacs:dateadded>Wed, 02 Dec 2026 08:19:22 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 05 Dec 2026 23:32:58 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Sun, 06 Dec 2026 08:13:42 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 27 Nov 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 03 Dec 2026 01:00:00 GMT</gdacs:todate>
@@ -399,7 +399,7 @@
       <pubDate>Thu, 29 Oct 2026 09:44:53 GMT</pubDate>
       <gdacs:dateadded>Thu, 29 Oct 2026 09:44:53 GMT</gdacs:dateadded>
       <gdacs:datemodified>Wed, 02 Dec 2026 07:31:22 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 26 Oct 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Wed, 02 Dec 2026 01:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>5</gdacs:durationinweek>
@@ -453,7 +453,7 @@
       <pubDate>Fri, 04 Dec 2026 08:17:46 GMT</pubDate>
       <gdacs:dateadded>Fri, 04 Dec 2026 08:17:46 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 04 Dec 2026 08:17:39 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 30 Nov 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Wed, 02 Dec 2026 01:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -614,7 +614,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104239</link>
       <pubDate>Mon, 19 Oct 2026 06:44:13 GMT</pubDate>
       <gdacs:dateadded>Mon, 19 Oct 2026 06:44:13 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 05 Dec 2026 23:29:14 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Sun, 06 Dec 2026 08:11:45 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 15 Oct 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 01 Dec 2026 01:00:00 GMT</gdacs:todate>
@@ -776,7 +776,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104216</link>
       <pubDate>Fri, 09 Oct 2026 06:06:33 GMT</pubDate>
       <gdacs:dateadded>Fri, 09 Oct 2026 06:06:33 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 05 Dec 2026 23:28:13 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Sun, 06 Dec 2026 08:10:05 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 01 Oct 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 30 Nov 2026 01:00:00 GMT</gdacs:todate>
@@ -1154,7 +1154,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104167</link>
       <pubDate>Thu, 17 Sep 2026 10:54:34 GMT</pubDate>
       <gdacs:dateadded>Thu, 17 Sep 2026 10:54:34 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 05 Dec 2026 23:11:40 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Sun, 06 Dec 2026 06:57:56 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 15 Sep 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Fri, 27 Nov 2026 01:00:00 GMT</gdacs:todate>
@@ -2072,7 +2072,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104271</link>
       <pubDate>Mon, 09 Nov 2026 07:36:30 GMT</pubDate>
       <gdacs:dateadded>Mon, 09 Nov 2026 07:36:30 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 05 Dec 2026 23:16:02 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Sun, 06 Dec 2026 07:58:37 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 06 Nov 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sat, 14 Nov 2026 01:00:00 GMT</gdacs:todate>
@@ -2882,7 +2882,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1103888</link>
       <pubDate>Thu, 21 May 2026 06:15:32 GMT</pubDate>
       <gdacs:dateadded>Thu, 21 May 2026 06:15:32 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 05 Dec 2026 23:05:21 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Sun, 06 Dec 2026 06:43:53 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 19 May 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Fri, 06 Nov 2026 01:00:00 GMT</gdacs:todate>
@@ -9733,4 +9733,4 @@
       </gdacs:resources>
     </item>
   </channel>
-</rss><!--End 12/6/2026 1:58:03 AM-->
+</rss><!--End 12/6/2026 9:58:08 AM-->
