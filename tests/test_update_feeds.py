@@ -43,6 +43,28 @@ class FeedTests(unittest.TestCase):
             self.assertEqual(result['status'], 'error')
             self.assertFalse(result['available'])
 
+    def test_copernicus_json_is_independent_and_retains_last_good_snapshot(self):
+        record = {'code': 'EMSR939', 'name': 'Flood in Ecuador',
+                  'activationTime': '2026-12-07T14:15:00', 'n_products': 0}
+        body = json.dumps({'results': [record]}).encode()
+        for invalid in (b'{"results":[]}', b'{"error":"unavailable"}',
+                        json.dumps({'results': [dict(record, activationTime='not a date')]}).encode()):
+            with self.assertRaises(ValueError):
+                feeds.validate(invalid, 'copernicus')
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder)
+            with patch.object(feeds, 'download', return_value=body):
+                _, good = feeds.update_one('copernicus', 'copernicus', 'https://example.org', directory, {}, 'first')
+            self.assertEqual(good['status'], 'ok')
+            self.assertEqual(good['count'], 1)
+            self.assertEqual(good['file'], 'copernicus.json')
+            with patch.object(feeds, 'download', return_value=b'{"results":[]}'):
+                _, stale = feeds.update_one('copernicus', 'copernicus', 'https://example.org',
+                                            directory, {'copernicus': good}, 'later')
+            self.assertEqual(stale['status'], 'stale')
+            self.assertEqual(stale['lastSuccessAt'], 'first')
+            self.assertEqual((directory / 'copernicus.json').read_bytes(), body)
+
     def test_reliefweb_unconfigured_never_requests(self):
         with tempfile.TemporaryDirectory() as folder, patch.object(feeds, 'download') as download:
             _, result = feeds.update_one('reliefweb', 'reliefweb', 'https://example.org', Path(folder), {}, 'now')

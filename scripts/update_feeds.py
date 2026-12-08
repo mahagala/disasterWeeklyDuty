@@ -6,6 +6,7 @@ from email.utils import parsedate_to_datetime
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import time
 import urllib.error
@@ -20,6 +21,7 @@ FEEDS = {
     'gdacsTc3m': ('gdacs', 'https://www.gdacs.org/xml/rss_tc_3m.xml'),
     'gdacsFl3m': ('gdacs', 'https://www.gdacs.org/xml/rss_fl_3m.xml'),
     'ercc': ('ercc', 'https://erccportal.jrc.ec.europa.eu/API/ERCC/Maps/GetLatestDailyMapRss'),
+    'copernicus': ('copernicus', 'https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations-info/?limit=50'),
     'usgs': ('usgs', 'https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.atom'),
     'reliefweb': ('reliefweb', 'https://api.reliefweb.int/v2/reports'),
 }
@@ -45,6 +47,24 @@ def sanitize(body, source):
 
 
 def validate(body, source):
+    if source == 'copernicus':
+        document = json.loads(body)
+        records = document.get('results') if isinstance(document, dict) else None
+        if not isinstance(records, list) or not records:
+            raise ValueError('Copernicus 未回傳有效製圖任務清單')
+        seen = set()
+        for record in records:
+            code = record.get('code', '') if isinstance(record, dict) else ''
+            if (not isinstance(code, str) or not re.fullmatch(r'EMSR[0-9]+', code)
+                    or code in seen or not isinstance(record.get('name'), str)
+                    or not record['name'].strip()):
+                raise ValueError('Copernicus 製圖任務缺少有效編號或名稱')
+            seen.add(code)
+            date = record.get('activationTime')
+            if not isinstance(date, str) or 'T' not in date:
+                raise ValueError('Copernicus 製圖任務缺少有效啟動時間')
+            datetime.fromisoformat(date.replace('Z', '+00:00'))
+        return len(records)
     if source == 'reliefweb':
         document = json.loads(body)
         records = document.get('data')
@@ -99,7 +119,7 @@ def download(url):
 
 def update_one(key, source, url, directory, previous, now, appname=''):
     old = previous.get(key, {})
-    filename = key + ('.json' if source == 'reliefweb' else '.xml')
+    filename = key + ('.json' if source in ('reliefweb', 'copernicus') else '.xml')
     path = directory / filename
     result = dict(source=source, file=filename, checkedAt=now,
                   lastSuccessAt=old.get('lastSuccessAt'), count=old.get('count', 0),
@@ -144,7 +164,7 @@ def main():
     manifest_path = directory / 'manifest.json'
     previous = json.loads(manifest_path.read_text())['feeds'] if manifest_path.exists() else {}
     now = datetime.now(timezone.utc).isoformat()
-    with concurrent.futures.ThreadPoolExecutor(max_workers=7) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=len(FEEDS)) as pool:
         futures = [pool.submit(update_one, key, source, url, directory, previous, now,
                                os.environ.get('RELIEFWEB_APPNAME', '').strip())
                    for key, (source, url) in FEEDS.items()]
