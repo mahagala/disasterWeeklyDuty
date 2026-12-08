@@ -196,7 +196,14 @@ body {
 
 .source-statuses {
   display: flex;
-  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px 12px;
+}
+
+#ercc-stale-label {
+  color: #fbbf24;
+  font-size: 0.9em;
 }
 
 .status-indicator {

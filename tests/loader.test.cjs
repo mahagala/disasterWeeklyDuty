@@ -20,17 +20,19 @@ function environment() {
     manifest.feeds[key] = {source:key,file:key+'.xml',status:'ok',available:true,lastSuccessAt:new Date().toISOString()};
   }
   manifest.feeds.reliefweb = {source:'reliefweb',status:'unconfigured',available:false};
+  const activation = { code:'EMSR939', name:'Flood in Ecuador', activationTime:'2026-12-07T14:15:00',
+    countries:['Ecuador'], category:'Flood', centroid:'POINT (-80.408174 -0.585691)', n_products:0 };
   const requests=[];
   const context = vm.createContext({document:{addEventListener(){},getElementById:get,createElement:element}, console, setTimeout,clearTimeout,AbortController,TextDecoder,TextEncoder,crypto:webcrypto,location:{protocol:'http:'},
     fetch:async url=>{
       requests.push(url);
       if (url.includes('manifest') && failManifest) throw new Error('Network unavailable');
-      const value = url.includes('manifest') ? manifest : records(url.includes('gdacs')?'GDACS':url.includes('ercc')?'ERCC':'USGS');
+      const value = url.includes('manifest') ? manifest : url.includes('copernicus') ? {results:[activation]} : records(url.includes('gdacs')?'GDACS':url.includes('ercc')?'ERCC':'USGS');
       const bytes = new TextEncoder().encode(JSON.stringify(value));
       return {ok:true, arrayBuffer:async()=>bytes.buffer};
     }});
   vm.runInContext(source,context);
-  vm.runInContext("CONFIG.enableNominatim=false; filterAndDisplayData=()=>{}; correctTaiwanCountry=()=>{}; showToast=()=>{}; for (const key of Object.keys(FEED_PARSERS)) FEED_PARSERS[key]=JSON.parse;",context);
+  vm.runInContext("CONFIG.enableNominatim=false; filterAndDisplayData=()=>{}; correctTaiwanCountry=()=>{}; showToast=()=>{}; for (const key of Object.keys(FEED_PARSERS)) if (key !== 'copernicus') FEED_PARSERS[key]=JSON.parse;",context);
   return {context,manifest,get,requests,fail:()=>failManifest=true,run:()=>vm.runInContext('loadData()',context),data:()=>JSON.parse(vm.runInContext('JSON.stringify(allDisasters)',context))};
 }
 test('loads available sources from same origin and leaves ReliefWeb unconfigured',async()=>{
@@ -69,7 +71,7 @@ test('date range uses event overlap and excludes dates outside the range',()=>{
   const end=source.indexOf('// 僅渲染表格',start);
   vm.runInContext(source.slice(start,end),e.context);
   e.get('time-range').value='custom';e.get('start-date').value='2000-01-01';e.get('end-date').value='2000-01-07';e.get('table-search').value='';
-  for(const id of ['alert-red','alert-orange','alert-green','alert-none','source-gdacs','source-ercc','source-usgs','source-reliefweb','cat-tc','cat-fl','cat-eq','cat-vo','cat-wf','cat-dr','cat-other'])e.get(id+'-chk').checked=true;
+  for(const id of ['alert-red','alert-orange','alert-green','alert-none','source-gdacs','source-ercc','source-copernicus','source-usgs','source-reliefweb','cat-tc','cat-fl','cat-eq','cat-vo','cat-wf','cat-dr','cat-other'])e.get(id+'-chk').checked=true;
   vm.runInContext(`renderMapMarkers=()=>{};renderTable=()=>{};renderStats=()=>{};
     allDisasters=[{id:'overlap',source:'GDACS',type:'FL',pubDate:'2000-01-05',fromdate:'1999-12-25',todate:'2000-01-02'},
       {id:'outside',source:'GDACS',type:'FL',pubDate:'2026-09-28'}];
@@ -85,4 +87,26 @@ test('CSV exports only current filtered records',()=>{
   const original=e.context.document.createElement;e.context.document.createElement=()=>({...original(),click(){}});
   vm.runInContext(`allDisasters=[{id:'excluded'}];currentFilteredDisasters=[{id:'included',pubDate:'2026-09-28',country:'Japan',type:'FL',title:'included flood',description:'included flood',link:'https://example.com',lat:35,lng:139}];exportToCSV();`,e.context);
   assert(output.includes('included flood'));assert(!output.includes('excluded'));assert.equal(output.trim().split('\n').length,2);
+});
+
+test('loads Copernicus independently while showing the preserved ERCC timestamp on stale data',async()=>{
+  const e=environment();
+  e.manifest.feeds.copernicus={source:'copernicus',file:'copernicus.json',status:'ok',available:true,lastSuccessAt:new Date().toISOString()};
+  e.manifest.feeds.ercc.status='stale';
+  e.manifest.feeds.ercc.lastSuccessAt='2026-12-01T19:57:10.208952+00:00';
+  await e.run();
+  const rapid=e.data().find(record=>record.source==='Copernicus 快速製圖');
+  assert.equal(rapid.id,'CEMS_EMSR939');
+  assert.equal(rapid.type,'FL');
+  assert.equal(rapid.alertlevel,'None');
+  assert.equal(rapid.pubDate,'2026-12-07T14:15:00Z');
+  assert.equal(rapid.lng,-80.408174);
+  assert.equal(rapid.lat,-0.585691);
+  assert.match(rapid.description,/尚未發布製圖成果/);
+  assert(e.data().some(record=>record.source==='ERCC'));
+  assert(e.get('status-copernicus').classList.contains('active'));
+  assert(e.get('status-ercc').classList.contains('stale'));
+  assert.match(e.get('ercc-stale-label').textContent,/舊資料.*2026\/12\/2.*03:57:10.*台灣時間/);
+  e.fail(); await e.run();
+  assert.match(e.get('status-ercc').title,/最後成功更新.*03:57:10/);
 });

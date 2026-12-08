@@ -673,7 +673,7 @@ function setupEventListeners() {
   });
 
   // 資料來源點燈指示器點擊單獨更新
-  ["gdacs", "ercc", "usgs", "reliefweb"].forEach(sourceId => {
+  Object.keys(SOURCE_NAMES).forEach(sourceId => {
     const el = document.getElementById(`status-${sourceId}`);
     if (el) {
       el.addEventListener("click", () => {
@@ -687,10 +687,9 @@ function setupEventListeners() {
   document.getElementById("alert-orange-chk").addEventListener("change", filterAndDisplayData);
   document.getElementById("alert-green-chk").addEventListener("change", filterAndDisplayData);
   document.getElementById("alert-none-chk").addEventListener("change", filterAndDisplayData);
-  document.getElementById("source-gdacs-chk").addEventListener("change", filterAndDisplayData);
-  document.getElementById("source-ercc-chk").addEventListener("change", filterAndDisplayData);
-  document.getElementById("source-usgs-chk").addEventListener("change", filterAndDisplayData);
-  document.getElementById("source-reliefweb-chk").addEventListener("change", filterAndDisplayData);
+  Object.keys(SOURCE_NAMES).forEach(sourceId => {
+    document.getElementById(`source-${sourceId}-chk`).addEventListener("change", filterAndDisplayData);
+  });
 
   // 災害類別篩選連動
   document.getElementById("cat-tc-chk").addEventListener("change", filterAndDisplayData);
@@ -855,10 +854,18 @@ function setupEventListeners() {
 }
 
 // --- 同網域資料載入：官方來源由 GitHub Actions 定時下載 ---
-const SOURCE_NAMES = { gdacs: 'GDACS', ercc: 'ERCC', usgs: 'USGS', reliefweb: 'ReliefWeb' };
-const FEED_PARSERS = { gdacs: parseGdacsRSS, ercc: parseErccRSS, usgs: parseUsgsAtom, reliefweb: parseReliefWebAPI };
+const SOURCE_NAMES = { gdacs: 'GDACS', ercc: 'ERCC', copernicus: 'Copernicus 快速製圖', usgs: 'USGS', reliefweb: 'ReliefWeb' };
+const FEED_PARSERS = { gdacs: parseGdacsRSS, ercc: parseErccRSS, copernicus: parseCopernicusAPI, usgs: parseUsgsAtom, reliefweb: parseReliefWebAPI };
 let loadingData = false;
 let sourceDetails = {};
+let erccLastSuccessAt = null;
+let erccStale = false;
+
+function erccLastSuccessText() {
+  return erccLastSuccessAt
+    ? `${new Date(erccLastSuccessAt).toLocaleString('zh-TW', { timeZone: 'Asia/Taipei', hour12: false })}（台灣時間）`
+    : '尚無成功紀錄';
+}
 
 async function fetchSiteData(path, asJson = false, expectedHash = null) {
   const controller = new AbortController();
@@ -890,6 +897,12 @@ function updateSourceStatus(sourceId, status, message = '') {
   if (status !== 'loading') el.classList.add(status);
   el.title = message || '讀取網站資料中';
   el.setAttribute('aria-label', `${SOURCE_NAMES[sourceId]}：${el.title}`);
+  if (sourceId === 'ercc' && status !== 'loading') {
+    erccStale = status === 'stale';
+    const notice = document.getElementById('ercc-stale-label');
+    notice.textContent = erccStale ? `（舊資料；最後成功更新：${erccLastSuccessText()}）` : '';
+    notice.classList.toggle('hidden', !erccStale);
+  }
   if (message) sourceDetails[sourceId] = message;
 }
 
@@ -928,8 +941,14 @@ async function loadData() {
       if (!entries.length) {
         const available = allDisasters.some(item => item.source === name);
         if (available) hasStaleData = true;
-        updateSourceStatus(source, available ? 'stale' : 'error', `${name} 缺少資料索引`);
+        const message = source === 'ercc'
+          ? `${available ? '舊資料；' : ''}缺少資料索引；最後成功更新：${erccLastSuccessText()}`
+          : `${name} 缺少資料索引`;
+        updateSourceStatus(source, available ? 'stale' : 'error', message);
         return;
+      }
+      if (source === 'ercc' && Number.isFinite(Date.parse(entries[0].lastSuccessAt))) {
+        erccLastSuccessAt = entries[0].lastSuccessAt;
       }
       if (entries.every(feed => feed.status === 'unconfigured')) {
         allDisasters = allDisasters.filter(item => item.source !== name);
@@ -966,7 +985,10 @@ async function loadData() {
       const times = entries.filter(feed => feed.available && feed.lastSuccessAt).map(feed => feed.lastSuccessAt).sort();
       const errors = entries.filter(feed => feed.error).map(feed => feed.error);
       results.forEach(result => { if (result.status === 'rejected') errors.push(result.reason.message); });
-      const message = [state === 'active' ? '更新正常' : available ? '部分資料更新失敗或已超過 3 小時，請留意資料時間' : '資料無法載入',
+      const message = source === 'ercc'
+        ? [state === 'stale' ? '舊資料（沿用上次成功下載）' : state === 'active' ? '更新正常' : '資料無法載入',
+          `最後成功更新：${erccLastSuccessText()}`, ...new Set(errors)].join('；')
+        : [state === 'active' ? '更新正常' : available ? '部分資料更新失敗或已超過 3 小時，請留意資料時間' : '資料無法載入',
         `最近下載：${times.length ? times.map(dataTime).filter((value, index, values) => values.indexOf(value) === index).join(' ～ ') : '尚無成功紀錄'}`,
         ...new Set(errors)].join('；');
       updateSourceStatus(source, state, message);
@@ -975,7 +997,11 @@ async function loadData() {
   } catch (error) {
     const message = error.name === 'AbortError' ? '網站資料讀取逾時，請稍後重新載入' : error.message;
     Object.entries(SOURCE_NAMES).forEach(([source, name]) => {
-      updateSourceStatus(source, allDisasters.some(item => item.source === name) ? 'stale' : 'error', message);
+      const hasRecords = allDisasters.some(item => item.source === name);
+      const detail = source === 'ercc'
+        ? `${hasRecords ? '舊資料；' : ''}最後成功更新：${erccLastSuccessText()}；${message}`
+        : message;
+      updateSourceStatus(source, hasRecords ? 'stale' : 'error', detail);
     });
     badge.classList.toggle('hidden', !allDisasters.length);
     document.getElementById('data-updated-at').textContent = message;
@@ -1119,6 +1145,42 @@ function parseErccRSS(xmlText) {
   });
 
   return results;
+}
+
+// Copernicus Rapid Mapping：製圖任務不是 GDACS 警報，也不表示地圖已發布。
+function parseCopernicusAPI(body) {
+  const { results } = JSON.parse(body);
+  if (!Array.isArray(results)) throw new Error('Copernicus 製圖任務格式無效');
+  const categoryCodes = { flood: 'FL', earthquake: 'EQ', 'tropical cyclone': 'TC',
+    'severe weather': 'Severe Weather', wildfire: 'WF', 'wild fire': 'WF',
+    fire: 'WF', drought: 'DR', volcano: 'VO', 'volcanic activity': 'VO', storm: 'Severe Weather' };
+  return results.map(record => {
+    const code = record.code;
+    if (!/^EMSR[0-9]+$/.test(code) || typeof record.activationTime !== 'string') {
+      throw new Error('Copernicus 製圖任務編號或時間無效');
+    }
+    // The API documents the activation timestamp as UTC but may omit its UTC suffix.
+    const pubDate = /(?:z|[+-]\d{2}:?\d{2})$/i.test(record.activationTime)
+      ? record.activationTime : `${record.activationTime}Z`;
+    const match = typeof record.centroid === 'string'
+      && record.centroid.match(/^POINT\s*\(\s*(-?\d+(?:\.\d+)?)\s+(-?\d+(?:\.\d+)?)\s*\)$/i);
+    const lng = match ? Number(match[1]) : null;
+    const lat = match ? Number(match[2]) : null;
+    const validPoint = match && Math.abs(lng) <= 180 && Math.abs(lat) <= 90;
+    const country = Array.isArray(record.countries)
+      ? record.countries.filter(value => typeof value === 'string').join(', ') : '';
+    const type = (record.category || '').trim();
+    const products = record.n_products;
+    const productText = Number.isInteger(products) && products >= 0
+      ? products ? `已有 ${products} 項製圖成果` : '尚未發布製圖成果' : '請至官方頁面確認成果';
+    return {
+      id: `CEMS_${code}`, title: record.name, description: `快速製圖任務 ${code}；${productText}。`,
+      link: `https://mapping.emergency.copernicus.eu/activations/${code}/`,
+      pubDate, type: categoryCodes[type.toLowerCase()] || type || 'General',
+      source: SOURCE_NAMES.copernicus, lat: validPoint ? lat : null, lng: validPoint ? lng : null,
+      alertlevel: 'None', country
+    };
+  });
 }
 
 // 3. USGS Atom XML 解析
@@ -1652,6 +1714,10 @@ function generateChineseDescription(disaster) {
     }
   }
 
+  if (disaster.source === SOURCE_NAMES.copernicus) {
+    return `${dateStr}，Copernicus 針對${countryCn}的${catName}事件啟動快速製圖。${disaster.description}`;
+  }
+
   // 2. 如果是 ERCC (一般地圖說明)
   if (disaster.source === "ERCC") {
     const desc  = disaster.description || "";
@@ -1860,7 +1926,8 @@ function generateReferenceLinks(disaster) {
   // 1. 官方原始連結
   let officialTitle = "官方報告";
   if (disaster.source === "GDACS") officialTitle = "GDACS 詳細數據報告";
-  else if (disaster.source === "ERCC") officialTitle = "ERCC 官方形勢圖下載";
+  else if (disaster.source === "ERCC") officialTitle = erccStale ? "ERCC 官方形勢圖（舊資料）" : "ERCC 官方形勢圖下載";
+  else if (disaster.source === SOURCE_NAMES.copernicus) officialTitle = "Copernicus 官方製圖任務";
   else if (disaster.source === "USGS") officialTitle = "USGS 地震詳細網頁";
   else if (disaster.source === "ReliefWeb") officialTitle = "ReliefWeb 全文報告";
 
@@ -1981,10 +2048,9 @@ function filterAndDisplayData() {
   const alertNoneChk = document.getElementById("alert-none-chk").checked;
   const searchVal = document.getElementById("table-search").value.trim().toLowerCase();
 
-  const gdacsChk = document.getElementById("source-gdacs-chk").checked;
-  const erccChk = document.getElementById("source-ercc-chk").checked;
-  const usgsChk = document.getElementById("source-usgs-chk").checked;
-  const reliefwebChk = document.getElementById("source-reliefweb-chk").checked;
+  const uncheckedSources = new Set(Object.entries(SOURCE_NAMES)
+    .filter(([id]) => !document.getElementById(`source-${id}-chk`).checked)
+    .map(([, name]) => name));
 
   const now = new Date();
   let startDate = null;
@@ -2010,10 +2076,7 @@ function filterAndDisplayData() {
   // 執行篩選
   const filteredDisasters = allDisasters.filter(d => {
     // 1. 篩選資料來源
-    if (d.source === "GDACS" && !gdacsChk) return false;
-    if (d.source === "ERCC" && !erccChk) return false;
-    if (d.source === "USGS" && !usgsChk) return false;
-    if (d.source === "ReliefWeb" && !reliefwebChk) return false;
+    if (uncheckedSources.has(d.source)) return false;
 
     // 1.5 篩選災害類別
     const stdGroup = getStandardCategoryGroup(d.type);

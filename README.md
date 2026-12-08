@@ -2,7 +2,9 @@
 
 [開啟網站](https://mahagala.github.io/disasterWeeklyDuty/)
 
-供國際災情值週彙整使用，整合 GDACS、ERCC、USGS，以及設定完成後的 ReliefWeb。支援過去 7 / 14 / 30 天、自訂日期、災害類別、警報與關鍵字篩選，並提供地圖、CSV、PNG 圖卡與 PPTX 週報。
+供國際災情值週彙整使用，整合 GDACS、ERCC、Copernicus 快速製圖、USGS，以及設定完成後的 ReliefWeb。支援過去 7 / 14 / 30 天、自訂日期、災害類別、警報與關鍵字篩選，並提供地圖、CSV、PNG 圖卡與 PPTX 週報。
+
+Copernicus 快速製圖是獨立來源，透過[官方 API](https://mapping.emergency.copernicus.eu/about/how-to-harvest-cems-mapping-data/emergency-response-data/)讀取最近 50 筆公開製圖任務，依任務啟動時間篩選。任務不等於已發布的地圖，也不取代 ERCC 每日地圖。ERCC 更新失敗時保留上一次通過驗證的資料，並在來源篩選與更新狀態標示「舊資料」及最後成功更新時間（台灣時間）。
 
 ## 資料如何更新
 
