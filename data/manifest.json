@@ -1,67 +1,67 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T23:56:13.186587+00:00",
+  "generatedAt": "2026-12-19T05:23:33.248589+00:00",
   "feeds": {
     "gdacs7d": {
       "source": "gdacs",
       "file": "gdacs7d.xml",
-      "checkedAt": "2026-12-18T23:56:13.186587+00:00",
-      "lastSuccessAt": "2026-12-18T20:35:24.758548+00:00",
-      "count": 434,
-      "sha256": "683a3fe8f41ab618f205b4f359c1ea760d307216a7296e37459e803334527bef",
+      "checkedAt": "2026-12-19T05:23:33.248589+00:00",
+      "lastSuccessAt": "2026-12-19T05:23:33.248589+00:00",
+      "count": 425,
+      "sha256": "ce7e183150176904add760056c46369004f42b9fa6def3470969890f0679b936",
       "available": true,
-      "status": "stale",
-      "error": "連線失敗或逾時，已嘗試三次"
+      "status": "ok",
+      "error": null
     },
     "gdacsEq3m": {
       "source": "gdacs",
       "file": "gdacsEq3m.xml",
-      "checkedAt": "2026-12-18T23:56:13.186587+00:00",
-      "lastSuccessAt": "2026-12-18T20:35:24.758548+00:00",
+      "checkedAt": "2026-12-19T05:23:33.248589+00:00",
+      "lastSuccessAt": "2026-12-19T05:23:33.248589+00:00",
       "count": 3,
-      "sha256": "5b87f74fc880bd8062fe41db3a8ec3a3cf768bf21df368bf8e6a668486fec495",
+      "sha256": "0748e543c8dfd69f9d82177a3beacd09f0c569e481bc22035df71a793b9e0b3f",
       "available": true,
-      "status": "stale",
-      "error": "連線失敗或逾時，已嘗試三次"
+      "status": "ok",
+      "error": null
     },
     "gdacsTc3m": {
       "source": "gdacs",
       "file": "gdacsTc3m.xml",
-      "checkedAt": "2026-12-18T23:56:13.186587+00:00",
-      "lastSuccessAt": "2026-12-18T20:35:24.758548+00:00",
+      "checkedAt": "2026-12-19T05:23:33.248589+00:00",
+      "lastSuccessAt": "2026-12-19T05:23:33.248589+00:00",
       "count": 36,
-      "sha256": "597a40b91f8092c3023a119cef6f20b952376207b045ff3e352ec8a2156b3a64",
+      "sha256": "02ad9e8dca2ac824b674bb52227c1c6ebf13fc01a9bb0b68c859243311b3927b",
       "available": true,
-      "status": "stale",
-      "error": "連線失敗或逾時，已嘗試三次"
+      "status": "ok",
+      "error": null
     },
     "gdacsFl3m": {
       "source": "gdacs",
       "file": "gdacsFl3m.xml",
-      "checkedAt": "2026-12-18T23:56:13.186587+00:00",
-      "lastSuccessAt": "2026-12-18T20:35:24.758548+00:00",
-      "count": 170,
-      "sha256": "220c498c27e715691d687b372bdf4bebc19195c3d92265f2a0983b998fdf8ea8",
+      "checkedAt": "2026-12-19T05:23:33.248589+00:00",
+      "lastSuccessAt": "2026-12-19T05:23:33.248589+00:00",
+      "count": 164,
+      "sha256": "0e3906a6d0486c74dd1c2cbbce4be560844d9b344b0173f34c42ef97cc11c84f",
       "available": true,
-      "status": "stale",
-      "error": "連線失敗或逾時，已嘗試三次"
+      "status": "ok",
+      "error": null
     },
     "ercc": {
       "source": "ercc",
       "file": "ercc.xml",
-      "checkedAt": "2026-12-18T23:56:13.186587+00:00",
+      "checkedAt": "2026-12-19T05:23:33.248589+00:00",
       "lastSuccessAt": "2026-12-01T19:57:10.208952+00:00",
       "count": 10,
       "sha256": "5e6c462732074b6e3f20eaa55a31c94bd45247ea31d29108716dd9c10383c766",
       "available": true,
       "status": "stale",
-      "error": "連線失敗或逾時，已嘗試三次"
+      "error": "來源回傳 HTTP 500"
     },
     "copernicus": {
       "source": "copernicus",
       "file": "copernicus.json",
-      "checkedAt": "2026-12-18T23:56:13.186587+00:00",
-      "lastSuccessAt": "2026-12-18T23:56:13.186587+00:00",
+      "checkedAt": "2026-12-19T05:23:33.248589+00:00",
+      "lastSuccessAt": "2026-12-19T05:23:33.248589+00:00",
       "count": 50,
       "sha256": "45f3e2c2e09af7b4baef7a273026ee6ac5254ff6e22a1f576a125845e3b5eef8",
       "available": true,
@@ -71,10 +71,10 @@
     "usgs": {
       "source": "usgs",
       "file": "usgs.xml",
-      "checkedAt": "2026-12-18T23:56:13.186587+00:00",
-      "lastSuccessAt": "2026-12-18T23:56:13.186587+00:00",
-      "count": 497,
-      "sha256": "c7f04db0863424472381819b73c8b3ffbe643fc5802106af339b40a02a761fd4",
+      "checkedAt": "2026-12-19T05:23:33.248589+00:00",
+      "lastSuccessAt": "2026-12-19T05:23:33.248589+00:00",
+      "count": 498,
+      "sha256": "d4ddb17b0b9a19bc646d2169502f5c7983f246619bda7f876f90e13bf51634dc",
       "available": true,
       "status": "ok",
       "error": null
@@ -82,10 +82,10 @@
     "reliefweb": {
       "source": "reliefweb",
       "file": "reliefweb.json",
-      "checkedAt": "2026-12-18T23:56:13.186587+00:00",
-      "lastSuccessAt": "2026-12-18T23:56:13.186587+00:00",
+      "checkedAt": "2026-12-19T05:23:33.248589+00:00",
+      "lastSuccessAt": "2026-12-19T05:23:33.248589+00:00",
       "count": 150,
-      "sha256": "1562371fa456bf8234dbad4b07ad48085b4242c1954589f128ba9a7893ac593e",
+      "sha256": "ee0a04402855b28c1a9f2b8ff47dfa464fc18f6c6183f960f54d9bfd4da03cd4",
       "available": true,
       "status": "ok",
       "error": null
