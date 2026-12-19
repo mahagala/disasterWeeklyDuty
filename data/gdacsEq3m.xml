@@ -6,12 +6,66 @@
     <copyright>public domain</copyright>
     <description>Near real-time notification about natural disaster with a potential humanitarian impact</description>
     <managingEditor>stefano.paris@ext.ec.europa.eu</managingEditor>
-    <!--Records number 3-->
-    <!--Start 12/19/2026 8:47:51 PM-->
-    <!--=Start 12/19/2026 8:47:51 PM-->
+    <!--Records number 4-->
+    <!--Start 12/20/2026 12:07:43 AM-->
+    <!--=Start 12/20/2026 12:07:43 AM-->
     <webMaster>stefano.paris@ext.ec.europa.eu</webMaster>
-    <pubDate>Sat, 19 Dec 2026 19:47:51 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 23:07:43 GMT</pubDate>
     <atom:link href="http://www.gdacs.org/xml/rss_eq_3m.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI&gt;=VII).</title>
+      <description>On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI&gt;=VII). The earthquake had Magnitude 5.8M, Depth:10km.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1753424_1.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583419</link>
+      <pubDate>Sat, 19 Dec 2026 21:57:25 GMT</pubDate>
+      <gdacs:dateadded>Sat, 19 Dec 2026 21:57:25 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Sat, 19 Dec 2026 23:03:44 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Sat, 19 Dec 2026 21:36:22 GMT</gdacs:fromdate>
+      <gdacs:todate>Sat, 19 Dec 2026 21:36:22 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2026</gdacs:year>
+      <dc:subject>EQ2</dc:subject>
+      <guid isPermaLink="false">EQ1583419</guid>
+      <geo:Point>
+        <geo:lat>38.91</geo:lat>
+        <geo:long>43.7259</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>39.7259 47.7259 34.91 42.91</gdacs:bbox>
+      <georss:point>38.91 43.7259</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1583419/cap_1583419.xml</gdacs:cap>
+      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Orange/EQ.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>EQ</gdacs:eventtype>
+      <gdacs:alertlevel>Orange</gdacs:alertlevel>
+      <gdacs:alertscore>1.39463021774616</gdacs:alertscore>
+      <gdacs:episodealertlevel>Orange</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>2</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1583419</gdacs:eventid>
+      <gdacs:episodeid>1753424</gdacs:episodeid>
+      <gdacs:calculationtype>earthquakeonly</gdacs:calculationtype>
+      <gdacs:severity unit="M" value="5.8">Magnitude 5.8M, Depth:10km</gdacs:severity>
+      <gdacs:population unit="(in MMI&gt;=VII)" value="53552">50 thousand (in MMI&gt;=VII)</gdacs:population>
+      <gdacs:vulnerability value="1.3145341380124" />
+      <gdacs:iso3>TUR</gdacs:iso3>
+      <gdacs:country>Turkey</gdacs:country>
+      <gdacs:glide>EQ-2026-000221-TUR</gdacs:glide>
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/EQ/1583419/rss_1583419.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
     <item>
       <title>Orange earthquake (Magnitude 7M, Depth:18km) in China 22/10/2026 14:33 UTC, 10 thousand (in MMI&gt;=VII).</title>
       <description>On 10/22/2026 2:33:40 PM, an earthquake occurred in China potentially affecting 10 thousand (in MMI&gt;=VII). The earthquake had Magnitude 7M, Depth:18km.</description>
@@ -175,4 +229,4 @@
       </gdacs:resources>
     </item>
   </channel>
-</rss><!--End 12/19/2026 8:47:52 PM-->
+</rss><!--End 12/20/2026 12:07:44 AM-->
