@@ -6,12 +6,66 @@
     <copyright>public domain</copyright>
     <description>Near real-time notification about natural disaster with a potential humanitarian impact</description>
     <managingEditor>stefano.paris@ext.ec.europa.eu</managingEditor>
-    <!--Records number 35-->
-    <!--Start 12/22/2026 8:57:44 AM-->
-    <!--=Start 12/22/2026 8:57:44 AM-->
+    <!--Records number 36-->
+    <!--Start 12/22/2026 4:48:00 PM-->
+    <!--=Start 12/22/2026 4:48:00 PM-->
     <webMaster>stefano.paris@ext.ec.europa.eu</webMaster>
-    <pubDate>Tue, 22 Dec 2026 07:57:44 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 15:48:00 GMT</pubDate>
     <atom:link href="http://www.gdacs.org/xml/rss_tc_3m.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Green notification for tropical cyclone EIGHT-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).</title>
+      <description>From 22/12/2026 to 22/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) EIGHT-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/tc/1001357/1001357_1_tn.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>http://www.gdacs.org/report.aspx?eventtype=TC&amp;eventid=1001357</link>
+      <pubDate>Tue, 22 Dec 2026 08:20:34 GMT</pubDate>
+      <gdacs:dateadded>Tue, 22 Dec 2026 08:20:34 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Tue, 22 Dec 2026 13:20:00 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Tue, 22 Dec 2026 06:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Tue, 22 Dec 2026 06:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2026</gdacs:year>
+      <dc:subject>TC1</dc:subject>
+      <guid isPermaLink="false">TC1001357</guid>
+      <geo:Point>
+        <geo:lat>-10.3</geo:lat>
+        <geo:long>-147</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-161.755298143903 -135.755298143903 -26.5310716897857 -0.531071689785724</gdacs:bbox>
+      <georss:point>-10.3 -147</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/TC/1001357/cap_1001357.xml</gdacs:cap>
+      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/TC.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>TC</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname>EIGHT-26</gdacs:eventname>
+      <gdacs:eventid>1001357</gdacs:eventid>
+      <gdacs:episodeid>1</gdacs:episodeid>
+      <gdacs:calculationtype>tropicalcyclonewithstormsurge</gdacs:calculationtype>
+      <gdacs:severity unit="km/h" value="120.3696">Tropical Storm (maximum wind speed of 120 km/h)</gdacs:severity>
+      <gdacs:population unit="Pop74" value="0">Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (7080 in Tropical Storm)</gdacs:population>
+      <gdacs:vulnerability value="3">High</gdacs:vulnerability>
+      <gdacs:iso3>PYF</gdacs:iso3>
+      <gdacs:country>French Polynesia</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/TC/1001357/rss_1001357.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
     <item>
       <title>Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 609 .</title>
       <description>From 11/12/2026 to 16/12/2026, a Tropical Storm (maximum wind speed of 157 km/h) YANI-26 was active in SEPacific. The cyclone affects these countries: Cook Islands (vulnerability Medium). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 609 .</description>
@@ -1903,4 +1957,4 @@
       </gdacs:resources>
     </item>
   </channel>
-</rss><!--End 12/22/2026 8:59:05 AM-->
+</rss><!--End 12/22/2026 4:49:24 PM-->
