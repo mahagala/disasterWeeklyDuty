@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T21:31:35.385345+00:00",
+  "generatedAt": "2026-12-23T01:48:36.839359+00:00",
   "feeds": {
     "gdacs7d": {
       "source": "gdacs",
       "file": "gdacs7d.xml",
-      "checkedAt": "2026-12-22T21:31:35.385345+00:00",
-      "lastSuccessAt": "2026-12-22T21:31:35.385345+00:00",
-      "count": 434,
-      "sha256": "8a7b5f4e0927431ab0b86431b1d33582c274f32178ed2d3c614b87a4ce79fca1",
+      "checkedAt": "2026-12-23T01:48:36.839359+00:00",
+      "lastSuccessAt": "2026-12-23T01:48:36.839359+00:00",
+      "count": 412,
+      "sha256": "58a8207517372e9e1fb35cd5d29dfa6aa4266badc31ef0f673f2bb56b448424a",
       "available": true,
       "status": "ok",
       "error": null
@@ -16,10 +16,10 @@
     "gdacsEq3m": {
       "source": "gdacs",
       "file": "gdacsEq3m.xml",
-      "checkedAt": "2026-12-22T21:31:35.385345+00:00",
-      "lastSuccessAt": "2026-12-22T21:31:35.385345+00:00",
+      "checkedAt": "2026-12-23T01:48:36.839359+00:00",
+      "lastSuccessAt": "2026-12-23T01:48:36.839359+00:00",
       "count": 4,
-      "sha256": "d04dfe2b282d56fb1c4392e97d372ff46e47588f083b024c3ae0b1fce9c4a90f",
+      "sha256": "b9c8f65120796cda3136a589eeef3e30da11f2824b17d8f648d600e7dfe4ff51",
       "available": true,
       "status": "ok",
       "error": null
@@ -27,10 +27,10 @@
     "gdacsTc3m": {
       "source": "gdacs",
       "file": "gdacsTc3m.xml",
-      "checkedAt": "2026-12-22T21:31:35.385345+00:00",
-      "lastSuccessAt": "2026-12-22T21:31:35.385345+00:00",
+      "checkedAt": "2026-12-23T01:48:36.839359+00:00",
+      "lastSuccessAt": "2026-12-23T01:48:36.839359+00:00",
       "count": 36,
-      "sha256": "aa0fba550465f8b31cac825aaf1ba4105efbe0da7bd18be15ce36aba56c4754a",
+      "sha256": "41b686e0318fc96889056e16194eb38e190d1a83d79ddf849f13657d468849ef",
       "available": true,
       "status": "ok",
       "error": null
@@ -38,10 +38,10 @@
     "gdacsFl3m": {
       "source": "gdacs",
       "file": "gdacsFl3m.xml",
-      "checkedAt": "2026-12-22T21:31:35.385345+00:00",
-      "lastSuccessAt": "2026-12-22T21:31:35.385345+00:00",
-      "count": 157,
-      "sha256": "b82ea3e629f8dcdc617c021f160617971fbca4df7610695ca5a6532bf332f312",
+      "checkedAt": "2026-12-23T01:48:36.839359+00:00",
+      "lastSuccessAt": "2026-12-23T01:48:36.839359+00:00",
+      "count": 155,
+      "sha256": "dbe14862c49887357045799464b5fbbdfe4e3a4fe693591417d39d19b83d4888",
       "available": true,
       "status": "ok",
       "error": null
@@ -49,7 +49,7 @@
     "ercc": {
       "source": "ercc",
       "file": "ercc.xml",
-      "checkedAt": "2026-12-22T21:31:35.385345+00:00",
+      "checkedAt": "2026-12-23T01:48:36.839359+00:00",
       "lastSuccessAt": "2026-12-01T19:57:10.208952+00:00",
       "count": 10,
       "sha256": "5e6c462732074b6e3f20eaa55a31c94bd45247ea31d29108716dd9c10383c766",
@@ -60,8 +60,8 @@
     "copernicus": {
       "source": "copernicus",
       "file": "copernicus.json",
-      "checkedAt": "2026-12-22T21:31:35.385345+00:00",
-      "lastSuccessAt": "2026-12-22T21:31:35.385345+00:00",
+      "checkedAt": "2026-12-23T01:48:36.839359+00:00",
+      "lastSuccessAt": "2026-12-23T01:48:36.839359+00:00",
       "count": 50,
       "sha256": "41fb6a4b478bd7dc1f32ed1ad219270d4b1027ab7bd5c50f4bda42d4f5e59f55",
       "available": true,
@@ -71,10 +71,10 @@
     "usgs": {
       "source": "usgs",
       "file": "usgs.xml",
-      "checkedAt": "2026-12-22T21:31:35.385345+00:00",
-      "lastSuccessAt": "2026-12-22T21:31:35.385345+00:00",
-      "count": 500,
-      "sha256": "ed84d0dfbc7b1aa170429d1e583401090fa3297e957cee890a239f9da4af53b9",
+      "checkedAt": "2026-12-23T01:48:36.839359+00:00",
+      "lastSuccessAt": "2026-12-23T01:48:36.839359+00:00",
+      "count": 497,
+      "sha256": "3cd7b0d88404a47cf537632acecfdeebd036ee1c139ef1c1e8d61a7297923acf",
       "available": true,
       "status": "ok",
       "error": null
@@ -82,10 +82,10 @@
     "reliefweb": {
       "source": "reliefweb",
       "file": "reliefweb.json",
-      "checkedAt": "2026-12-22T21:31:35.385345+00:00",
-      "lastSuccessAt": "2026-12-22T21:31:35.385345+00:00",
+      "checkedAt": "2026-12-23T01:48:36.839359+00:00",
+      "lastSuccessAt": "2026-12-23T01:48:36.839359+00:00",
       "count": 150,
-      "sha256": "6b0127e5345f25b84a5afbaa58cad265ccfc0f97abd9697192767ce945b29a9c",
+      "sha256": "5367ab0bf09047cb0c14e4e470da18b06cbd3001c5cdcc38e1637ff5a80563f8",
       "available": true,
       "status": "ok",
       "error": null
