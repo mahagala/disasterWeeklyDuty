@@ -7,37 +7,37 @@
     <description>Near real-time notification about natural disaster with a potential humanitarian impact</description>
     <managingEditor>stefano.paris@ext.ec.europa.eu</managingEditor>
     <!--Records number 36-->
-    <!--Start 12/23/2026 9:47:48 AM-->
-    <!--=Start 12/23/2026 9:47:48 AM-->
+    <!--Start 12/23/2026 5:37:55 PM-->
+    <!--=Start 12/23/2026 5:37:55 PM-->
     <webMaster>stefano.paris@ext.ec.europa.eu</webMaster>
-    <pubDate>Wed, 23 Dec 2026 08:47:48 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 16:37:55 GMT</pubDate>
     <atom:link href="http://www.gdacs.org/xml/rss_tc_3m.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).</title>
-      <description>From 22/12/2026 to 22/12/2026, a Tropical Storm (maximum wind speed of 130 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).</description>
-      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/tc/1001357/1001357_2_tn.png" />
+      <description>From 22/12/2026 to 23/12/2026, a Hurricane/Typhoon &gt; 74 mph (maximum wind speed of 139 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/tc/1001357/1001357_3_tn.png" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=TC&amp;eventid=1001357</link>
       <pubDate>Tue, 22 Dec 2026 08:20:34 GMT</pubDate>
       <gdacs:dateadded>Tue, 22 Dec 2026 08:20:34 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Wed, 23 Dec 2026 05:05:01 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Wed, 23 Dec 2026 11:05:01 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 06:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Tue, 22 Dec 2026 18:00:00 GMT</gdacs:todate>
+      <gdacs:todate>Wed, 23 Dec 2026 06:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
       <gdacs:year>2026</gdacs:year>
       <dc:subject>TC1</dc:subject>
       <guid isPermaLink="false">TC1001357</guid>
       <geo:Point>
-        <geo:lat>-11.6</geo:lat>
-        <geo:long>-148</geo:long>
+        <geo:lat>-12.5</geo:lat>
+        <geo:long>-148.6</geo:long>
       </geo:Point>
       <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-161.992588329353 -135.992588329353 -26.7284328519334 -0.728432851933386</gdacs:bbox>
-      <georss:point>-11.6 -148</georss:point>
+      <gdacs:bbox>-161.927212290628 -135.927212290628 -26.7998888332378 -0.799888833237837</gdacs:bbox>
+      <georss:point>-12.5 -148.6</georss:point>
       <gdacs:cap>https://www.gdacs.org/contentdata/resources/TC/1001357/cap_1001357.xml</gdacs:cap>
       <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/TC.png</gdacs:icon>
-      <gdacs:version>2</gdacs:version>
+      <gdacs:version>3</gdacs:version>
       <gdacs:eventtype>TC</gdacs:eventtype>
       <gdacs:alertlevel>Green</gdacs:alertlevel>
       <gdacs:alertscore>1</gdacs:alertscore>
@@ -45,10 +45,10 @@
       <gdacs:episodealertscore>1</gdacs:episodealertscore>
       <gdacs:eventname>ZITA-26</gdacs:eventname>
       <gdacs:eventid>1001357</gdacs:eventid>
-      <gdacs:episodeid>2</gdacs:episodeid>
+      <gdacs:episodeid>3</gdacs:episodeid>
       <gdacs:calculationtype>tropicalcyclonewithstormsurge</gdacs:calculationtype>
-      <gdacs:severity unit="km/h" value="129.6288">Tropical Storm (maximum wind speed of 130 km/h)</gdacs:severity>
-      <gdacs:population unit="Pop74" value="0">Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0.213 million in Tropical Storm)</gdacs:population>
+      <gdacs:severity unit="km/h" value="138.888">Hurricane/Typhoon &gt; 74 mph (maximum wind speed of 139 km/h)</gdacs:severity>
+      <gdacs:population unit="Pop74" value="0">Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0.239 million in Tropical Storm)</gdacs:population>
       <gdacs:vulnerability value="3">High</gdacs:vulnerability>
       <gdacs:iso3>PYF</gdacs:iso3>
       <gdacs:country>French Polynesia</gdacs:country>
@@ -1957,4 +1957,4 @@
       </gdacs:resources>
     </item>
   </channel>
-</rss><!--End 12/23/2026 9:49:12 AM-->
+</rss><!--End 12/23/2026 5:39:22 PM-->
