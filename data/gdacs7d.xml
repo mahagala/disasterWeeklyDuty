@@ -6,12 +6,66 @@
     <copyright>public domain</copyright>
     <description>Near real-time notification about natural disaster with a potential humanitarian impact</description>
     <managingEditor>stefano.paris@ext.ec.europa.eu</managingEditor>
-    <!--Records number 345-->
-    <!--Start 12/25/2026 10:28:53 PM-->
-    <!--=Start 12/25/2026 10:28:53 PM-->
+    <!--Records number 301-->
+    <!--Start 12/26/2026 2:39:19 AM-->
+    <!--=Start 12/26/2026 2:39:19 AM-->
     <webMaster>stefano.paris@ext.ec.europa.eu</webMaster>
-    <pubDate>Fri, 25 Dec 2026 21:28:53 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 01:39:19 GMT</pubDate>
     <atom:link href="http://www.gdacs.org/xml/rss_7d.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.</title>
+      <description>On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1754476_1.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1584383</link>
+      <pubDate>Fri, 25 Dec 2026 22:06:14 GMT</pubDate>
+      <gdacs:dateadded>Fri, 25 Dec 2026 22:06:14 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 25 Dec 2026 23:56:43 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Fri, 25 Dec 2026 21:52:23 GMT</gdacs:fromdate>
+      <gdacs:todate>Fri, 25 Dec 2026 21:52:23 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2026</gdacs:year>
+      <dc:subject>EQ1</dc:subject>
+      <guid isPermaLink="false">EQ1584383</guid>
+      <geo:Point>
+        <geo:lat>0.8933</geo:lat>
+        <geo:long>119.93</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>115.93 123.93 -3.1067 4.8933</gdacs:bbox>
+      <georss:point>0.8933 119.93</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1584383/cap_1584383.xml</gdacs:cap>
+      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>EQ</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>0</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1584383</gdacs:eventid>
+      <gdacs:episodeid>1754476</gdacs:episodeid>
+      <gdacs:calculationtype>earthquakeonly</gdacs:calculationtype>
+      <gdacs:severity unit="M" value="5.5">Magnitude 5.5M, Depth:35km</gdacs:severity>
+      <gdacs:population unit="in MMI IV" value="261607">260 thousand in MMI IV</gdacs:population>
+      <gdacs:vulnerability value="1.62113293717696" />
+      <gdacs:iso3>IDN</gdacs:iso3>
+      <gdacs:country>Indonesia</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/EQ/1584383/rss_1584383.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
     <item>
       <title>Green earthquake (Magnitude 4.9M, Depth:10km) in Mexico 25/12/2026 15:18 UTC, No people affected in 100km.</title>
       <description>On 12/25/2026 3:18:16 PM, an earthquake occurred in Mexico potentially affecting No people affected in 100km. The earthquake had Magnitude 4.9M, Depth:10km.</description>
@@ -398,7 +452,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104253</link>
       <pubDate>Thu, 29 Oct 2026 09:29:04 GMT</pubDate>
       <gdacs:dateadded>Thu, 29 Oct 2026 09:29:04 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 11:40:39 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 25 Dec 2026 23:33:18 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 24 Oct 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Fri, 25 Dec 2026 01:00:00 GMT</gdacs:todate>
@@ -5796,9 +5850,9 @@
       <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2026_1104324.png" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104324</link>
-      <pubDate>Fri, 25 Dec 2026 11:35:19 GMT</pubDate>
-      <gdacs:dateadded>Fri, 25 Dec 2026 11:35:19 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 11:35:19 GMT</gdacs:datemodified>
+      <pubDate>Fri, 25 Dec 2026 23:27:34 GMT</pubDate>
+      <gdacs:dateadded>Fri, 25 Dec 2026 23:27:34 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 25 Dec 2026 23:27:34 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 15 Dec 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Wed, 23 Dec 2026 01:00:00 GMT</gdacs:todate>
@@ -9255,7 +9309,7 @@
       <pubDate>Tue, 22 Dec 2026 01:32:45 GMT</pubDate>
       <gdacs:dateadded>Tue, 22 Dec 2026 01:32:45 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 22 Dec 2026 01:32:45 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 01:16:19 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 01:16:19 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -9309,7 +9363,7 @@
       <pubDate>Tue, 22 Dec 2026 10:04:30 GMT</pubDate>
       <gdacs:dateadded>Tue, 22 Dec 2026 10:04:30 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 22 Dec 2026 10:04:30 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 20 Dec 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 01:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -9360,10 +9414,10 @@
       <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2026_1104328.png" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104328</link>
-      <pubDate>Fri, 25 Dec 2026 11:37:21 GMT</pubDate>
-      <gdacs:dateadded>Fri, 25 Dec 2026 11:37:21 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 11:41:38 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <pubDate>Fri, 25 Dec 2026 23:29:37 GMT</pubDate>
+      <gdacs:dateadded>Fri, 25 Dec 2026 23:29:37 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 25 Dec 2026 23:34:09 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 17 Dec 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 01:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -9417,7 +9471,7 @@
       <pubDate>Tue, 22 Dec 2026 23:44:43 GMT</pubDate>
       <gdacs:dateadded>Tue, 22 Dec 2026 23:44:43 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 22 Dec 2026 23:44:43 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 00:48:58 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:48:58 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -9471,7 +9525,7 @@
       <pubDate>Tue, 22 Dec 2026 23:33:23 GMT</pubDate>
       <gdacs:dateadded>Tue, 22 Dec 2026 23:33:23 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 22 Dec 2026 23:33:23 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 00:13:16 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:13:16 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -9525,7 +9579,7 @@
       <pubDate>Fri, 25 Dec 2026 20:04:07 GMT</pubDate>
       <gdacs:dateadded>Fri, 25 Dec 2026 20:04:07 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:04:07 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 16 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -9579,7 +9633,7 @@
       <pubDate>Tue, 22 Dec 2026 12:05:31 GMT</pubDate>
       <gdacs:dateadded>Tue, 22 Dec 2026 12:05:31 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:07:51 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -9633,7 +9687,7 @@
       <pubDate>Tue, 22 Dec 2026 16:01:24 GMT</pubDate>
       <gdacs:dateadded>Tue, 22 Dec 2026 16:01:24 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:03:10 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 17 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -9687,7 +9741,7 @@
       <pubDate>Mon, 21 Dec 2026 16:04:34 GMT</pubDate>
       <gdacs:dateadded>Mon, 21 Dec 2026 16:04:34 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:07:24 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 14 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -9741,7 +9795,7 @@
       <pubDate>Mon, 21 Dec 2026 16:03:37 GMT</pubDate>
       <gdacs:dateadded>Mon, 21 Dec 2026 16:03:37 GMT</gdacs:dateadded>
       <gdacs:datemodified>Wed, 23 Dec 2026 00:04:35 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 15 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -9795,7 +9849,7 @@
       <pubDate>Sun, 20 Dec 2026 16:01:53 GMT</pubDate>
       <gdacs:dateadded>Sun, 20 Dec 2026 16:01:53 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:03:13 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 17 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -9849,7 +9903,7 @@
       <pubDate>Sun, 20 Dec 2026 01:18:41 GMT</pubDate>
       <gdacs:dateadded>Sun, 20 Dec 2026 01:18:41 GMT</gdacs:dateadded>
       <gdacs:datemodified>Thu, 24 Dec 2026 20:17:18 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 09 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -9903,7 +9957,7 @@
       <pubDate>Sat, 19 Dec 2026 16:39:39 GMT</pubDate>
       <gdacs:dateadded>Sat, 19 Dec 2026 16:39:39 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:10:11 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 12 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -9957,7 +10011,7 @@
       <pubDate>Sat, 19 Dec 2026 16:10:42 GMT</pubDate>
       <gdacs:dateadded>Sat, 19 Dec 2026 16:10:42 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 22 Dec 2026 16:05:04 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 14 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -10011,7 +10065,7 @@
       <pubDate>Sat, 19 Dec 2026 16:06:27 GMT</pubDate>
       <gdacs:dateadded>Sat, 19 Dec 2026 16:06:27 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:04:14 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 16 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -10065,7 +10119,7 @@
       <pubDate>Sat, 19 Dec 2026 04:02:51 GMT</pubDate>
       <gdacs:dateadded>Sat, 19 Dec 2026 04:02:51 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:05:57 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 15 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -10119,7 +10173,7 @@
       <pubDate>Sat, 19 Dec 2026 04:03:00 GMT</pubDate>
       <gdacs:dateadded>Sat, 19 Dec 2026 04:03:00 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:05:22 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 15 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -10173,7 +10227,7 @@
       <pubDate>Fri, 18 Dec 2026 16:25:31 GMT</pubDate>
       <gdacs:dateadded>Fri, 18 Dec 2026 16:25:31 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:12:51 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 12 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -10227,7 +10281,7 @@
       <pubDate>Fri, 18 Dec 2026 16:18:56 GMT</pubDate>
       <gdacs:dateadded>Fri, 18 Dec 2026 16:18:56 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:13:02 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 12 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -10281,7 +10335,7 @@
       <pubDate>Fri, 18 Dec 2026 12:03:31 GMT</pubDate>
       <gdacs:dateadded>Fri, 18 Dec 2026 12:03:31 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 22 Dec 2026 12:03:23 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 15 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -10335,7 +10389,7 @@
       <pubDate>Fri, 18 Dec 2026 01:15:38 GMT</pubDate>
       <gdacs:dateadded>Fri, 18 Dec 2026 01:15:38 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 22 Dec 2026 20:22:50 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 07 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -10389,7 +10443,7 @@
       <pubDate>Thu, 17 Dec 2026 12:25:42 GMT</pubDate>
       <gdacs:dateadded>Thu, 17 Dec 2026 12:25:42 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:13:24 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 11 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -10443,7 +10497,7 @@
       <pubDate>Thu, 17 Dec 2026 16:04:49 GMT</pubDate>
       <gdacs:dateadded>Thu, 17 Dec 2026 16:04:49 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:09:13 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -10497,7 +10551,7 @@
       <pubDate>Wed, 16 Dec 2026 20:19:04 GMT</pubDate>
       <gdacs:dateadded>Wed, 16 Dec 2026 20:19:04 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:10:46 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 12 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -10551,7 +10605,7 @@
       <pubDate>Thu, 17 Dec 2026 04:06:04 GMT</pubDate>
       <gdacs:dateadded>Thu, 17 Dec 2026 04:06:04 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:10:57 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 12 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -10605,7 +10659,7 @@
       <pubDate>Thu, 17 Dec 2026 04:04:38 GMT</pubDate>
       <gdacs:dateadded>Thu, 17 Dec 2026 04:04:38 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:08:34 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -10659,7 +10713,7 @@
       <pubDate>Wed, 16 Dec 2026 00:06:56 GMT</pubDate>
       <gdacs:dateadded>Wed, 16 Dec 2026 00:06:56 GMT</gdacs:dateadded>
       <gdacs:datemodified>Fri, 25 Dec 2026 20:11:14 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 12 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -10713,7 +10767,7 @@
       <pubDate>Tue, 15 Dec 2026 00:30:20 GMT</pubDate>
       <gdacs:dateadded>Tue, 15 Dec 2026 00:30:20 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 22 Dec 2026 20:21:43 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 07 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -10767,7 +10821,7 @@
       <pubDate>Mon, 14 Dec 2026 00:33:10 GMT</pubDate>
       <gdacs:dateadded>Mon, 14 Dec 2026 00:33:10 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 22 Dec 2026 20:23:46 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 07 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -10821,7 +10875,7 @@
       <pubDate>Fri, 11 Dec 2026 16:05:53 GMT</pubDate>
       <gdacs:dateadded>Fri, 11 Dec 2026 16:05:53 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 22 Dec 2026 20:22:38 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 07 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -16212,2435 +16266,5 @@
         </gdacs:resource>
       </gdacs:resources>
     </item>
-    <item>
-      <title>Green forest fire notification in Togo</title>
-      <description>On 11/12/2026, a forest fire started in Togo,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034660</link>
-      <pubDate>Fri, 25 Dec 2026 20:14:24 GMT</pubDate>
-      <gdacs:dateadded>Fri, 25 Dec 2026 20:14:24 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:14:24 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 11 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034660</guid>
-      <geo:Point>
-        <geo:lat>9.054409038590201</geo:lat>
-        <geo:long>0.817146168107481</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-3.18285383189252 4.81714616810748 5.0544090385902 13.0544090385902</gdacs:bbox>
-      <georss:point>9.054409038590201 0.817146168107481</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034660/cap_1034660.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034660</gdacs:eventid>
-      <gdacs:episodeid>1</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5182">Green impact for forestfire in 5182 ha</gdacs:severity>
-      <gdacs:population unit="" value="3">3 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>TGO</gdacs:iso3>
-      <gdacs:country>Togo</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034660/rss_1034660.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in South Sudan</title>
-      <description>On 13/12/2026, a forest fire started in South Sudan,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034651</link>
-      <pubDate>Fri, 25 Dec 2026 20:09:51 GMT</pubDate>
-      <gdacs:dateadded>Fri, 25 Dec 2026 20:09:51 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:09:51 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034651</guid>
-      <geo:Point>
-        <geo:lat>5.8500777790950123</geo:lat>
-        <geo:long>27.783069830011407</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>23.7830698300114 31.7830698300114 1.85007777909501 9.85007777909501</gdacs:bbox>
-      <georss:point>5.8500777790950123 27.783069830011407</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034651/cap_1034651.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034651</gdacs:eventid>
-      <gdacs:episodeid>1</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5386">Green impact for forestfire in 5386 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>SSD</gdacs:iso3>
-      <gdacs:country>South Sudan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034651/rss_1034651.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Nigeria</title>
-      <description>On 09/12/2026, a forest fire started in Nigeria,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034633</link>
-      <pubDate>Sat, 19 Dec 2026 17:13:10 GMT</pubDate>
-      <gdacs:dateadded>Sat, 19 Dec 2026 17:13:10 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 24 Dec 2026 20:18:26 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Wed, 09 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034633</guid>
-      <geo:Point>
-        <geo:lat>8.4792427240750587</geo:lat>
-        <geo:long>5.4228381518829085</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>1.42283815188291 9.42283815188291 4.47924272407506 12.4792427240751</gdacs:bbox>
-      <georss:point>8.4792427240750587 5.4228381518829085</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034633/cap_1034633.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034633</gdacs:eventid>
-      <gdacs:episodeid>2</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5140">Green impact for forestfire in 5140 ha</gdacs:severity>
-      <gdacs:population unit="" value="97">97 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>NGA</gdacs:iso3>
-      <gdacs:country>Nigeria</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034633/rss_1034633.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Central African Republic, South Sudan</title>
-      <description>On 11/12/2026, a forest fire started in Central African Republic, South Sudan,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034631</link>
-      <pubDate>Sat, 19 Dec 2026 12:33:39 GMT</pubDate>
-      <gdacs:dateadded>Sat, 19 Dec 2026 12:33:39 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:14:17 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 11 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034631</guid>
-      <geo:Point>
-        <geo:lat>8.3419033791594615</geo:lat>
-        <geo:long>24.479049620650656</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>20.4790496206507 28.4790496206507 4.34190337915946 12.3419033791595</gdacs:bbox>
-      <georss:point>8.3419033791594615 24.479049620650656</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034631/cap_1034631.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034631</gdacs:eventid>
-      <gdacs:episodeid>3</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5144">Green impact for forestfire in 5144 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CAF</gdacs:iso3>
-      <gdacs:country>Central African Republic, South Sudan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034631/rss_1034631.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Nigeria</title>
-      <description>On 12/12/2026, a forest fire started in Nigeria,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034630</link>
-      <pubDate>Sat, 19 Dec 2026 16:34:20 GMT</pubDate>
-      <gdacs:dateadded>Sat, 19 Dec 2026 16:34:20 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:11:54 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sat, 12 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034630</guid>
-      <geo:Point>
-        <geo:lat>8.0441340782952651</geo:lat>
-        <geo:long>6.4848688647444233</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>2.48486886474442 10.4848688647444 4.04413407829527 12.0441340782953</gdacs:bbox>
-      <georss:point>8.0441340782952651 6.4848688647444233</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034630/cap_1034630.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034630</gdacs:eventid>
-      <gdacs:episodeid>2</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5218">Green impact for forestfire in 5218 ha</gdacs:severity>
-      <gdacs:population unit="" value="995">995 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>NGA</gdacs:iso3>
-      <gdacs:country>Nigeria</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034630/rss_1034630.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Uganda, South Sudan</title>
-      <description>On 12/12/2026, a forest fire started in Uganda, South Sudan,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034622</link>
-      <pubDate>Sat, 19 Dec 2026 12:28:02 GMT</pubDate>
-      <gdacs:dateadded>Sat, 19 Dec 2026 12:28:02 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:12:12 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sat, 12 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034622</guid>
-      <geo:Point>
-        <geo:lat>3.84619480637103</geo:lat>
-        <geo:long>31.899868432877504</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>27.8998684328775 35.8998684328775 -0.15380519362897 7.84619480637103</gdacs:bbox>
-      <georss:point>3.84619480637103 31.899868432877504</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034622/cap_1034622.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034622</gdacs:eventid>
-      <gdacs:episodeid>2</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="6646">Green impact for forestfire in 6646 ha</gdacs:severity>
-      <gdacs:population unit="" value="5">5 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>UGA</gdacs:iso3>
-      <gdacs:country>Uganda, South Sudan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034622/rss_1034622.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Central African Republic</title>
-      <description>On 13/12/2026, a forest fire started in Central African Republic,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034620</link>
-      <pubDate>Fri, 18 Dec 2026 16:12:42 GMT</pubDate>
-      <gdacs:dateadded>Fri, 18 Dec 2026 16:12:42 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sun, 20 Dec 2026 00:25:55 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034620</guid>
-      <geo:Point>
-        <geo:lat>7.0787621665524325</geo:lat>
-        <geo:long>24.963818875299147</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>20.9638188752991 28.9638188752991 3.07876216655243 11.0787621665524</gdacs:bbox>
-      <georss:point>7.0787621665524325 24.963818875299147</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034620/cap_1034620.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034620</gdacs:eventid>
-      <gdacs:episodeid>5</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="8007">Green impact for forestfire in 8007 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CAF</gdacs:iso3>
-      <gdacs:country>Central African Republic</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034620/rss_1034620.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in South Sudan</title>
-      <description>On 16/12/2026, a forest fire started in South Sudan,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034612</link>
-      <pubDate>Sat, 19 Dec 2026 12:02:57 GMT</pubDate>
-      <gdacs:dateadded>Sat, 19 Dec 2026 12:02:57 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:04:36 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Wed, 16 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>0</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034612</guid>
-      <geo:Point>
-        <geo:lat>7.2986100164266849</geo:lat>
-        <geo:long>31.022893503646578</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>27.0228935036466 35.0228935036466 3.29861001642668 11.2986100164267</gdacs:bbox>
-      <georss:point>7.2986100164266849 31.022893503646578</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034612/cap_1034612.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034612</gdacs:eventid>
-      <gdacs:episodeid>3</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="7981">Green impact for forestfire in 7981 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>SSD</gdacs:iso3>
-      <gdacs:country>South Sudan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034612/rss_1034612.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Ethiopia</title>
-      <description>On 17/12/2026, a forest fire started in Ethiopia,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034610</link>
-      <pubDate>Sat, 19 Dec 2026 16:02:49 GMT</pubDate>
-      <gdacs:dateadded>Sat, 19 Dec 2026 16:02:49 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:03:02 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Thu, 17 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>0</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034610</guid>
-      <geo:Point>
-        <geo:lat>7.3830017840081847</geo:lat>
-        <geo:long>34.479874152790316</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>30.4798741527903 38.4798741527903 3.38300178400818 11.3830017840082</gdacs:bbox>
-      <georss:point>7.3830017840081847 34.479874152790316</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034610/cap_1034610.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034610</gdacs:eventid>
-      <gdacs:episodeid>2</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5798">Green impact for forestfire in 5798 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>ETH</gdacs:iso3>
-      <gdacs:country>Ethiopia</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034610/rss_1034610.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Australia</title>
-      <description>On 15/12/2026, a forest fire started in Australia,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034600</link>
-      <pubDate>Fri, 18 Dec 2026 08:02:40 GMT</pubDate>
-      <gdacs:dateadded>Fri, 18 Dec 2026 08:02:40 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:05:44 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Tue, 15 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034600</guid>
-      <geo:Point>
-        <geo:lat>-17.576627563171684</geo:lat>
-        <geo:long>143.9250651756447</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>139.925065175645 147.925065175645 -21.5766275631717 -13.5766275631717</gdacs:bbox>
-      <georss:point>-17.576627563171684 143.9250651756447</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034600/cap_1034600.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034600</gdacs:eventid>
-      <gdacs:episodeid>3</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="6001">Green impact for forestfire in 6001 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>AUS</gdacs:iso3>
-      <gdacs:country>Australia</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034600/rss_1034600.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Ghana</title>
-      <description>On 07/12/2026, a forest fire started in Ghana,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034597</link>
-      <pubDate>Fri, 18 Dec 2026 17:18:21 GMT</pubDate>
-      <gdacs:dateadded>Fri, 18 Dec 2026 17:18:21 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Tue, 22 Dec 2026 20:21:51 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Mon, 07 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034597</guid>
-      <geo:Point>
-        <geo:lat>7.8075118632121221</geo:lat>
-        <geo:long>-0.61562120137720777</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-4.61562120137721 3.38437879862279 3.80751186321212 11.8075118632121</gdacs:bbox>
-      <georss:point>7.8075118632121221 -0.61562120137720777</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034597/cap_1034597.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034597</gdacs:eventid>
-      <gdacs:episodeid>3</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5587">Green impact for forestfire in 5587 ha</gdacs:severity>
-      <gdacs:population unit="" value="106">106 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>GHA</gdacs:iso3>
-      <gdacs:country>Ghana</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034597/rss_1034597.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Ghana</title>
-      <description>On 12/12/2026, a forest fire started in Ghana,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034592</link>
-      <pubDate>Fri, 18 Dec 2026 00:17:52 GMT</pubDate>
-      <gdacs:dateadded>Fri, 18 Dec 2026 00:17:52 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:11:51 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sat, 12 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034592</guid>
-      <geo:Point>
-        <geo:lat>9.13800012075615</geo:lat>
-        <geo:long>-0.88787526187711463</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-4.88787526187711 3.11212473812289 5.13800012075615 13.1380001207561</gdacs:bbox>
-      <georss:point>9.13800012075615 -0.88787526187711463</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034592/cap_1034592.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034592</gdacs:eventid>
-      <gdacs:episodeid>4</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="6991">Green impact for forestfire in 6991 ha</gdacs:severity>
-      <gdacs:population unit="" value="56">56 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>GHA</gdacs:iso3>
-      <gdacs:country>Ghana</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034592/rss_1034592.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Australia</title>
-      <description>On 13/12/2026, a forest fire started in Australia,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034590</link>
-      <pubDate>Thu, 17 Dec 2026 20:14:37 GMT</pubDate>
-      <gdacs:dateadded>Thu, 17 Dec 2026 20:14:37 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:09:29 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034590</guid>
-      <geo:Point>
-        <geo:lat>-19.456348131389682</geo:lat>
-        <geo:long>142.64746587784273</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>138.647465877843 146.647465877843 -23.4563481313897 -15.4563481313897</gdacs:bbox>
-      <georss:point>-19.456348131389682 142.64746587784273</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034590/cap_1034590.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034590</gdacs:eventid>
-      <gdacs:episodeid>6</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="6276">Green impact for forestfire in 6276 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>AUS</gdacs:iso3>
-      <gdacs:country>Australia</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034590/rss_1034590.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Australia</title>
-      <description>On 13/12/2026, a forest fire started in Australia,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034589</link>
-      <pubDate>Thu, 17 Dec 2026 20:12:09 GMT</pubDate>
-      <gdacs:dateadded>Thu, 17 Dec 2026 20:12:09 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:09:43 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034589</guid>
-      <geo:Point>
-        <geo:lat>-14.906395820941064</geo:lat>
-        <geo:long>143.70279274676139</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>139.702792746761 147.702792746761 -18.9063958209411 -10.9063958209411</gdacs:bbox>
-      <georss:point>-14.906395820941064 143.70279274676139</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034589/cap_1034589.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034589</gdacs:eventid>
-      <gdacs:episodeid>6</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="6010">Green impact for forestfire in 6010 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>AUS</gdacs:iso3>
-      <gdacs:country>Australia</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034589/rss_1034589.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in South Sudan</title>
-      <description>On 10/12/2026, a forest fire started in South Sudan,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034581</link>
-      <pubDate>Thu, 17 Dec 2026 16:28:41 GMT</pubDate>
-      <gdacs:dateadded>Thu, 17 Dec 2026 16:28:41 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:15:34 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Thu, 10 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034581</guid>
-      <geo:Point>
-        <geo:lat>5.6706453480257393</geo:lat>
-        <geo:long>28.974357178377055</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>24.9743571783771 32.9743571783771 1.67064534802574 9.67064534802574</gdacs:bbox>
-      <georss:point>5.6706453480257393 28.974357178377055</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034581/cap_1034581.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034581</gdacs:eventid>
-      <gdacs:episodeid>5</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="14488">Green impact for forestfire in 14488 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>SSD</gdacs:iso3>
-      <gdacs:country>South Sudan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034581/rss_1034581.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Australia</title>
-      <description>On 14/12/2026, a forest fire started in Australia,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034571</link>
-      <pubDate>Thu, 17 Dec 2026 12:05:41 GMT</pubDate>
-      <gdacs:dateadded>Thu, 17 Dec 2026 12:05:41 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:07:10 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Mon, 14 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034571</guid>
-      <geo:Point>
-        <geo:lat>-17.623068281603931</geo:lat>
-        <geo:long>143.83091724329924</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>139.830917243299 147.830917243299 -21.6230682816039 -13.6230682816039</gdacs:bbox>
-      <georss:point>-17.623068281603931 143.83091724329924</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034571/cap_1034571.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034571</gdacs:eventid>
-      <gdacs:episodeid>5</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="8134">Green impact for forestfire in 8134 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>AUS</gdacs:iso3>
-      <gdacs:country>Australia</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034571/rss_1034571.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Côte d'Ivoire, Burkina Faso</title>
-      <description>On 09/12/2026, a forest fire started in Côte d'Ivoire, Burkina Faso,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034569</link>
-      <pubDate>Sat, 19 Dec 2026 17:16:55 GMT</pubDate>
-      <gdacs:dateadded>Sat, 19 Dec 2026 17:16:55 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 24 Dec 2026 20:17:45 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Wed, 09 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034569</guid>
-      <geo:Point>
-        <geo:lat>9.4394867970983523</geo:lat>
-        <geo:long>-4.2696922519831579</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-8.26969225198316 -0.269692251983158 5.43948679709835 13.4394867970984</gdacs:bbox>
-      <georss:point>9.4394867970983523 -4.2696922519831579</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034569/cap_1034569.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034569</gdacs:eventid>
-      <gdacs:episodeid>2</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5074">Green impact for forestfire in 5074 ha</gdacs:severity>
-      <gdacs:population unit="" value="2">2 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CIV</gdacs:iso3>
-      <gdacs:country>Côte d'Ivoire, Burkina Faso</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034569/rss_1034569.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Australia</title>
-      <description>On 13/12/2026, a forest fire started in Australia,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034561</link>
-      <pubDate>Thu, 17 Dec 2026 08:02:57 GMT</pubDate>
-      <gdacs:dateadded>Thu, 17 Dec 2026 08:02:57 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:09:09 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034561</guid>
-      <geo:Point>
-        <geo:lat>-17.688084892955995</geo:lat>
-        <geo:long>143.90169972891266</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>139.901699728913 147.901699728913 -21.688084892956 -13.688084892956</gdacs:bbox>
-      <georss:point>-17.688084892955995 143.90169972891266</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034561/cap_1034561.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034561</gdacs:eventid>
-      <gdacs:episodeid>8</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="7371">Green impact for forestfire in 7371 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>AUS</gdacs:iso3>
-      <gdacs:country>Australia</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034561/rss_1034561.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Ghana</title>
-      <description>On 05/12/2026, a forest fire started in Ghana,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034554</link>
-      <pubDate>Thu, 17 Dec 2026 05:07:04 GMT</pubDate>
-      <gdacs:dateadded>Thu, 17 Dec 2026 05:07:04 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sun, 20 Dec 2026 21:51:11 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sat, 05 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034554</guid>
-      <geo:Point>
-        <geo:lat>9.2449008054849369</geo:lat>
-        <geo:long>-1.4135360229371994</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-5.4135360229372 2.5864639770628 5.24490080548494 13.2449008054849</gdacs:bbox>
-      <georss:point>9.2449008054849369 -1.4135360229371994</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034554/cap_1034554.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034554</gdacs:eventid>
-      <gdacs:episodeid>7</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="8400">Green impact for forestfire in 8400 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>GHA</gdacs:iso3>
-      <gdacs:country>Ghana</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034554/rss_1034554.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Central African Republic</title>
-      <description>On 11/12/2026, a forest fire started in Central African Republic,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034548</link>
-      <pubDate>Sat, 19 Dec 2026 12:29:55 GMT</pubDate>
-      <gdacs:dateadded>Sat, 19 Dec 2026 12:29:55 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:13:06 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 11 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034548</guid>
-      <geo:Point>
-        <geo:lat>8.07556276378015</geo:lat>
-        <geo:long>23.920864586448275</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>19.9208645864483 27.9208645864483 4.07556276378015 12.0755627637801</gdacs:bbox>
-      <georss:point>8.07556276378015 23.920864586448275</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034548/cap_1034548.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034548</gdacs:eventid>
-      <gdacs:episodeid>3</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="8116">Green impact for forestfire in 8116 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CAF</gdacs:iso3>
-      <gdacs:country>Central African Republic</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034548/rss_1034548.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Central African Republic</title>
-      <description>On 12/12/2026, a forest fire started in Central African Republic,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034540</link>
-      <pubDate>Thu, 17 Dec 2026 12:23:51 GMT</pubDate>
-      <gdacs:dateadded>Thu, 17 Dec 2026 12:23:51 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:11:46 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sat, 12 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034540</guid>
-      <geo:Point>
-        <geo:lat>7.9864463792325324</geo:lat>
-        <geo:long>18.91294827393876</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>14.9129482739388 22.9129482739388 3.98644637923253 11.9864463792325</gdacs:bbox>
-      <georss:point>7.9864463792325324 18.91294827393876</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034540/cap_1034540.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034540</gdacs:eventid>
-      <gdacs:episodeid>4</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="7014">Green impact for forestfire in 7014 ha</gdacs:severity>
-      <gdacs:population unit="" value="3">3 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CAF</gdacs:iso3>
-      <gdacs:country>Central African Republic</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034540/rss_1034540.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Australia</title>
-      <description>On 13/12/2026, a forest fire started in Australia,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034530</link>
-      <pubDate>Wed, 16 Dec 2026 16:01:34 GMT</pubDate>
-      <gdacs:dateadded>Wed, 16 Dec 2026 16:01:34 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:09:02 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034530</guid>
-      <geo:Point>
-        <geo:lat>-16.727079241331669</geo:lat>
-        <geo:long>144.1846674980321</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>140.184667498032 148.184667498032 -20.7270792413317 -12.7270792413317</gdacs:bbox>
-      <georss:point>-16.727079241331669 144.1846674980321</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034530/cap_1034530.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034530</gdacs:eventid>
-      <gdacs:episodeid>11</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="7816">Green impact for forestfire in 7816 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>AUS</gdacs:iso3>
-      <gdacs:country>Australia</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034530/rss_1034530.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Australia</title>
-      <description>On 16/12/2026, a forest fire started in Australia,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034528</link>
-      <pubDate>Wed, 16 Dec 2026 16:00:47 GMT</pubDate>
-      <gdacs:dateadded>Wed, 16 Dec 2026 16:00:47 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:04:58 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Wed, 16 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>0</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034528</guid>
-      <geo:Point>
-        <geo:lat>-16.130165743737507</geo:lat>
-        <geo:long>143.05262918114434</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>139.052629181144 147.052629181144 -20.1301657437375 -12.1301657437375</gdacs:bbox>
-      <georss:point>-16.130165743737507 143.05262918114434</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034528/cap_1034528.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034528</gdacs:eventid>
-      <gdacs:episodeid>12</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="19440">Green impact for forestfire in 19440 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>AUS</gdacs:iso3>
-      <gdacs:country>Australia</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034528/rss_1034528.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Central African Republic</title>
-      <description>On 12/12/2026, a forest fire started in Central African Republic,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034524</link>
-      <pubDate>Wed, 16 Dec 2026 16:03:27 GMT</pubDate>
-      <gdacs:dateadded>Wed, 16 Dec 2026 16:03:27 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:12:30 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sat, 12 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034524</guid>
-      <geo:Point>
-        <geo:lat>7.7273015877269158</geo:lat>
-        <geo:long>24.649711817040739</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>20.6497118170407 28.6497118170407 3.72730158772692 11.7273015877269</gdacs:bbox>
-      <georss:point>7.7273015877269158 24.649711817040739</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034524/cap_1034524.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034524</gdacs:eventid>
-      <gdacs:episodeid>10</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="8322">Green impact for forestfire in 8322 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CAF</gdacs:iso3>
-      <gdacs:country>Central African Republic</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034524/rss_1034524.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Nigeria</title>
-      <description>On 04/12/2026, a forest fire started in Nigeria,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034520</link>
-      <pubDate>Wed, 16 Dec 2026 17:25:52 GMT</pubDate>
-      <gdacs:dateadded>Wed, 16 Dec 2026 17:25:52 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 19 Dec 2026 22:30:10 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 04 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034520</guid>
-      <geo:Point>
-        <geo:lat>7.6460925931189383</geo:lat>
-        <geo:long>8.1597056534668742</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>4.15970565346687 12.1597056534669 3.64609259311894 11.6460925931189</gdacs:bbox>
-      <georss:point>7.6460925931189383 8.1597056534668742</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034520/cap_1034520.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034520</gdacs:eventid>
-      <gdacs:episodeid>5</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="10199">Green impact for forestfire in 10199 ha</gdacs:severity>
-      <gdacs:population unit="" value="4962">4962 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>NGA</gdacs:iso3>
-      <gdacs:country>Nigeria</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034520/rss_1034520.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in South Sudan</title>
-      <description>On 04/12/2026, a forest fire started in South Sudan,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034519</link>
-      <pubDate>Wed, 16 Dec 2026 17:36:41 GMT</pubDate>
-      <gdacs:dateadded>Wed, 16 Dec 2026 17:36:41 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 19 Dec 2026 22:36:20 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 04 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034519</guid>
-      <geo:Point>
-        <geo:lat>6.61888293069621</geo:lat>
-        <geo:long>27.128057471396648</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>23.1280574713966 31.1280574713966 2.61888293069621 10.6188829306962</gdacs:bbox>
-      <georss:point>6.61888293069621 27.128057471396648</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034519/cap_1034519.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034519</gdacs:eventid>
-      <gdacs:episodeid>9</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="6631">Green impact for forestfire in 6631 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>SSD</gdacs:iso3>
-      <gdacs:country>South Sudan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034519/rss_1034519.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Australia</title>
-      <description>On 09/12/2026, a forest fire started in Australia,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034497</link>
-      <pubDate>Wed, 16 Dec 2026 08:11:24 GMT</pubDate>
-      <gdacs:dateadded>Wed, 16 Dec 2026 08:11:24 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 24 Dec 2026 20:17:36 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Wed, 09 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034497</guid>
-      <geo:Point>
-        <geo:lat>-32.432798811334614</geo:lat>
-        <geo:long>120.99795705423651</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>116.997957054237 124.997957054237 -36.4327988113346 -28.4327988113346</gdacs:bbox>
-      <georss:point>-32.432798811334614 120.99795705423651</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034497/cap_1034497.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034497</gdacs:eventid>
-      <gdacs:episodeid>4</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5897">Green impact for forestfire in 5897 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>AUS</gdacs:iso3>
-      <gdacs:country>Australia</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034497/rss_1034497.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in South Sudan</title>
-      <description>On 09/12/2026, a forest fire started in South Sudan,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034496</link>
-      <pubDate>Tue, 15 Dec 2026 16:13:51 GMT</pubDate>
-      <gdacs:dateadded>Tue, 15 Dec 2026 16:13:51 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 24 Dec 2026 20:18:30 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Wed, 09 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034496</guid>
-      <geo:Point>
-        <geo:lat>5.3516414906592837</geo:lat>
-        <geo:long>29.974978999893892</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>25.9749789998939 33.9749789998939 1.35164149065928 9.35164149065928</gdacs:bbox>
-      <georss:point>5.3516414906592837 29.974978999893892</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034496/cap_1034496.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034496</gdacs:eventid>
-      <gdacs:episodeid>6</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="10199">Green impact for forestfire in 10199 ha</gdacs:severity>
-      <gdacs:population unit="" value="2">2 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>SSD</gdacs:iso3>
-      <gdacs:country>South Sudan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034496/rss_1034496.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in India</title>
-      <description>On 04/12/2026, a forest fire started in India,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034486</link>
-      <pubDate>Wed, 16 Dec 2026 08:27:55 GMT</pubDate>
-      <gdacs:dateadded>Wed, 16 Dec 2026 08:27:55 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 19 Dec 2026 22:35:13 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 04 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034486</guid>
-      <geo:Point>
-        <geo:lat>25.168478615964283</geo:lat>
-        <geo:long>84.028823819286373</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>80.0288238192864 88.0288238192864 21.1684786159643 29.1684786159643</gdacs:bbox>
-      <georss:point>25.168478615964283 84.028823819286373</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034486/cap_1034486.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034486</gdacs:eventid>
-      <gdacs:episodeid>8</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="6601">Green impact for forestfire in 6601 ha</gdacs:severity>
-      <gdacs:population unit="" value="34420">34420 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>IND</gdacs:iso3>
-      <gdacs:country>India</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034486/rss_1034486.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Australia</title>
-      <description>On 11/12/2026, a forest fire started in Australia,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034485</link>
-      <pubDate>Tue, 15 Dec 2026 12:07:14 GMT</pubDate>
-      <gdacs:dateadded>Tue, 15 Dec 2026 12:07:14 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:13:20 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 11 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034485</guid>
-      <geo:Point>
-        <geo:lat>-33.054203131938841</geo:lat>
-        <geo:long>120.6881747925279</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>116.688174792528 124.688174792528 -37.0542031319388 -29.0542031319388</gdacs:bbox>
-      <georss:point>-33.054203131938841 120.6881747925279</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034485/cap_1034485.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034485</gdacs:eventid>
-      <gdacs:episodeid>7</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="10934">Green impact for forestfire in 10934 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>AUS</gdacs:iso3>
-      <gdacs:country>Australia</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034485/rss_1034485.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Central African Republic</title>
-      <description>On 04/12/2026, a forest fire started in Central African Republic,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034465</link>
-      <pubDate>Mon, 14 Dec 2026 17:07:21 GMT</pubDate>
-      <gdacs:dateadded>Mon, 14 Dec 2026 17:07:21 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 19 Dec 2026 22:31:46 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 04 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034465</guid>
-      <geo:Point>
-        <geo:lat>8.8255584357095476</geo:lat>
-        <geo:long>22.143500540582572</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>18.1435005405826 26.1435005405826 4.82555843570955 12.8255584357095</gdacs:bbox>
-      <georss:point>8.8255584357095476 22.143500540582572</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034465/cap_1034465.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034465</gdacs:eventid>
-      <gdacs:episodeid>10</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="6041">Green impact for forestfire in 6041 ha</gdacs:severity>
-      <gdacs:population unit="" value="1">1 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CAF</gdacs:iso3>
-      <gdacs:country>Central African Republic</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034465/rss_1034465.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Cameroon, Chad</title>
-      <description>On 10/12/2026, a forest fire started in Cameroon, Chad,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034448</link>
-      <pubDate>Mon, 14 Dec 2026 12:09:40 GMT</pubDate>
-      <gdacs:dateadded>Mon, 14 Dec 2026 12:09:40 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:15:00 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Thu, 10 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034448</guid>
-      <geo:Point>
-        <geo:lat>8.4564425922753177</geo:lat>
-        <geo:long>14.846820887391475</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>10.8468208873915 18.8468208873915 4.45644259227532 12.4564425922753</gdacs:bbox>
-      <georss:point>8.4564425922753177 14.846820887391475</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034448/cap_1034448.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034448</gdacs:eventid>
-      <gdacs:episodeid>11</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="7258">Green impact for forestfire in 7258 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CMR</gdacs:iso3>
-      <gdacs:country>Cameroon, Chad</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034448/rss_1034448.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in South Sudan</title>
-      <description>On 07/12/2026, a forest fire started in South Sudan,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034445</link>
-      <pubDate>Wed, 16 Dec 2026 16:42:01 GMT</pubDate>
-      <gdacs:dateadded>Wed, 16 Dec 2026 16:42:01 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Tue, 22 Dec 2026 20:21:37 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Mon, 07 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034445</guid>
-      <geo:Point>
-        <geo:lat>6.7248099631140379</geo:lat>
-        <geo:long>27.234523228941388</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>23.2345232289414 31.2345232289414 2.72480996311404 10.724809963114</gdacs:bbox>
-      <georss:point>6.7248099631140379 27.234523228941388</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034445/cap_1034445.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034445</gdacs:eventid>
-      <gdacs:episodeid>9</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="8346">Green impact for forestfire in 8346 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>SSD</gdacs:iso3>
-      <gdacs:country>South Sudan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034445/rss_1034445.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Australia</title>
-      <description>On 11/12/2026, a forest fire started in Australia,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034436</link>
-      <pubDate>Sun, 13 Dec 2026 16:02:09 GMT</pubDate>
-      <gdacs:dateadded>Sun, 13 Dec 2026 16:02:09 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:13:46 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 11 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034436</guid>
-      <geo:Point>
-        <geo:lat>-20.083656076457768</geo:lat>
-        <geo:long>143.52102364838211</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>139.521023648382 147.521023648382 -24.0836560764578 -16.0836560764578</gdacs:bbox>
-      <georss:point>-20.083656076457768 143.52102364838211</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034436/cap_1034436.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034436</gdacs:eventid>
-      <gdacs:episodeid>25</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="24248">Green impact for forestfire in 24248 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>AUS</gdacs:iso3>
-      <gdacs:country>Australia</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034436/rss_1034436.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Ghana</title>
-      <description>On 08/12/2026, a forest fire started in Ghana,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034428</link>
-      <pubDate>Sun, 13 Dec 2026 00:05:40 GMT</pubDate>
-      <gdacs:dateadded>Sun, 13 Dec 2026 00:05:40 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Wed, 23 Dec 2026 20:18:27 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Tue, 08 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034428</guid>
-      <geo:Point>
-        <geo:lat>8.3150426715301311</geo:lat>
-        <geo:long>-0.50543136331466065</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-4.50543136331466 3.49456863668534 4.31504267153013 12.3150426715301</gdacs:bbox>
-      <georss:point>8.3150426715301311 -0.50543136331466065</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034428/cap_1034428.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034428</gdacs:eventid>
-      <gdacs:episodeid>8</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5940">Green impact for forestfire in 5940 ha</gdacs:severity>
-      <gdacs:population unit="" value="72">72 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>GHA</gdacs:iso3>
-      <gdacs:country>Ghana</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034428/rss_1034428.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Central African Republic</title>
-      <description>On 04/12/2026, a forest fire started in Central African Republic,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034426</link>
-      <pubDate>Sun, 13 Dec 2026 13:00:59 GMT</pubDate>
-      <gdacs:dateadded>Sun, 13 Dec 2026 13:00:59 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 19 Dec 2026 22:32:19 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 04 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034426</guid>
-      <geo:Point>
-        <geo:lat>8.8496403260525529</geo:lat>
-        <geo:long>21.240689643730818</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>17.2406896437308 25.2406896437308 4.84964032605255 12.8496403260526</gdacs:bbox>
-      <georss:point>8.8496403260525529 21.240689643730818</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034426/cap_1034426.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034426</gdacs:eventid>
-      <gdacs:episodeid>14</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="13456">Green impact for forestfire in 13456 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CAF</gdacs:iso3>
-      <gdacs:country>Central African Republic</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034426/rss_1034426.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Australia</title>
-      <description>On 07/12/2026, a forest fire started in Australia,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034390</link>
-      <pubDate>Fri, 11 Dec 2026 12:13:57 GMT</pubDate>
-      <gdacs:dateadded>Fri, 11 Dec 2026 12:13:57 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Tue, 22 Dec 2026 20:23:35 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Mon, 07 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034390</guid>
-      <geo:Point>
-        <geo:lat>-32.32108644524051</geo:lat>
-        <geo:long>119.87583440672205</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>115.875834406722 123.875834406722 -36.3210864452405 -28.3210864452405</gdacs:bbox>
-      <georss:point>-32.32108644524051 119.87583440672205</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034390/cap_1034390.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034390</gdacs:eventid>
-      <gdacs:episodeid>17</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="17851">Green impact for forestfire in 17851 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>AUS</gdacs:iso3>
-      <gdacs:country>Australia</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034390/rss_1034390.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in South Sudan</title>
-      <description>On 04/12/2026, a forest fire started in South Sudan,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034378</link>
-      <pubDate>Fri, 11 Dec 2026 12:24:53 GMT</pubDate>
-      <gdacs:dateadded>Fri, 11 Dec 2026 12:24:53 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 19 Dec 2026 22:32:51 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 04 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034378</guid>
-      <geo:Point>
-        <geo:lat>9.1836518839087109</geo:lat>
-        <geo:long>31.1843286446603</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>27.1843286446603 35.1843286446603 5.18365188390871 13.1836518839087</gdacs:bbox>
-      <georss:point>9.1836518839087109 31.1843286446603</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034378/cap_1034378.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034378</gdacs:eventid>
-      <gdacs:episodeid>16</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="7957">Green impact for forestfire in 7957 ha</gdacs:severity>
-      <gdacs:population unit="" value="421">421 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>SSD</gdacs:iso3>
-      <gdacs:country>South Sudan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034378/rss_1034378.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in South Sudan</title>
-      <description>On 07/12/2026, a forest fire started in South Sudan,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034366</link>
-      <pubDate>Fri, 11 Dec 2026 16:06:19 GMT</pubDate>
-      <gdacs:dateadded>Fri, 11 Dec 2026 16:06:19 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Tue, 22 Dec 2026 20:23:14 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Mon, 07 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034366</guid>
-      <geo:Point>
-        <geo:lat>6.3196217044021434</geo:lat>
-        <geo:long>28.35743306814819</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>24.3574330681482 32.3574330681482 2.31962170440214 10.3196217044021</gdacs:bbox>
-      <georss:point>6.3196217044021434 28.35743306814819</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034366/cap_1034366.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034366</gdacs:eventid>
-      <gdacs:episodeid>15</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="14167">Green impact for forestfire in 14167 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>SSD</gdacs:iso3>
-      <gdacs:country>South Sudan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034366/rss_1034366.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Benin, Burkina Faso</title>
-      <description>On 05/12/2026, a forest fire started in Benin, Burkina Faso,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034324</link>
-      <pubDate>Wed, 09 Dec 2026 00:12:58 GMT</pubDate>
-      <gdacs:dateadded>Wed, 09 Dec 2026 00:12:58 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sun, 20 Dec 2026 21:49:51 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sat, 05 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034324</guid>
-      <geo:Point>
-        <geo:lat>10.979899393849013</geo:lat>
-        <geo:long>1.3512214623535335</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-2.64877853764647 5.35122146235353 6.97989939384901 14.979899393849</gdacs:bbox>
-      <georss:point>10.979899393849013 1.3512214623535335</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034324/cap_1034324.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034324</gdacs:eventid>
-      <gdacs:episodeid>21</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="18935">Green impact for forestfire in 18935 ha</gdacs:severity>
-      <gdacs:population unit="" value="10">10 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>BEN</gdacs:iso3>
-      <gdacs:country>Benin, Burkina Faso</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034324/rss_1034324.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in South Sudan</title>
-      <description>On 04/12/2026, a forest fire started in South Sudan,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034318</link>
-      <pubDate>Tue, 08 Dec 2026 16:14:49 GMT</pubDate>
-      <gdacs:dateadded>Tue, 08 Dec 2026 16:14:49 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 19 Dec 2026 13:57:26 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 04 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034318</guid>
-      <geo:Point>
-        <geo:lat>6.7929892076696978</geo:lat>
-        <geo:long>26.980503906831757</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>22.9805039068318 30.9805039068318 2.7929892076697 10.7929892076697</gdacs:bbox>
-      <georss:point>6.7929892076696978 26.980503906831757</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034318/cap_1034318.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034318</gdacs:eventid>
-      <gdacs:episodeid>20</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="13644">Green impact for forestfire in 13644 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>SSD</gdacs:iso3>
-      <gdacs:country>South Sudan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034318/rss_1034318.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in South Sudan</title>
-      <description>On 07/12/2026, a forest fire started in South Sudan,  until 19/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034309</link>
-      <pubDate>Wed, 09 Dec 2026 00:01:54 GMT</pubDate>
-      <gdacs:dateadded>Wed, 09 Dec 2026 00:01:54 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Tue, 22 Dec 2026 20:23:40 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Mon, 07 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034309</guid>
-      <geo:Point>
-        <geo:lat>6.0383131079700911</geo:lat>
-        <geo:long>29.276575528693709</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>25.2765755286937 33.2765755286937 2.03831310797009 10.0383131079701</gdacs:bbox>
-      <georss:point>6.0383131079700911 29.276575528693709</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034309/cap_1034309.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034309</gdacs:eventid>
-      <gdacs:episodeid>19</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="20372">Green impact for forestfire in 20372 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>SSD</gdacs:iso3>
-      <gdacs:country>South Sudan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034309/rss_1034309.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green earthquake (Magnitude 4.9M, Depth:10km) in Afghanistan 18/12/2026 23:21 UTC, 10 million in 100km.</title>
-      <description>On 12/18/2026 11:21:32 PM, an earthquake occurred in Afghanistan potentially affecting 10 million in 100km. The earthquake had Magnitude 4.9M, Depth:10km.</description>
-      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1753272_1.png" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583284</link>
-      <pubDate>Fri, 18 Dec 2026 23:57:43 GMT</pubDate>
-      <gdacs:dateadded>Fri, 18 Dec 2026 23:57:43 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 19 Dec 2026 00:01:43 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 18 Dec 2026 23:21:32 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 18 Dec 2026 23:21:32 GMT</gdacs:todate>
-      <gdacs:durationinweek>0</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>EQ1</dc:subject>
-      <guid isPermaLink="false">EQ1583284</guid>
-      <geo:Point>
-        <geo:lat>34.9484</geo:lat>
-        <geo:long>69.0005</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>65.0005 73.0005 30.9484 38.9484</gdacs:bbox>
-      <georss:point>34.9484 69.0005</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1583284/cap_1583284.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
-      <gdacs:version>1</gdacs:version>
-      <gdacs:eventtype>EQ</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>0</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1583284</gdacs:eventid>
-      <gdacs:episodeid>1753272</gdacs:episodeid>
-      <gdacs:calculationtype>earthquakeonly</gdacs:calculationtype>
-      <gdacs:severity unit="M" value="4.9">Magnitude 4.9M, Depth:10km</gdacs:severity>
-      <gdacs:population unit="in MMI V" value="16237">20 thousand in MMI V</gdacs:population>
-      <gdacs:vulnerability value="4.63518629614819" />
-      <gdacs:iso3>AFG</gdacs:iso3>
-      <gdacs:country>Afghanistan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/EQ/1583284/rss_1583284.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green earthquake (Magnitude 5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 23:00 UTC, No people affected in 100km.</title>
-      <description>On 12/18/2026 11:00:13 PM, an earthquake occurred in Central Mid-Atlantic Ridge potentially affecting No people affected in 100km. The earthquake had Magnitude 5M, Depth:10km.</description>
-      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1753268_1.png" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583282</link>
-      <pubDate>Fri, 18 Dec 2026 23:35:03 GMT</pubDate>
-      <gdacs:dateadded>Fri, 18 Dec 2026 23:35:03 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 18 Dec 2026 23:35:04 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 18 Dec 2026 23:00:13 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 18 Dec 2026 23:00:13 GMT</gdacs:todate>
-      <gdacs:durationinweek>0</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>EQ1</dc:subject>
-      <guid isPermaLink="false">EQ1583282</guid>
-      <geo:Point>
-        <geo:lat>1.0695</geo:lat>
-        <geo:long>-26.4298</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-30.4298 -22.4298 -2.9305 5.0695</gdacs:bbox>
-      <georss:point>1.0695 -26.4298</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1583282/cap_1583282.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
-      <gdacs:version>1</gdacs:version>
-      <gdacs:eventtype>EQ</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>0</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1583282</gdacs:eventid>
-      <gdacs:episodeid>1753268</gdacs:episodeid>
-      <gdacs:calculationtype>earthquakeonly</gdacs:calculationtype>
-      <gdacs:severity unit="M" value="5">Magnitude 5M, Depth:10km</gdacs:severity>
-      <gdacs:population unit="in MMI -" value="0" />
-      <gdacs:vulnerability value="1.3145341380124" />
-      <gdacs:iso3 />
-      <gdacs:country>Central Mid-Atlantic Ridge</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/EQ/1583282/rss_1583282.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green earthquake (Magnitude 5.1M, Depth:202.816km) in Argentina 18/12/2026 22:38 UTC, 10 thousand in 100km.</title>
-      <description>On 12/18/2026 10:38:17 PM, an earthquake occurred in Argentina potentially affecting 10 thousand in 100km. The earthquake had Magnitude 5.1M, Depth:202.816km.</description>
-      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1753260_1.png" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583278</link>
-      <pubDate>Fri, 18 Dec 2026 22:54:43 GMT</pubDate>
-      <gdacs:dateadded>Fri, 18 Dec 2026 22:54:43 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 18 Dec 2026 23:18:28 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 18 Dec 2026 22:38:17 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 18 Dec 2026 22:38:17 GMT</gdacs:todate>
-      <gdacs:durationinweek>0</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>EQ1</dc:subject>
-      <guid isPermaLink="false">EQ1583278</guid>
-      <geo:Point>
-        <geo:lat>-23.1934</geo:lat>
-        <geo:long>-66.6654</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-70.6654 -62.6654 -27.1934 -19.1934</gdacs:bbox>
-      <georss:point>-23.1934 -66.6654</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1583278/cap_1583278.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
-      <gdacs:version>1</gdacs:version>
-      <gdacs:eventtype>EQ</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>0</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1583278</gdacs:eventid>
-      <gdacs:episodeid>1753260</gdacs:episodeid>
-      <gdacs:calculationtype>earthquakeonly</gdacs:calculationtype>
-      <gdacs:severity unit="M" value="5.1">Magnitude 5.1M, Depth:202.8km</gdacs:severity>
-      <gdacs:population unit="in MMI III" value="16882">20 thousand in MMI III</gdacs:population>
-      <gdacs:vulnerability value="1.3145341380124" />
-      <gdacs:iso3>ARG</gdacs:iso3>
-      <gdacs:country>Argentina</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/EQ/1583278/rss_1583278.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
   </channel>
-</rss><!--End 12/25/2026 10:29:43 PM-->
+</rss><!--End 12/26/2026 2:40:22 AM-->
