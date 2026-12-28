@@ -20,7 +20,6 @@ FEEDS = {
     'gdacsEq3m': ('gdacs', 'https://www.gdacs.org/xml/rss_eq_3m.xml'),
     'gdacsTc3m': ('gdacs', 'https://www.gdacs.org/xml/rss_tc_3m.xml'),
     'gdacsFl3m': ('gdacs', 'https://www.gdacs.org/xml/rss_fl_3m.xml'),
-    'ercc': ('ercc', 'https://erccportal.jrc.ec.europa.eu/API/ERCC/Maps/GetLatestDailyMapRss'),
     'copernicus': ('copernicus', 'https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations-info/?limit=50'),
     'usgs': ('usgs', 'https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.atom'),
     'reliefweb': ('reliefweb', 'https://api.reliefweb.int/v2/reports'),

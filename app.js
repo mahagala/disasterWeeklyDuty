@@ -157,7 +157,7 @@ function xmlGetVal(el, localName) {
   if (nodes && nodes.length > 0) return nodes[0].textContent.trim();
   
   // 嘗試使用帶有常見命名空間的 getElementsByTagName
-  const nsPrefixes = ["gdacs", "geo", "georss", "ercc"];
+  const nsPrefixes = ["gdacs", "geo", "georss"];
   for (let prefix of nsPrefixes) {
     nodes = el.getElementsByTagName(`${prefix}:${localName}`);
     if (nodes && nodes.length > 0) return nodes[0].textContent.trim();
@@ -854,19 +854,10 @@ function setupEventListeners() {
 }
 
 // --- 同網域資料載入：官方來源由 GitHub Actions 定時下載 ---
-const SOURCE_NAMES = { gdacs: 'GDACS', ercc: 'ERCC', copernicus: 'Copernicus 快速製圖', usgs: 'USGS', reliefweb: 'ReliefWeb' };
-const FEED_PARSERS = { gdacs: parseGdacsRSS, ercc: parseErccRSS, copernicus: parseCopernicusAPI, usgs: parseUsgsAtom, reliefweb: parseReliefWebAPI };
+const SOURCE_NAMES = { gdacs: 'GDACS', copernicus: 'Copernicus 快速製圖', usgs: 'USGS', reliefweb: 'ReliefWeb' };
+const FEED_PARSERS = { gdacs: parseGdacsRSS, copernicus: parseCopernicusAPI, usgs: parseUsgsAtom, reliefweb: parseReliefWebAPI };
 let loadingData = false;
 let sourceDetails = {};
-let erccLastSuccessAt = null;
-let erccStale = false;
-
-function erccLastSuccessText() {
-  return erccLastSuccessAt
-    ? `${new Date(erccLastSuccessAt).toLocaleString('zh-TW', { timeZone: 'Asia/Taipei', hour12: false })}（台灣時間）`
-    : '尚無成功紀錄';
-}
-
 async function fetchSiteData(path, asJson = false, expectedHash = null) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 20000);
@@ -897,12 +888,6 @@ function updateSourceStatus(sourceId, status, message = '') {
   if (status !== 'loading') el.classList.add(status);
   el.title = message || '讀取網站資料中';
   el.setAttribute('aria-label', `${SOURCE_NAMES[sourceId]}：${el.title}`);
-  if (sourceId === 'ercc' && status !== 'loading') {
-    erccStale = status === 'stale';
-    const notice = document.getElementById('ercc-stale-label');
-    notice.textContent = erccStale ? `（舊資料；最後成功更新：${erccLastSuccessText()}）` : '';
-    notice.classList.toggle('hidden', !erccStale);
-  }
   if (message) sourceDetails[sourceId] = message;
 }
 
@@ -941,14 +926,9 @@ async function loadData() {
       if (!entries.length) {
         const available = allDisasters.some(item => item.source === name);
         if (available) hasStaleData = true;
-        const message = source === 'ercc'
-          ? `${available ? '舊資料；' : ''}缺少資料索引；最後成功更新：${erccLastSuccessText()}`
-          : `${name} 缺少資料索引`;
+        const message = `${name} 缺少資料索引`;
         updateSourceStatus(source, available ? 'stale' : 'error', message);
         return;
-      }
-      if (source === 'ercc' && Number.isFinite(Date.parse(entries[0].lastSuccessAt))) {
-        erccLastSuccessAt = entries[0].lastSuccessAt;
       }
       if (entries.every(feed => feed.status === 'unconfigured')) {
         allDisasters = allDisasters.filter(item => item.source !== name);
@@ -985,10 +965,7 @@ async function loadData() {
       const times = entries.filter(feed => feed.available && feed.lastSuccessAt).map(feed => feed.lastSuccessAt).sort();
       const errors = entries.filter(feed => feed.error).map(feed => feed.error);
       results.forEach(result => { if (result.status === 'rejected') errors.push(result.reason.message); });
-      const message = source === 'ercc'
-        ? [state === 'stale' ? '舊資料（沿用上次成功下載）' : state === 'active' ? '更新正常' : '資料無法載入',
-          `最後成功更新：${erccLastSuccessText()}`, ...new Set(errors)].join('；')
-        : [state === 'active' ? '更新正常' : available ? '部分資料更新失敗或已超過 3 小時，請留意資料時間' : '資料無法載入',
+      const message = [state === 'active' ? '更新正常' : available ? '部分資料更新失敗或已超過 3 小時，請留意資料時間' : '資料無法載入',
         `最近下載：${times.length ? times.map(dataTime).filter((value, index, values) => values.indexOf(value) === index).join(' ～ ') : '尚無成功紀錄'}`,
         ...new Set(errors)].join('；');
       updateSourceStatus(source, state, message);
@@ -998,10 +975,7 @@ async function loadData() {
     const message = error.name === 'AbortError' ? '網站資料讀取逾時，請稍後重新載入' : error.message;
     Object.entries(SOURCE_NAMES).forEach(([source, name]) => {
       const hasRecords = allDisasters.some(item => item.source === name);
-      const detail = source === 'ercc'
-        ? `${hasRecords ? '舊資料；' : ''}最後成功更新：${erccLastSuccessText()}；${message}`
-        : message;
-      updateSourceStatus(source, hasRecords ? 'stale' : 'error', detail);
+      updateSourceStatus(source, hasRecords ? 'stale' : 'error', message);
     });
     badge.classList.toggle('hidden', !allDisasters.length);
     document.getElementById('data-updated-at').textContent = message;
@@ -1083,64 +1057,6 @@ function parseGdacsRSS(xmlText) {
       });
     } catch (e) {
       console.warn("解析 GDACS Item 失敗:", e);
-    }
-  });
-
-  return results;
-}
-
-// 2. ERCC RSS 解析
-function parseErccRSS(xmlText) {
-  const parser = new DOMParser();
-  const xmlDoc = parser.parseFromString(xmlText, "text/xml");
-  const items = xmlDoc.querySelectorAll("item");
-  const results = [];
-
-  items.forEach(item => {
-    try {
-      const id = xmlGetVal(item, "guid") || "";
-      const title = xmlGetVal(item, "title") || "";
-      // 清除 html 標籤的描述
-      let description = xmlGetVal(item, "description") || "";
-      description = description.replace(/<\/?[^>]+(>|$)/g, "").trim();
-
-      const link = xmlGetVal(item, "link") || "";
-      const pubDate = xmlGetVal(item, "pubDate") || "";
-      
-      const eventTypes = xmlGetVal(item, "eventTypes") || "General";
-      const countries = xmlGetVal(item, "countries") || "Europe";
-      
-      // 抓取第一個事件類型
-      const type = eventTypes.split(",")[0].trim();
-
-      // ERCC 無內建座標，此處給予大概的區域估計 (預設布魯塞爾，或依國家對照)
-      let lat = 50.8503, lng = 4.3517; // 歐盟總部
-      if (countries && countries !== "Europe") {
-        const iso = countries.split(",")[0].trim();
-        // 簡單查找對照
-        if (iso === "COD") { lat = -4.0; lng = 21.0; }
-        else if (iso === "UGA") { lat = 1.3; lng = 32.2; }
-        else if (iso === "GRC") { lat = 39.07; lng = 21.82; }
-        else if (iso === "CYP") { lat = 35.12; lng = 33.42; }
-        else if (iso === "BGD") { lat = 23.68; lng = 90.35; }
-        else if (iso === "PAK") { lat = 30.37; lng = 69.34; }
-      }
-
-      results.push({
-        id: cleanId(id || `ERCC_${Date.now()}_${Math.random()}`),
-        title,
-        description,
-        link,
-        pubDate,
-        type,
-        source: "ERCC",
-        lat,
-        lng,
-        alertlevel: "None",
-        country: countries
-      });
-    } catch (e) {
-      console.warn("解析 ERCC Item 失敗:", e);
     }
   });
 
@@ -1718,33 +1634,6 @@ function generateChineseDescription(disaster) {
     return `${dateStr}，Copernicus 針對${countryCn}的${catName}事件啟動快速製圖。${disaster.description}`;
   }
 
-  // 2. 如果是 ERCC (一般地圖說明)
-  if (disaster.source === "ERCC") {
-    const desc  = disaster.description || "";
-    const title = disaster.title || "";
-
-    // ERCC description 常為 "Region | Event Type"
-    if (desc.includes("|")) {
-      const parts = desc.split("|").map(p => p.trim());
-      const region = translateCountry(parts[0]);
-      const event  = translateEventEnglishToCn(parts[1]);
-      // 嘗試從標題額外取得更完整的事件說明
-      const titleEventMatch = title.match(/[-–]\s*(.+)$/);
-      const eventLabel = titleEventMatch
-        ? translateEventEnglishToCn(titleEventMatch[1].trim())
-        : event;
-      return `歐盟緊急應變協調中心 (ERCC) 發布最新形勢地圖：${region}近期受到【${eventLabel}】影響，歐盟已啟動跨境人道應變與民防資訊整合機制，持續動態監測中。`;
-    }
-
-    // 有標題但無 | 分隔符
-    if (title) {
-      const eventMatch = title.match(/[-–]\s*(.+)$/);
-      const eventStr   = eventMatch ? translateEventEnglishToCn(eventMatch[1].trim()) : (desc || title);
-      return `歐盟緊急應變協調中心 (ERCC) 每日監測簡報：${countryCn}近期發生【${eventStr}】事件，歐盟持續協調各成員國進行人道救援與民防應對工作。`;
-    }
-    return `歐盟應急中心發布最新監測地圖：${desc}。此資訊與歐盟人道救援、民防應變及防範災害後續衝擊相關。`;
-  }
-
   // 3. 如果是 USGS 地震
   if (disaster.source === "USGS") {
     const title = disaster.title || "";
@@ -1811,50 +1700,6 @@ function translateReliefWebReportType(engType) {
   if (t.includes("fact sheet"))          return "事實摘要";
   if (t.includes("assessment"))          return "形勢評估";
   return engType;
-}
-
-// 輔助翻譯：一般事件名英翻中
-function translateEventEnglishToCn(evtEng) {
-  if (!evtEng) return "";
-  const dict = {
-    "Recent heatwave": "近期熱浪",
-    "Heatwave": "熱浪",
-    "Extreme heat": "極端高溫",
-    "Wildfires": "野火",
-    "Wildfire": "野火",
-    "Wild fire": "野火",
-    "Forest fire": "森林火災",
-    "Forest Firefighting": "森林消防準備",
-    "Monsoon season": "季風雨季",
-    "Monsoon flooding": "季風洪水",
-    "Ebola": "伊波拉病毒疫情",
-    "Epidemic": "傳染病爆發",
-    "Cholera": "霍亂疫情",
-    "Drought": "乾旱",
-    "Flood": "淹水",
-    "Flooding": "洪水氾濫",
-    "Flash flood": "閃洪",
-    "Tropical Cyclone": "熱帶氣旋",
-    "Tropical storm": "熱帶風暴",
-    "Typhoon": "颱風",
-    "Hurricane": "颶風",
-    "Earthquake": "地震",
-    "Tsunami": "海嘯",
-    "Volcanic activity": "火山活動",
-    "Eruption": "火山噴發",
-    "Landslide": "山崩/土石流",
-    "Refugee crisis": "難民危機",
-    "Conflict": "武裝衝突",
-    "Food insecurity": "糧食不安全",
-    "Food crisis": "糧食危機"
-  };
-  // 精確比對（不分大小寫）
-  const key = Object.keys(dict).find(k => k.toLowerCase() === evtEng.toLowerCase());
-  if (key) return dict[key];
-  // 包含模糊比對
-  const partialKey = Object.keys(dict).find(k => evtEng.toLowerCase().includes(k.toLowerCase()));
-  if (partialKey) return dict[partialKey];
-  return evtEng;
 }
 
 // 格式化日期字串 (將 Wed, 03 Jun 2026 22:23:39 GMT 轉成 06/03)
@@ -1926,7 +1771,6 @@ function generateReferenceLinks(disaster) {
   // 1. 官方原始連結
   let officialTitle = "官方報告";
   if (disaster.source === "GDACS") officialTitle = "GDACS 詳細數據報告";
-  else if (disaster.source === "ERCC") officialTitle = erccStale ? "ERCC 官方形勢圖（舊資料）" : "ERCC 官方形勢圖下載";
   else if (disaster.source === SOURCE_NAMES.copernicus) officialTitle = "Copernicus 官方製圖任務";
   else if (disaster.source === "USGS") officialTitle = "USGS 地震詳細網頁";
   else if (disaster.source === "ReliefWeb") officialTitle = "ReliefWeb 全文報告";
@@ -2048,6 +1892,7 @@ function filterAndDisplayData() {
   const alertNoneChk = document.getElementById("alert-none-chk").checked;
   const searchVal = document.getElementById("table-search").value.trim().toLowerCase();
 
+  const allowedSources = new Set(Object.values(SOURCE_NAMES));
   const uncheckedSources = new Set(Object.entries(SOURCE_NAMES)
     .filter(([id]) => !document.getElementById(`source-${id}-chk`).checked)
     .map(([, name]) => name));
@@ -2076,7 +1921,7 @@ function filterAndDisplayData() {
   // 執行篩選
   const filteredDisasters = allDisasters.filter(d => {
     // 1. 篩選資料來源
-    if (uncheckedSources.has(d.source)) return false;
+    if (!allowedSources.has(d.source) || uncheckedSources.has(d.source)) return false;
 
     // 1.5 篩選災害類別
     const stdGroup = getStandardCategoryGroup(d.type);

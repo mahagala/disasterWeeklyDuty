@@ -11,7 +11,7 @@
   <!-- Leaflet Map CSS -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="styles.css?v=20261208_1">
+  <link rel="stylesheet" href="styles.css?v=20261228_1">
 </head>
 <body>
   <!-- Header Bar -->
@@ -41,9 +41,6 @@
           </div>
           <div class="status-indicator" id="status-gdacs" title="點擊查看狀態並重新載入網站資料">
             <span class="dot"></span> GDACS
-          </div>
-          <div class="status-indicator" id="status-ercc" title="點擊查看狀態並重新載入網站資料">
-            <span class="dot"></span> ERCC
           </div>
           <div class="status-indicator" id="status-copernicus" title="點擊查看狀態並重新載入網站資料">
             <span class="dot"></span> Copernicus
@@ -114,10 +111,6 @@
                 <span>GDACS 全球警報</span>
               </label>
               <label class="checkbox-label">
-                <input type="checkbox" id="source-ercc-chk" checked>
-                <span>ERCC 每日地圖 <small id="ercc-stale-label" class="hidden" role="status"></small></span>
-              </label>
-              <label class="checkbox-label">
                 <input type="checkbox" id="source-copernicus-chk" checked>
                 <span>Copernicus 快速製圖</span>
               </label>
@@ -140,8 +133,7 @@
             <ul style="font-size: 11px; color: var(--text-muted); padding-left: 14px; margin: 8px 0 0 0; line-height: 1.5; cursor: default;" onclick="event.stopPropagation();">
               <li style="margin-bottom: 4px;"><strong>GDACS</strong>：風災/洪災/強震提供最長 90 天歷史資料；其餘類型（如火山）限 7 天內。</li>
               <li style="margin-bottom: 4px;"><strong>USGS</strong>：地震監測最長提供過去 30 天歷史資料。</li>
-              <li style="margin-bottom: 4px;"><strong>ERCC</strong>：每日形勢圖提供最新約 15~20 篇歷史紀錄。</li>
-              <li style="margin-bottom: 4px;"><strong>Copernicus 快速製圖</strong>：依任務啟動時間顯示最近 50 筆官方任務，不是 ERCC 每日圖，也不一定已有成果。</li>
+              <li style="margin-bottom: 4px;"><strong>Copernicus 快速製圖</strong>：依任務啟動時間顯示最近 50 筆官方任務，不一定已有成果。</li>
               <li><strong>ReliefWeb</strong>：危機報告提供最新 150 篇歷史紀錄。</li>
             </ul>
           </details>
@@ -360,8 +352,7 @@
               <h4>🌐 國際數據來源</h4>
               <ul>
                 <li><strong>GDACS</strong>：全球風災、洪災、強震、火山、野火及乾旱預警。</li>
-                <li><strong>ERCC</strong>：歐洲及全球大型人道救援事件與分析日報。</li>
-                <li><strong>Copernicus 快速製圖</strong>：歐盟支援緊急應變的公開製圖任務，另列於 ERCC 之外。</li>
+                <li><strong>Copernicus 快速製圖</strong>：歐盟支援緊急應變的公開製圖任務。</li>
                 <li><strong>USGS</strong>：全球即時地震監測。</li>
                 <li><strong>ReliefWeb</strong>：聯合國全球危機與救援進展報告。</li>
               </ul>
@@ -420,7 +411,7 @@
 
           <div class="help-section">
             <h4>🔗 網頁最下方的推薦資源連結</h4>
-            <p>網頁最下方設有 <strong>「國際災害監測與值週推薦資源」</strong> 板塊，彙集了 GDACS、ERCC、NASA EONET、PDC、ReliefWeb、AHA Centre、USGS、RSOE EDIS 等 8 個核心國際官方平台的快速連結。同仁在需要核對更詳盡的英文原始數據、下載官方發布的形勢圖表（PDF/高解析地圖）或進行多方災情交叉驗證時，可直接點擊這些連結前往官方網站查詢。</p>
+            <p>網頁最下方設有 <strong>「國際災害監測與值週推薦資源」</strong> 板塊，彙集了 GDACS、NASA EONET、PDC、ReliefWeb、AHA Centre、USGS、RSOE EDIS 等 7 個核心國際官方平台的快速連結。同仁在需要核對更詳盡的英文原始數據、下載官方發布的形勢圖表（PDF/高解析地圖）或進行多方災情交叉驗證時，可直接點擊這些連結前往官方網站查詢。</p>
           </div>
 
           <div class="help-section">
@@ -511,13 +502,6 @@
             <p>本平台核心資料源，提供全球 7 天內重大天災綜合警報級別</p>
           </div>
         </a>
-        <a href="https://erccportal.jrc.ec.europa.eu/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
-          <div class="card-icon"><img src="logo_ercc.svg" alt="ERCC Logo"></div>
-          <div class="card-content">
-            <h3>ERCC 每日災害形勢圖</h3>
-            <p>歐盟應急響應協調中心，發布最新人道危機形勢分析與地圖下載</p>
-          </div>
-        </a>
         <a href="https://eonet.gsfc.nasa.gov/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
           <div class="card-icon"><img src="logo_nasa.svg" alt="NASA Logo"></div>
           <div class="card-content">
@@ -574,7 +558,7 @@
   <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
   <!-- Mock Data -->
   <!-- Main Application JS -->
-  <script src="app.js?v=20261208_1"></script>
+  <script src="app.js?v=20261228_1"></script>
 
   <!-- Floating Scroll Navigation Widget -->
   <div class="scroll-nav-widget" id="scroll-nav-widget">
