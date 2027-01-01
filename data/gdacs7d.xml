@@ -6,12 +6,66 @@
     <copyright>public domain</copyright>
     <description>Near real-time notification about natural disaster with a potential humanitarian impact</description>
     <managingEditor>stefano.paris@ext.ec.europa.eu</managingEditor>
-    <!--Records number 235-->
-    <!--Start 12/31/2026 10:29:34 PM-->
-    <!--=Start 12/31/2026 10:29:34 PM-->
+    <!--Records number 224-->
+    <!--Start 1/1/2027 3:10:38 AM-->
+    <!--=Start 1/1/2027 3:10:38 AM-->
     <webMaster>stefano.paris@ext.ec.europa.eu</webMaster>
-    <pubDate>Thu, 31 Dec 2026 21:29:34 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 02:10:38 GMT</pubDate>
     <atom:link href="http://www.gdacs.org/xml/rss_7d.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Green earthquake (Magnitude 4.8M, Depth:72.812km) in Vanuatu 31/12/2026 22:47 UTC, 60 thousand in 100km.</title>
+      <description>On 12/31/2026 10:47:42 PM, an earthquake occurred in Vanuatu potentially affecting 60 thousand in 100km. The earthquake had Magnitude 4.8M, Depth:72.812km.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1755635_1.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1585450</link>
+      <pubDate>Thu, 31 Dec 2026 23:16:59 GMT</pubDate>
+      <gdacs:dateadded>Thu, 31 Dec 2026 23:16:59 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Thu, 31 Dec 2026 23:27:43 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Thu, 31 Dec 2026 22:47:42 GMT</gdacs:fromdate>
+      <gdacs:todate>Thu, 31 Dec 2026 22:47:42 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2026</gdacs:year>
+      <dc:subject>EQ1</dc:subject>
+      <guid isPermaLink="false">EQ1585450</guid>
+      <geo:Point>
+        <geo:lat>-16.8127</geo:lat>
+        <geo:long>167.8677</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>163.8677 171.8677 -20.8127 -12.8127</gdacs:bbox>
+      <georss:point>-16.8127 167.8677</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1585450/cap_1585450.xml</gdacs:cap>
+      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>EQ</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>0</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1585450</gdacs:eventid>
+      <gdacs:episodeid>1755635</gdacs:episodeid>
+      <gdacs:calculationtype>earthquakeonly</gdacs:calculationtype>
+      <gdacs:severity unit="M" value="4.8">Magnitude 4.8M, Depth:72.8km</gdacs:severity>
+      <gdacs:population unit="in MMI IV" value="19004">20 thousand in MMI IV</gdacs:population>
+      <gdacs:vulnerability value="1.3145341380124" />
+      <gdacs:iso3>VUT</gdacs:iso3>
+      <gdacs:country>Vanuatu</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/EQ/1585450/rss_1585450.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
     <item>
       <title>Green earthquake (Magnitude 4.7M, Depth:10km) in Greece 31/12/2026 13:02 UTC, 70 thousand in 100km.</title>
       <description>On 12/31/2026 1:02:45 PM, an earthquake occurred in Greece potentially affecting 70 thousand in 100km. The earthquake had Magnitude 4.7M, Depth:10km.</description>
@@ -553,14 +607,68 @@
       </gdacs:resources>
     </item>
     <item>
+      <title>Green forest fire notification in Brazil</title>
+      <description>On 17/12/2026, a forest fire started in Brazil,  until 31/12/2026.</description>
+      <enclosure type="image/png" length="1" url="" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034826</link>
+      <pubDate>Fri, 01 Jan 2027 00:17:55 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:17:55 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:17:55 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Thu, 17 Dec 2026 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>2</gdacs:durationinweek>
+      <gdacs:year>2026</gdacs:year>
+      <dc:subject>WF1</dc:subject>
+      <guid isPermaLink="false">WF1034826</guid>
+      <geo:Point>
+        <geo:lat>-1.5434442690133994</geo:lat>
+        <geo:long>-52.154755706271182</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-56.1547557062712 -48.1547557062712 -5.5434442690134 2.4565557309866</gdacs:bbox>
+      <georss:point>-1.5434442690133994 -52.154755706271182</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034826/cap_1034826.xml</gdacs:cap>
+      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>WF</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1034826</gdacs:eventid>
+      <gdacs:episodeid>1</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="ha" value="8197">Green impact for forestfire in 8197 ha</gdacs:severity>
+      <gdacs:population unit="" value="50">50 people affected in the area</gdacs:population>
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>BRA</gdacs:iso3>
+      <gdacs:country>Brazil</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034826/rss_1034826.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
       <title>Green forest fire notification in Ghana, Burkina Faso</title>
       <description>On 24/12/2026, a forest fire started in Ghana, Burkina Faso,  until 31/12/2026.</description>
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034825</link>
-      <pubDate>Thu, 31 Dec 2026 20:07:29 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:07:29 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:07:29 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:09:20 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:09:20 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:09:18 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 24 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -612,9 +720,9 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034824</link>
-      <pubDate>Thu, 31 Dec 2026 20:06:42 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:06:42 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:06:41 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:08:46 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:08:46 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:08:45 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -666,9 +774,9 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034823</link>
-      <pubDate>Thu, 31 Dec 2026 20:04:10 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:04:10 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:04:09 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:06:52 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:06:52 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:06:44 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -720,9 +828,9 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034822</link>
-      <pubDate>Thu, 31 Dec 2026 20:04:05 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:04:05 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:04:03 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:05:04 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:05:04 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:05:00 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -776,7 +884,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034821</link>
       <pubDate>Thu, 31 Dec 2026 20:03:44 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 20:03:44 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:03:43 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:04:53 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -785,12 +893,12 @@
       <dc:subject>WF1</dc:subject>
       <guid isPermaLink="false">WF1034821</guid>
       <geo:Point>
-        <geo:lat>-22.432440185333494</geo:lat>
-        <geo:long>132.24778106440974</geo:long>
+        <geo:lat>-22.432604037390117</geo:lat>
+        <geo:long>132.24761117280195</geo:long>
       </geo:Point>
       <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>128.24778106441 136.24778106441 -26.4324401853335 -18.4324401853335</gdacs:bbox>
-      <georss:point>-22.432440185333494 132.24778106440974</georss:point>
+      <gdacs:bbox>128.247611172802 136.247611172802 -26.4326040373901 -18.4326040373901</gdacs:bbox>
+      <georss:point>-22.432604037390117 132.24761117280195</georss:point>
       <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034821/cap_1034821.xml</gdacs:cap>
       <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
       <gdacs:version>0</gdacs:version>
@@ -801,9 +909,9 @@
       <gdacs:episodealertscore>1</gdacs:episodealertscore>
       <gdacs:eventname />
       <gdacs:eventid>1034821</gdacs:eventid>
-      <gdacs:episodeid>1</gdacs:episodeid>
+      <gdacs:episodeid>2</gdacs:episodeid>
       <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5379">Green impact for forestfire in 5379 ha</gdacs:severity>
+      <gdacs:severity unit="ha" value="5437">Green impact for forestfire in 5437 ha</gdacs:severity>
       <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
       <gdacs:vulnerability value="0" />
       <gdacs:iso3>AUS</gdacs:iso3>
@@ -828,9 +936,9 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034820</link>
-      <pubDate>Thu, 31 Dec 2026 20:12:19 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:12:19 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:12:16 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:13:20 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:13:20 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:13:19 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 20 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -882,9 +990,9 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034819</link>
-      <pubDate>Thu, 31 Dec 2026 20:04:45 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:04:45 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:04:44 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:06:40 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:06:40 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:06:38 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -938,7 +1046,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034818</link>
       <pubDate>Thu, 31 Dec 2026 17:03:25 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 17:03:25 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:04:53 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:05:58 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1046,7 +1154,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034816</link>
       <pubDate>Thu, 31 Dec 2026 20:11:50 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 20:11:50 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:11:49 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:12:16 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 21 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1055,12 +1163,12 @@
       <dc:subject>WF1</dc:subject>
       <guid isPermaLink="false">WF1034816</guid>
       <geo:Point>
-        <geo:lat>-1.8326571637800404</geo:lat>
-        <geo:long>-53.101688211098647</geo:long>
+        <geo:lat>-1.8326257443087337</geo:lat>
+        <geo:long>-53.101728918339852</geo:long>
       </geo:Point>
       <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-57.1016882110986 -49.1016882110986 -5.83265716378004 2.16734283621996</gdacs:bbox>
-      <georss:point>-1.8326571637800404 -53.101688211098647</georss:point>
+      <gdacs:bbox>-57.1017289183399 -49.1017289183399 -5.83262574430873 2.16737425569127</gdacs:bbox>
+      <georss:point>-1.8326257443087337 -53.101728918339852</georss:point>
       <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034816/cap_1034816.xml</gdacs:cap>
       <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
       <gdacs:version>0</gdacs:version>
@@ -1071,9 +1179,9 @@
       <gdacs:episodealertscore>1</gdacs:episodealertscore>
       <gdacs:eventname />
       <gdacs:eventid>1034816</gdacs:eventid>
-      <gdacs:episodeid>1</gdacs:episodeid>
+      <gdacs:episodeid>2</gdacs:episodeid>
       <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="6126">Green impact for forestfire in 6126 ha</gdacs:severity>
+      <gdacs:severity unit="ha" value="6136">Green impact for forestfire in 6136 ha</gdacs:severity>
       <gdacs:population unit="" value="27">27 people affected in the area</gdacs:population>
       <gdacs:vulnerability value="0" />
       <gdacs:iso3>BRA</gdacs:iso3>
@@ -1100,7 +1208,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034815</link>
       <pubDate>Thu, 31 Dec 2026 17:03:15 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 17:03:15 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:03:33 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:04:29 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1109,12 +1217,12 @@
       <dc:subject>WF1</dc:subject>
       <guid isPermaLink="false">WF1034815</guid>
       <geo:Point>
-        <geo:lat>-23.294435775905011</geo:lat>
-        <geo:long>131.88139138214663</geo:long>
+        <geo:lat>-23.29452647194541</geo:lat>
+        <geo:long>131.88092868079949</geo:long>
       </geo:Point>
       <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>127.881391382147 135.881391382147 -27.294435775905 -19.294435775905</gdacs:bbox>
-      <georss:point>-23.294435775905011 131.88139138214663</georss:point>
+      <gdacs:bbox>127.880928680799 135.880928680799 -27.2945264719454 -19.2945264719454</gdacs:bbox>
+      <georss:point>-23.29452647194541 131.88092868079949</georss:point>
       <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034815/cap_1034815.xml</gdacs:cap>
       <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
       <gdacs:version>0</gdacs:version>
@@ -1125,9 +1233,9 @@
       <gdacs:episodealertscore>1</gdacs:episodealertscore>
       <gdacs:eventname />
       <gdacs:eventid>1034815</gdacs:eventid>
-      <gdacs:episodeid>2</gdacs:episodeid>
+      <gdacs:episodeid>3</gdacs:episodeid>
       <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5923">Green impact for forestfire in 5923 ha</gdacs:severity>
+      <gdacs:severity unit="ha" value="6007">Green impact for forestfire in 6007 ha</gdacs:severity>
       <gdacs:population unit="" value="3">3 people affected in the area</gdacs:population>
       <gdacs:vulnerability value="0" />
       <gdacs:iso3>AUS</gdacs:iso3>
@@ -1152,9 +1260,9 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034814</link>
-      <pubDate>Thu, 31 Dec 2026 20:05:11 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:05:11 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:05:09 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:05:34 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:05:34 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:05:33 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1208,7 +1316,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034813</link>
       <pubDate>Thu, 31 Dec 2026 08:03:09 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 08:03:09 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:03:24 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:04:20 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 29 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1217,12 +1325,12 @@
       <dc:subject>WF1</dc:subject>
       <guid isPermaLink="false">WF1034813</guid>
       <geo:Point>
-        <geo:lat>-22.500482061865004</geo:lat>
-        <geo:long>132.51799582689426</geo:long>
+        <geo:lat>-22.500010053976528</geo:lat>
+        <geo:long>132.51809998501381</geo:long>
       </geo:Point>
       <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>128.517995826894 136.517995826894 -26.500482061865 -18.500482061865</gdacs:bbox>
-      <georss:point>-22.500482061865004 132.51799582689426</georss:point>
+      <gdacs:bbox>128.518099985014 136.518099985014 -26.5000100539765 -18.5000100539765</gdacs:bbox>
+      <georss:point>-22.500010053976528 132.51809998501381</georss:point>
       <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034813/cap_1034813.xml</gdacs:cap>
       <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
       <gdacs:version>0</gdacs:version>
@@ -1233,9 +1341,9 @@
       <gdacs:episodealertscore>1</gdacs:episodealertscore>
       <gdacs:eventname />
       <gdacs:eventid>1034813</gdacs:eventid>
-      <gdacs:episodeid>3</gdacs:episodeid>
+      <gdacs:episodeid>4</gdacs:episodeid>
       <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5426">Green impact for forestfire in 5426 ha</gdacs:severity>
+      <gdacs:severity unit="ha" value="5469">Green impact for forestfire in 5469 ha</gdacs:severity>
       <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
       <gdacs:vulnerability value="0" />
       <gdacs:iso3>AUS</gdacs:iso3>
@@ -1262,7 +1370,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034812</link>
       <pubDate>Thu, 31 Dec 2026 17:02:33 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 17:02:33 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:02:27 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:03:32 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 30 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1316,7 +1424,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034811</link>
       <pubDate>Thu, 31 Dec 2026 04:04:07 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 04:04:07 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:03:36 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:04:36 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1363,6 +1471,60 @@
       </gdacs:resources>
     </item>
     <item>
+      <title>Green forest fire notification in Argentina</title>
+      <description>On 28/12/2026, a forest fire started in Argentina,  until 31/12/2026.</description>
+      <enclosure type="image/png" length="1" url="" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034810</link>
+      <pubDate>Thu, 31 Dec 2026 20:03:56 GMT</pubDate>
+      <gdacs:dateadded>Thu, 31 Dec 2026 20:03:56 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:04:47 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2026</gdacs:year>
+      <dc:subject>WF1</dc:subject>
+      <guid isPermaLink="false">WF1034810</guid>
+      <geo:Point>
+        <geo:lat>-39.223940534353709</geo:lat>
+        <geo:long>-63.569103465320467</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-67.5691034653205 -59.5691034653205 -43.2239405343537 -35.2239405343537</gdacs:bbox>
+      <georss:point>-39.223940534353709 -63.569103465320467</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034810/cap_1034810.xml</gdacs:cap>
+      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>WF</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1034810</gdacs:eventid>
+      <gdacs:episodeid>2</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="ha" value="5365">Green impact for forestfire in 5365 ha</gdacs:severity>
+      <gdacs:population unit="" value="32">32 people affected in the area</gdacs:population>
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>ARG</gdacs:iso3>
+      <gdacs:country>Argentina</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034810/rss_1034810.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
       <title>Green forest fire notification in Nigeria</title>
       <description>On 21/12/2026, a forest fire started in Nigeria,  until 31/12/2026.</description>
       <enclosure type="image/png" length="1" url="" />
@@ -1370,7 +1532,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034808</link>
       <pubDate>Thu, 31 Dec 2026 04:10:57 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 04:10:57 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:11:33 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:12:07 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 21 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1424,7 +1586,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034806</link>
       <pubDate>Thu, 31 Dec 2026 04:06:50 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 04:06:50 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:06:55 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:08:48 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1478,7 +1640,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034805</link>
       <pubDate>Thu, 31 Dec 2026 00:06:13 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 00:06:13 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:05:51 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:07:32 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1532,7 +1694,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034804</link>
       <pubDate>Thu, 31 Dec 2026 04:03:04 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 04:03:04 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:03:05 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:04:03 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 29 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1586,7 +1748,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034803</link>
       <pubDate>Wed, 30 Dec 2026 16:12:51 GMT</pubDate>
       <gdacs:dateadded>Wed, 30 Dec 2026 16:12:51 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:16:24 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:17:24 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 17 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1640,7 +1802,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034802</link>
       <pubDate>Wed, 30 Dec 2026 16:06:32 GMT</pubDate>
       <gdacs:dateadded>Wed, 30 Dec 2026 16:06:32 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:07:34 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:09:03 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 24 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1694,7 +1856,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034801</link>
       <pubDate>Wed, 30 Dec 2026 16:05:30 GMT</pubDate>
       <gdacs:dateadded>Wed, 30 Dec 2026 16:05:30 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:06:46 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:07:44 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1748,7 +1910,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034800</link>
       <pubDate>Wed, 30 Dec 2026 16:03:42 GMT</pubDate>
       <gdacs:dateadded>Wed, 30 Dec 2026 16:03:42 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:04:48 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:06:04 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1802,7 +1964,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034799</link>
       <pubDate>Wed, 30 Dec 2026 16:03:23 GMT</pubDate>
       <gdacs:dateadded>Wed, 30 Dec 2026 16:03:23 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:04:40 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:05:49 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1856,7 +2018,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034797</link>
       <pubDate>Wed, 30 Dec 2026 21:04:15 GMT</pubDate>
       <gdacs:dateadded>Wed, 30 Dec 2026 21:04:15 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:04:30 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:06:22 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1865,12 +2027,12 @@
       <dc:subject>WF1</dc:subject>
       <guid isPermaLink="false">WF1034797</guid>
       <geo:Point>
-        <geo:lat>-17.523902875093619</geo:lat>
-        <geo:long>134.36257296308264</geo:long>
+        <geo:lat>-17.523892197718716</geo:lat>
+        <geo:long>134.36215253751669</geo:long>
       </geo:Point>
       <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>130.362572963083 138.362572963083 -21.5239028750936 -13.5239028750936</gdacs:bbox>
-      <georss:point>-17.523902875093619 134.36257296308264</georss:point>
+      <gdacs:bbox>130.362152537517 138.362152537517 -21.5238921977187 -13.5238921977187</gdacs:bbox>
+      <georss:point>-17.523892197718716 134.36215253751669</georss:point>
       <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034797/cap_1034797.xml</gdacs:cap>
       <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
       <gdacs:version>0</gdacs:version>
@@ -1881,9 +2043,9 @@
       <gdacs:episodealertscore>1</gdacs:episodealertscore>
       <gdacs:eventname />
       <gdacs:eventid>1034797</gdacs:eventid>
-      <gdacs:episodeid>4</gdacs:episodeid>
+      <gdacs:episodeid>5</gdacs:episodeid>
       <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="6427">Green impact for forestfire in 6427 ha</gdacs:severity>
+      <gdacs:severity unit="ha" value="6472">Green impact for forestfire in 6472 ha</gdacs:severity>
       <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
       <gdacs:vulnerability value="0" />
       <gdacs:iso3>AUS</gdacs:iso3>
@@ -1910,7 +2072,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034796</link>
       <pubDate>Thu, 31 Dec 2026 04:03:39 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 04:03:39 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:03:16 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:03:45 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 29 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -1919,12 +2081,12 @@
       <dc:subject>WF1</dc:subject>
       <guid isPermaLink="false">WF1034796</guid>
       <geo:Point>
-        <geo:lat>-17.256404450340373</geo:lat>
-        <geo:long>134.17236294663002</geo:long>
+        <geo:lat>-17.256496907916954</geo:lat>
+        <geo:long>134.17227724511002</geo:long>
       </geo:Point>
       <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>130.17236294663 138.17236294663 -21.2564044503404 -13.2564044503404</gdacs:bbox>
-      <georss:point>-17.256404450340373 134.17236294663002</georss:point>
+      <gdacs:bbox>130.17227724511 138.17227724511 -21.256496907917 -13.256496907917</gdacs:bbox>
+      <georss:point>-17.256496907916954 134.17227724511002</georss:point>
       <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034796/cap_1034796.xml</gdacs:cap>
       <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
       <gdacs:version>0</gdacs:version>
@@ -1935,9 +2097,9 @@
       <gdacs:episodealertscore>1</gdacs:episodealertscore>
       <gdacs:eventname />
       <gdacs:eventid>1034796</gdacs:eventid>
-      <gdacs:episodeid>3</gdacs:episodeid>
+      <gdacs:episodeid>4</gdacs:episodeid>
       <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="8209">Green impact for forestfire in 8209 ha</gdacs:severity>
+      <gdacs:severity unit="ha" value="8224">Green impact for forestfire in 8224 ha</gdacs:severity>
       <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
       <gdacs:vulnerability value="0" />
       <gdacs:iso3>AUS</gdacs:iso3>
@@ -1964,7 +2126,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034794</link>
       <pubDate>Wed, 30 Dec 2026 00:03:51 GMT</pubDate>
       <gdacs:dateadded>Wed, 30 Dec 2026 00:03:51 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:03:49 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:05:18 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2072,7 +2234,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034788</link>
       <pubDate>Wed, 30 Dec 2026 12:03:56 GMT</pubDate>
       <gdacs:dateadded>Wed, 30 Dec 2026 12:03:56 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:05:48 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:07:10 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2126,7 +2288,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034787</link>
       <pubDate>Thu, 31 Dec 2026 12:06:08 GMT</pubDate>
       <gdacs:dateadded>Thu, 31 Dec 2026 12:06:08 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:06:06 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:07:06 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2180,7 +2342,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034786</link>
       <pubDate>Wed, 30 Dec 2026 12:03:49 GMT</pubDate>
       <gdacs:dateadded>Wed, 30 Dec 2026 12:03:49 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:04:36 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:05:40 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2234,7 +2396,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034785</link>
       <pubDate>Wed, 30 Dec 2026 12:03:45 GMT</pubDate>
       <gdacs:dateadded>Wed, 30 Dec 2026 12:03:45 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:04:56 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:06:27 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2288,7 +2450,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034783</link>
       <pubDate>Tue, 29 Dec 2026 00:03:22 GMT</pubDate>
       <gdacs:dateadded>Tue, 29 Dec 2026 00:03:22 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:11:45 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:11:58 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 21 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2342,7 +2504,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034779</link>
       <pubDate>Tue, 29 Dec 2026 16:08:01 GMT</pubDate>
       <gdacs:dateadded>Tue, 29 Dec 2026 16:08:01 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:10:43 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:10:52 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2396,7 +2558,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034778</link>
       <pubDate>Tue, 29 Dec 2026 00:02:07 GMT</pubDate>
       <gdacs:dateadded>Tue, 29 Dec 2026 00:02:07 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:08:40 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:09:57 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 23 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2450,7 +2612,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034777</link>
       <pubDate>Tue, 29 Dec 2026 00:01:29 GMT</pubDate>
       <gdacs:dateadded>Tue, 29 Dec 2026 00:01:29 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:06:26 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:07:39 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2504,7 +2666,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034773</link>
       <pubDate>Mon, 28 Dec 2026 16:00:39 GMT</pubDate>
       <gdacs:dateadded>Mon, 28 Dec 2026 16:00:39 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:06:19 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:08:23 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2558,7 +2720,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034772</link>
       <pubDate>Mon, 28 Dec 2026 16:00:16 GMT</pubDate>
       <gdacs:dateadded>Mon, 28 Dec 2026 16:00:16 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:07:13 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:09:25 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 24 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2612,7 +2774,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034769</link>
       <pubDate>Mon, 28 Dec 2026 12:01:11 GMT</pubDate>
       <gdacs:dateadded>Mon, 28 Dec 2026 12:01:11 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:07:53 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:08:57 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 24 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2666,7 +2828,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034768</link>
       <pubDate>Mon, 28 Dec 2026 12:00:56 GMT</pubDate>
       <gdacs:dateadded>Mon, 28 Dec 2026 12:00:56 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:06:31 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:07:56 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2720,7 +2882,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034764</link>
       <pubDate>Sun, 27 Dec 2026 16:01:13 GMT</pubDate>
       <gdacs:dateadded>Sun, 27 Dec 2026 16:01:13 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:08:21 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:10:28 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 23 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2774,7 +2936,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034760</link>
       <pubDate>Sun, 27 Dec 2026 00:01:48 GMT</pubDate>
       <gdacs:dateadded>Sun, 27 Dec 2026 00:01:48 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:10:56 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:11:02 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2783,12 +2945,12 @@
       <dc:subject>WF1</dc:subject>
       <guid isPermaLink="false">WF1034760</guid>
       <geo:Point>
-        <geo:lat>-19.255430950355674</geo:lat>
-        <geo:long>139.02296827013913</geo:long>
+        <geo:lat>-19.252221901631678</geo:lat>
+        <geo:long>139.02417718621678</geo:long>
       </geo:Point>
       <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>135.022968270139 143.022968270139 -23.2554309503557 -15.2554309503557</gdacs:bbox>
-      <georss:point>-19.255430950355674 139.02296827013913</georss:point>
+      <gdacs:bbox>135.024177186217 143.024177186217 -23.2522219016317 -15.2522219016317</gdacs:bbox>
+      <georss:point>-19.252221901631678 139.02417718621678</georss:point>
       <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034760/cap_1034760.xml</gdacs:cap>
       <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
       <gdacs:version>0</gdacs:version>
@@ -2799,9 +2961,9 @@
       <gdacs:episodealertscore>1</gdacs:episodealertscore>
       <gdacs:eventname />
       <gdacs:eventid>1034760</gdacs:eventid>
-      <gdacs:episodeid>11</gdacs:episodeid>
+      <gdacs:episodeid>12</gdacs:episodeid>
       <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="11712">Green impact for forestfire in 11712 ha</gdacs:severity>
+      <gdacs:severity unit="ha" value="12148">Green impact for forestfire in 12148 ha</gdacs:severity>
       <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
       <gdacs:vulnerability value="0" />
       <gdacs:iso3>AUS</gdacs:iso3>
@@ -2828,7 +2990,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034757</link>
       <pubDate>Sun, 27 Dec 2026 00:01:28 GMT</pubDate>
       <gdacs:dateadded>Sun, 27 Dec 2026 00:01:28 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:08:26 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:09:37 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 23 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2882,7 +3044,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034749</link>
       <pubDate>Fri, 25 Dec 2026 20:00:44 GMT</pubDate>
       <gdacs:dateadded>Fri, 25 Dec 2026 20:00:44 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:10:27 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:11:42 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -2936,7 +3098,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034724</link>
       <pubDate>Wed, 23 Dec 2026 16:00:38 GMT</pubDate>
       <gdacs:dateadded>Wed, 23 Dec 2026 16:00:38 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:12:32 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:13:24 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 20 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Thu, 31 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -3152,7 +3314,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1585242</link>
       <pubDate>Wed, 30 Dec 2026 20:43:53 GMT</pubDate>
       <gdacs:dateadded>Wed, 30 Dec 2026 20:43:53 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Wed, 30 Dec 2026 22:33:22 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 02:06:24 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 30 Dec 2026 20:25:18 GMT</gdacs:fromdate>
       <gdacs:todate>Wed, 30 Dec 2026 20:25:18 GMT</gdacs:todate>
@@ -3685,68 +3847,14 @@
       </gdacs:resources>
     </item>
     <item>
-      <title>Green forest fire notification in Argentina</title>
-      <description>On 28/12/2026, a forest fire started in Argentina,  until 30/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034810</link>
-      <pubDate>Thu, 31 Dec 2026 20:03:56 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:03:56 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:03:55 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
-      <gdacs:fromdate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Wed, 30 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>0</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034810</guid>
-      <geo:Point>
-        <geo:lat>-39.224883147262759</geo:lat>
-        <geo:long>-63.570165270707484</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-67.5701652707075 -59.5701652707075 -43.2248831472628 -35.2248831472628</gdacs:bbox>
-      <georss:point>-39.224883147262759 -63.570165270707484</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034810/cap_1034810.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034810</gdacs:eventid>
-      <gdacs:episodeid>1</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5206">Green impact for forestfire in 5206 ha</gdacs:severity>
-      <gdacs:population unit="" value="31">31 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>ARG</gdacs:iso3>
-      <gdacs:country>Argentina</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034810/rss_1034810.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
       <title>Green forest fire notification in Central African Republic, Chad</title>
       <description>On 17/12/2026, a forest fire started in Central African Republic, Chad,  until 30/12/2026.</description>
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034809</link>
-      <pubDate>Thu, 31 Dec 2026 20:16:58 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:16:58 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:16:58 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:17:50 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:17:50 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:17:48 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 17 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Wed, 30 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -3908,7 +4016,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034795</link>
       <pubDate>Wed, 30 Dec 2026 08:09:02 GMT</pubDate>
       <gdacs:dateadded>Wed, 30 Dec 2026 08:09:02 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:09:47 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:11:30 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Wed, 30 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -4016,7 +4124,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034789</link>
       <pubDate>Tue, 29 Dec 2026 16:04:42 GMT</pubDate>
       <gdacs:dateadded>Tue, 29 Dec 2026 16:04:42 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:05:40 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:07:16 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Wed, 30 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -4070,7 +4178,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034784</link>
       <pubDate>Tue, 29 Dec 2026 16:05:12 GMT</pubDate>
       <gdacs:dateadded>Tue, 29 Dec 2026 16:05:12 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:07:05 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:08:39 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Wed, 30 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -4178,7 +4286,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034774</link>
       <pubDate>Tue, 29 Dec 2026 12:02:08 GMT</pubDate>
       <gdacs:dateadded>Tue, 29 Dec 2026 12:02:08 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:07:56 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:09:41 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 23 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Wed, 30 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -4286,7 +4394,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034753</link>
       <pubDate>Sat, 26 Dec 2026 08:00:42 GMT</pubDate>
       <gdacs:dateadded>Sat, 26 Dec 2026 08:00:42 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:09:14 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:10:42 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Wed, 30 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -4986,9 +5094,9 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034792</link>
-      <pubDate>Thu, 31 Dec 2026 20:08:12 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:08:12 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:08:04 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:10:10 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:10:10 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:10:02 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 23 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 29 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -5040,9 +5148,9 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034790</link>
-      <pubDate>Thu, 31 Dec 2026 20:06:37 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:06:37 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:06:35 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:08:02 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:08:02 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:08:00 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 29 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -5096,7 +5204,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034781</link>
       <pubDate>Tue, 29 Dec 2026 12:03:17 GMT</pubDate>
       <gdacs:dateadded>Tue, 29 Dec 2026 12:03:17 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:11:52 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:11:54 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 21 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 29 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -5150,7 +5258,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034780</link>
       <pubDate>Tue, 29 Dec 2026 16:07:46 GMT</pubDate>
       <gdacs:dateadded>Tue, 29 Dec 2026 16:07:46 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:09:54 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:11:47 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 29 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -5204,7 +5312,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034766</link>
       <pubDate>Mon, 28 Dec 2026 12:03:06 GMT</pubDate>
       <gdacs:dateadded>Mon, 28 Dec 2026 12:03:06 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:13:53 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:13:31 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 29 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -5258,7 +5366,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034752</link>
       <pubDate>Sat, 26 Dec 2026 08:00:35 GMT</pubDate>
       <gdacs:dateadded>Sat, 26 Dec 2026 08:00:35 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:08:35 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:09:49 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 23 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 29 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -5312,7 +5420,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034751</link>
       <pubDate>Sat, 26 Dec 2026 08:00:23 GMT</pubDate>
       <gdacs:dateadded>Sat, 26 Dec 2026 08:00:23 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:07:23 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:09:34 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 24 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 29 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -5528,7 +5636,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034645</link>
       <pubDate>Sat, 19 Dec 2026 16:02:05 GMT</pubDate>
       <gdacs:dateadded>Sat, 19 Dec 2026 16:02:05 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:14:52 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:16:35 GMT</gdacs:datemodified>
       <gdacs:iscurrent>true</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 17 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Tue, 29 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -6825,7 +6933,7 @@
       <pubDate>Mon, 28 Dec 2026 02:39:51 GMT</pubDate>
       <gdacs:dateadded>Mon, 28 Dec 2026 02:39:51 GMT</gdacs:dateadded>
       <gdacs:datemodified>Mon, 28 Dec 2026 02:50:42 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 28 Dec 2026 02:10:39 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 02:10:39 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -6879,7 +6987,7 @@
       <pubDate>Mon, 28 Dec 2026 02:08:47 GMT</pubDate>
       <gdacs:dateadded>Mon, 28 Dec 2026 02:08:47 GMT</gdacs:dateadded>
       <gdacs:datemodified>Mon, 28 Dec 2026 02:08:47 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 28 Dec 2026 01:37:14 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 01:37:14 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -6933,7 +7041,7 @@
       <pubDate>Mon, 28 Dec 2026 12:38:00 GMT</pubDate>
       <gdacs:dateadded>Mon, 28 Dec 2026 12:38:00 GMT</gdacs:dateadded>
       <gdacs:datemodified>Mon, 28 Dec 2026 12:38:11 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 23 Dec 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 01:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -6984,10 +7092,10 @@
       <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2026_1104324.png" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104324</link>
-      <pubDate>Thu, 31 Dec 2026 12:29:18 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 12:29:18 GMT</gdacs:dateadded>
+      <pubDate>Thu, 31 Dec 2026 23:27:54 GMT</pubDate>
+      <gdacs:dateadded>Thu, 31 Dec 2026 23:27:54 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 29 Dec 2026 11:16:57 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 15 Dec 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 01:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -7041,7 +7149,7 @@
       <pubDate>Sun, 29 Nov 2026 09:07:43 GMT</pubDate>
       <gdacs:dateadded>Sun, 29 Nov 2026 09:07:43 GMT</gdacs:dateadded>
       <gdacs:datemodified>Thu, 31 Dec 2026 07:54:21 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 26 Nov 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 01:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>4</gdacs:durationinweek>
@@ -7095,7 +7203,7 @@
       <pubDate>Tue, 29 Dec 2026 08:01:24 GMT</pubDate>
       <gdacs:dateadded>Tue, 29 Dec 2026 08:01:24 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 29 Dec 2026 08:01:23 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -7146,10 +7254,10 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034775</link>
-      <pubDate>Thu, 31 Dec 2026 20:11:29 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:11:29 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:11:26 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <pubDate>Fri, 01 Jan 2027 00:11:51 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:11:51 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:11:51 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 21 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -7200,10 +7308,10 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034771</link>
-      <pubDate>Thu, 31 Dec 2026 20:11:19 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:11:19 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:11:18 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <pubDate>Fri, 01 Jan 2027 00:11:13 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:11:13 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:11:11 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -7254,10 +7362,10 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034770</link>
-      <pubDate>Thu, 31 Dec 2026 20:06:02 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:06:02 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:06:01 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <pubDate>Fri, 01 Jan 2027 00:07:00 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:07:00 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:06:58 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -7310,8 +7418,8 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034767</link>
       <pubDate>Mon, 28 Dec 2026 16:01:49 GMT</pubDate>
       <gdacs:dateadded>Mon, 28 Dec 2026 16:01:49 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:09:38 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:11:22 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -7364,8 +7472,8 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034762</link>
       <pubDate>Sun, 27 Dec 2026 16:00:37 GMT</pubDate>
       <gdacs:dateadded>Sun, 27 Dec 2026 16:00:37 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:05:24 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:07:26 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -7419,7 +7527,7 @@
       <pubDate>Fri, 25 Dec 2026 20:03:55 GMT</pubDate>
       <gdacs:dateadded>Fri, 25 Dec 2026 20:03:55 GMT</gdacs:dateadded>
       <gdacs:datemodified>Thu, 31 Dec 2026 20:18:06 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Wed, 16 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -7473,7 +7581,7 @@
       <pubDate>Fri, 25 Dec 2026 12:04:50 GMT</pubDate>
       <gdacs:dateadded>Fri, 25 Dec 2026 12:04:50 GMT</gdacs:dateadded>
       <gdacs:datemodified>Wed, 30 Dec 2026 21:21:18 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 15 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -7526,8 +7634,8 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034726</link>
       <pubDate>Wed, 23 Dec 2026 16:00:57 GMT</pubDate>
       <gdacs:dateadded>Wed, 23 Dec 2026 16:00:57 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:11:57 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:13:02 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 20 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -7580,8 +7688,8 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034717</link>
       <pubDate>Wed, 23 Dec 2026 12:01:26 GMT</pubDate>
       <gdacs:dateadded>Wed, 23 Dec 2026 12:01:26 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:13:44 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:14:16 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>1</gdacs:durationinweek>
@@ -7635,7 +7743,7 @@
       <pubDate>Tue, 22 Dec 2026 16:08:05 GMT</pubDate>
       <gdacs:dateadded>Tue, 22 Dec 2026 16:08:05 GMT</gdacs:dateadded>
       <gdacs:datemodified>Mon, 28 Dec 2026 20:10:39 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -7689,7 +7797,7 @@
       <pubDate>Tue, 22 Dec 2026 16:07:41 GMT</pubDate>
       <gdacs:dateadded>Tue, 22 Dec 2026 16:07:41 GMT</gdacs:dateadded>
       <gdacs:datemodified>Mon, 28 Dec 2026 20:10:45 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -7742,8 +7850,8 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034644</link>
       <pubDate>Sat, 19 Dec 2026 16:01:15 GMT</pubDate>
       <gdacs:dateadded>Sat, 19 Dec 2026 16:01:15 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:14:45 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:18:01 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 17 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -7797,7 +7905,7 @@
       <pubDate>Sat, 19 Dec 2026 12:09:23 GMT</pubDate>
       <gdacs:dateadded>Sat, 19 Dec 2026 12:09:23 GMT</gdacs:dateadded>
       <gdacs:datemodified>Wed, 30 Dec 2026 21:20:17 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 15 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -7851,7 +7959,7 @@
       <pubDate>Thu, 17 Dec 2026 04:03:13 GMT</pubDate>
       <gdacs:dateadded>Thu, 17 Dec 2026 04:03:13 GMT</gdacs:dateadded>
       <gdacs:datemodified>Mon, 28 Dec 2026 20:10:04 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Mon, 28 Dec 2026 00:00:00 GMT</gdacs:todate>
       <gdacs:durationinweek>2</gdacs:durationinweek>
@@ -7905,7 +8013,7 @@
       <pubDate>Mon, 28 Dec 2026 00:28:22 GMT</pubDate>
       <gdacs:dateadded>Mon, 28 Dec 2026 00:28:22 GMT</gdacs:dateadded>
       <gdacs:datemodified>Mon, 28 Dec 2026 00:28:22 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 22:30:36 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 22:30:36 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -7959,7 +8067,7 @@
       <pubDate>Sun, 27 Dec 2026 22:26:40 GMT</pubDate>
       <gdacs:dateadded>Sun, 27 Dec 2026 22:26:40 GMT</gdacs:dateadded>
       <gdacs:datemodified>Sun, 27 Dec 2026 22:51:42 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 22:11:39 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 22:11:39 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -8013,7 +8121,7 @@
       <pubDate>Sun, 27 Dec 2026 22:17:32 GMT</pubDate>
       <gdacs:dateadded>Sun, 27 Dec 2026 22:17:32 GMT</gdacs:dateadded>
       <gdacs:datemodified>Sun, 27 Dec 2026 22:44:24 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 22:04:06 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 22:04:06 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -8067,7 +8175,7 @@
       <pubDate>Sun, 27 Dec 2026 22:04:19 GMT</pubDate>
       <gdacs:dateadded>Sun, 27 Dec 2026 22:04:19 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 29 Dec 2026 02:04:09 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 21:43:33 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 21:43:33 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -8121,7 +8229,7 @@
       <pubDate>Sun, 27 Dec 2026 22:02:19 GMT</pubDate>
       <gdacs:dateadded>Sun, 27 Dec 2026 22:02:19 GMT</gdacs:dateadded>
       <gdacs:datemodified>Tue, 29 Dec 2026 02:04:51 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 21:40:07 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 21:40:07 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -8175,7 +8283,7 @@
       <pubDate>Mon, 28 Dec 2026 22:19:50 GMT</pubDate>
       <gdacs:dateadded>Mon, 28 Dec 2026 22:19:50 GMT</gdacs:dateadded>
       <gdacs:datemodified>Mon, 28 Dec 2026 22:19:50 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 27 Dec 2026 21:34:03 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 21:34:03 GMT</gdacs:todate>
       <gdacs:durationinweek>0</gdacs:durationinweek>
@@ -9146,7 +9254,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104216</link>
       <pubDate>Fri, 09 Oct 2026 06:06:33 GMT</pubDate>
       <gdacs:dateadded>Fri, 09 Oct 2026 06:06:33 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 12:23:20 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Thu, 31 Dec 2026 23:19:11 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 01 Oct 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 01:00:00 GMT</gdacs:todate>
@@ -9200,7 +9308,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104167</link>
       <pubDate>Thu, 17 Sep 2026 10:54:34 GMT</pubDate>
       <gdacs:dateadded>Thu, 17 Sep 2026 10:54:34 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 12:38:35 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Thu, 31 Dec 2026 23:40:10 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 15 Sep 2026 01:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 01:00:00 GMT</gdacs:todate>
@@ -9252,9 +9360,9 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034765</link>
-      <pubDate>Thu, 31 Dec 2026 20:11:23 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:11:23 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:11:22 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:12:35 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:12:35 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:12:34 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 21 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -9306,9 +9414,9 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034763</link>
-      <pubDate>Thu, 31 Dec 2026 20:06:53 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:06:53 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:06:52 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:08:17 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:08:17 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:08:15 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -9362,7 +9470,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034758</link>
       <pubDate>Sun, 27 Dec 2026 12:02:07 GMT</pubDate>
       <gdacs:dateadded>Sun, 27 Dec 2026 12:02:07 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:12:37 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:12:56 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 20 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -9470,7 +9578,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034754</link>
       <pubDate>Sat, 26 Dec 2026 16:00:43 GMT</pubDate>
       <gdacs:dateadded>Sat, 26 Dec 2026 16:00:43 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:07:41 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:09:14 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 24 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -9524,7 +9632,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034747</link>
       <pubDate>Fri, 25 Dec 2026 16:01:27 GMT</pubDate>
       <gdacs:dateadded>Fri, 25 Dec 2026 16:01:27 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:13:35 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:14:32 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -9578,7 +9686,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034740</link>
       <pubDate>Fri, 25 Dec 2026 04:01:14 GMT</pubDate>
       <gdacs:dateadded>Fri, 25 Dec 2026 04:01:14 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:12:09 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:12:40 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 20 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -9632,7 +9740,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034739</link>
       <pubDate>Fri, 25 Dec 2026 12:00:31 GMT</pubDate>
       <gdacs:dateadded>Fri, 25 Dec 2026 12:00:31 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:11:35 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:12:30 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 21 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -9686,7 +9794,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034736</link>
       <pubDate>Thu, 24 Dec 2026 16:01:59 GMT</pubDate>
       <gdacs:dateadded>Thu, 24 Dec 2026 16:01:59 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:14:20 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:16:27 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 18 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -9902,7 +10010,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034626</link>
       <pubDate>Sat, 19 Dec 2026 04:01:04 GMT</pubDate>
       <gdacs:dateadded>Sat, 19 Dec 2026 04:01:04 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:14:59 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:18:15 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 17 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sun, 27 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -10602,9 +10710,9 @@
       <enclosure type="image/png" length="1" url="" />
       <gdacs:temporary>false</gdacs:temporary>
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034759</link>
-      <pubDate>Thu, 31 Dec 2026 20:13:01 GMT</pubDate>
-      <gdacs:dateadded>Thu, 31 Dec 2026 20:13:01 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:13:00 GMT</gdacs:datemodified>
+      <pubDate>Fri, 01 Jan 2027 00:14:29 GMT</pubDate>
+      <gdacs:dateadded>Fri, 01 Jan 2027 00:14:29 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:14:29 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -10712,7 +10820,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034746</link>
       <pubDate>Fri, 25 Dec 2026 16:00:33 GMT</pubDate>
       <gdacs:dateadded>Fri, 25 Dec 2026 16:00:33 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:11:40 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:12:22 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Mon, 21 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -10766,7 +10874,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034742</link>
       <pubDate>Fri, 25 Dec 2026 04:01:28 GMT</pubDate>
       <gdacs:dateadded>Fri, 25 Dec 2026 04:01:28 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:13:39 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:14:24 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -10820,7 +10928,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034741</link>
       <pubDate>Fri, 25 Dec 2026 00:01:44 GMT</pubDate>
       <gdacs:dateadded>Fri, 25 Dec 2026 00:01:44 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:13:17 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:14:39 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -10874,7 +10982,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034738</link>
       <pubDate>Fri, 25 Dec 2026 00:00:49 GMT</pubDate>
       <gdacs:dateadded>Fri, 25 Dec 2026 00:00:49 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:09:31 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:11:17 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Tue, 22 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -10928,7 +11036,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034735</link>
       <pubDate>Sat, 26 Dec 2026 12:01:59 GMT</pubDate>
       <gdacs:dateadded>Sat, 26 Dec 2026 12:01:59 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:13:06 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:13:56 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -10982,7 +11090,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034734</link>
       <pubDate>Fri, 25 Dec 2026 12:00:57 GMT</pubDate>
       <gdacs:dateadded>Fri, 25 Dec 2026 12:00:57 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:12:42 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:13:09 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 20 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -11036,7 +11144,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034729</link>
       <pubDate>Wed, 23 Dec 2026 20:01:28 GMT</pubDate>
       <gdacs:dateadded>Wed, 23 Dec 2026 20:01:28 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:14:31 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:14:56 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Fri, 18 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -11090,7 +11198,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034725</link>
       <pubDate>Wed, 23 Dec 2026 16:00:47 GMT</pubDate>
       <gdacs:dateadded>Wed, 23 Dec 2026 16:00:47 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:12:03 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:12:49 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sun, 20 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -11144,7 +11252,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034718</link>
       <pubDate>Tue, 22 Dec 2026 20:01:04 GMT</pubDate>
       <gdacs:dateadded>Tue, 22 Dec 2026 20:01:04 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:13:23 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:14:43 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Sat, 19 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -11252,7 +11360,7 @@
       <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034691</link>
       <pubDate>Tue, 22 Dec 2026 04:01:34 GMT</pubDate>
       <gdacs:dateadded>Tue, 22 Dec 2026 04:01:34 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:16:32 GMT</gdacs:datemodified>
+      <gdacs:datemodified>Fri, 01 Jan 2027 00:16:40 GMT</gdacs:datemodified>
       <gdacs:iscurrent>false</gdacs:iscurrent>
       <gdacs:fromdate>Thu, 17 Dec 2026 00:00:00 GMT</gdacs:fromdate>
       <gdacs:todate>Sat, 26 Dec 2026 00:00:00 GMT</gdacs:todate>
@@ -12000,707 +12108,5 @@
         </gdacs:resource>
       </gdacs:resources>
     </item>
-    <item>
-      <title>Green earthquake (Magnitude 4.8M, Depth:10km) in South Africa 25/12/2026 02:47 UTC, 1.3 million in 100km.</title>
-      <description>On 12/25/2026 2:47:09 AM, an earthquake occurred in South Africa potentially affecting 1.3 million in 100km. The earthquake had Magnitude 4.8M, Depth:10km.</description>
-      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1754352_1.png" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1584266</link>
-      <pubDate>Fri, 25 Dec 2026 03:10:33 GMT</pubDate>
-      <gdacs:dateadded>Fri, 25 Dec 2026 03:10:33 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 03:27:22 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 25 Dec 2026 02:47:09 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 25 Dec 2026 02:47:09 GMT</gdacs:todate>
-      <gdacs:durationinweek>0</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>EQ1</dc:subject>
-      <guid isPermaLink="false">EQ1584266</guid>
-      <geo:Point>
-        <geo:lat>-27.0567</geo:lat>
-        <geo:long>26.5181</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>22.5181 30.5181 -31.0567 -23.0567</gdacs:bbox>
-      <georss:point>-27.0567 26.5181</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1584266/cap_1584266.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
-      <gdacs:version>1</gdacs:version>
-      <gdacs:eventtype>EQ</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>0</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1584266</gdacs:eventid>
-      <gdacs:episodeid>1754352</gdacs:episodeid>
-      <gdacs:calculationtype>earthquakeonly</gdacs:calculationtype>
-      <gdacs:severity unit="M" value="4.8">Magnitude 4.8M, Depth:10km</gdacs:severity>
-      <gdacs:population unit="in MMI VI" value="1767">2 thousand in MMI VI</gdacs:population>
-      <gdacs:vulnerability value="5.01535213120674" />
-      <gdacs:iso3>ZAF</gdacs:iso3>
-      <gdacs:country>South Africa</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/EQ/1584266/rss_1584266.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green flood alert in Republic of Congo</title>
-      <description>On 23/12/2026, a flood started in Republic of Congo, lasting until 25/12/2026 (last update). The flood caused 5 deaths and 1500 displaced .</description>
-      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2026_1104342.png" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104342</link>
-      <pubDate>Wed, 30 Dec 2026 08:28:12 GMT</pubDate>
-      <gdacs:dateadded>Wed, 30 Dec 2026 08:28:12 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Wed, 30 Dec 2026 08:28:10 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Wed, 23 Dec 2026 01:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 25 Dec 2026 01:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>0</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>FL1</dc:subject>
-      <guid isPermaLink="false">FL1104342</guid>
-      <geo:Point>
-        <geo:lat>-4.2694407</geo:lat>
-        <geo:long>15.2712256</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>11.2712256 19.2712256 -8.2694407 -0.2694407</gdacs:bbox>
-      <georss:point>-4.2694407 15.2712256</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/FL/1104342/cap_1104342.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/FL.png</gdacs:icon>
-      <gdacs:version>1</gdacs:version>
-      <gdacs:eventtype>FL</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1104342</gdacs:eventid>
-      <gdacs:episodeid>1</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="" value="0">Magnitude 0 </gdacs:severity>
-      <gdacs:population unit="Population Affected" value="5">5 deaths and 1500 displaced </gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>COG</gdacs:iso3>
-      <gdacs:country>Republic of Congo</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/FL/1104342/rss_1104342.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Brazil</title>
-      <description>On 23/12/2026, a forest fire started in Brazil,  until 25/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034748</link>
-      <pubDate>Fri, 25 Dec 2026 20:00:24 GMT</pubDate>
-      <gdacs:dateadded>Fri, 25 Dec 2026 20:00:24 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 26 Dec 2026 08:00:26 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Wed, 23 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>0</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034748</guid>
-      <geo:Point>
-        <geo:lat>-1.7249293965096666</geo:lat>
-        <geo:long>-52.370323021555343</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-56.3703230215553 -48.3703230215553 -5.72492939650967 2.27507060349033</gdacs:bbox>
-      <georss:point>-1.7249293965096666 -52.370323021555343</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034748/cap_1034748.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034748</gdacs:eventid>
-      <gdacs:episodeid>2</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5460">Green impact for forestfire in 5460 ha</gdacs:severity>
-      <gdacs:population unit="" value="117">117 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>BRA</gdacs:iso3>
-      <gdacs:country>Brazil</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034748/rss_1034748.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Central African Republic, Chad</title>
-      <description>On 18/12/2026, a forest fire started in Central African Republic, Chad,  until 25/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034743</link>
-      <pubDate>Fri, 25 Dec 2026 16:02:20 GMT</pubDate>
-      <gdacs:dateadded>Fri, 25 Dec 2026 16:02:20 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:14:38 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 18 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034743</guid>
-      <geo:Point>
-        <geo:lat>7.7688872736165342</geo:lat>
-        <geo:long>17.36630179466216</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>13.3663017946622 21.3663017946622 3.76888727361653 11.7688872736165</gdacs:bbox>
-      <georss:point>7.7688872736165342 17.36630179466216</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034743/cap_1034743.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034743</gdacs:eventid>
-      <gdacs:episodeid>2</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5699">Green impact for forestfire in 5699 ha</gdacs:severity>
-      <gdacs:population unit="" value="72">72 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CAF</gdacs:iso3>
-      <gdacs:country>Central African Republic, Chad</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034743/rss_1034743.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Côte d'Ivoire</title>
-      <description>On 15/12/2026, a forest fire started in Côte d'Ivoire,  until 25/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034733</link>
-      <pubDate>Thu, 24 Dec 2026 16:05:26 GMT</pubDate>
-      <gdacs:dateadded>Thu, 24 Dec 2026 16:05:26 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Wed, 30 Dec 2026 21:21:40 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Tue, 15 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034733</guid>
-      <geo:Point>
-        <geo:lat>9.18716373758976</geo:lat>
-        <geo:long>-4.0591527753666075</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-8.05915277536661 -0.0591527753666075 5.18716373758976 13.1871637375898</gdacs:bbox>
-      <georss:point>9.18716373758976 -4.0591527753666075</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034733/cap_1034733.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034733</gdacs:eventid>
-      <gdacs:episodeid>3</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="5957">Green impact for forestfire in 5957 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CIV</gdacs:iso3>
-      <gdacs:country>Côte d'Ivoire</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034733/rss_1034733.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Nigeria</title>
-      <description>On 14/12/2026, a forest fire started in Nigeria,  until 25/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034732</link>
-      <pubDate>Wed, 23 Dec 2026 20:05:56 GMT</pubDate>
-      <gdacs:dateadded>Wed, 23 Dec 2026 20:05:56 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Sat, 26 Dec 2026 16:07:21 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Mon, 14 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034732</guid>
-      <geo:Point>
-        <geo:lat>11.000932803461163</geo:lat>
-        <geo:long>5.7933978734453184</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>1.79339787344532 9.79339787344532 7.00093280346116 15.0009328034612</gdacs:bbox>
-      <georss:point>11.000932803461163 5.7933978734453184</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034732/cap_1034732.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034732</gdacs:eventid>
-      <gdacs:episodeid>5</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="9887">Green impact for forestfire in 9887 ha</gdacs:severity>
-      <gdacs:population unit="" value="3747">3747 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>NGA</gdacs:iso3>
-      <gdacs:country>Nigeria</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034732/rss_1034732.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Central African Republic</title>
-      <description>On 18/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034731</link>
-      <pubDate>Thu, 24 Dec 2026 00:01:51 GMT</pubDate>
-      <gdacs:dateadded>Thu, 24 Dec 2026 00:01:51 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 31 Dec 2026 20:14:15 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Fri, 18 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034731</guid>
-      <geo:Point>
-        <geo:lat>7.5150291748156857</geo:lat>
-        <geo:long>24.425670452939631</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>20.4256704529396 28.4256704529396 3.51502917481569 11.5150291748157</gdacs:bbox>
-      <georss:point>7.5150291748156857 24.425670452939631</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034731/cap_1034731.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034731</gdacs:eventid>
-      <gdacs:episodeid>7</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="15863">Green impact for forestfire in 15863 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CAF</gdacs:iso3>
-      <gdacs:country>Central African Republic</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034731/rss_1034731.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Central African Republic</title>
-      <description>On 15/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034719</link>
-      <pubDate>Wed, 23 Dec 2026 00:04:56 GMT</pubDate>
-      <gdacs:dateadded>Wed, 23 Dec 2026 00:04:56 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Wed, 30 Dec 2026 21:21:26 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Tue, 15 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034719</guid>
-      <geo:Point>
-        <geo:lat>7.3834033704344284</geo:lat>
-        <geo:long>20.218829818606494</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>16.2188298186065 24.2188298186065 3.38340337043443 11.3834033704344</gdacs:bbox>
-      <georss:point>7.3834033704344284 20.218829818606494</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034719/cap_1034719.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034719</gdacs:eventid>
-      <gdacs:episodeid>6</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="7725">Green impact for forestfire in 7725 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CAF</gdacs:iso3>
-      <gdacs:country>Central African Republic</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034719/rss_1034719.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Brazil</title>
-      <description>On 10/12/2026, a forest fire started in Brazil,  until 25/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034700</link>
-      <pubDate>Tue, 22 Dec 2026 00:13:32 GMT</pubDate>
-      <gdacs:dateadded>Tue, 22 Dec 2026 00:13:32 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Fri, 25 Dec 2026 20:16:16 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Thu, 10 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034700</guid>
-      <geo:Point>
-        <geo:lat>1.5588110895220477</geo:lat>
-        <geo:long>-60.568561594040368</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>-64.5685615940404 -56.5685615940404 -2.44118891047795 5.55881108952205</gdacs:bbox>
-      <georss:point>1.5588110895220477 -60.568561594040368</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034700/cap_1034700.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034700</gdacs:eventid>
-      <gdacs:episodeid>10</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="7127">Green impact for forestfire in 7127 ha</gdacs:severity>
-      <gdacs:population unit="" value="6">6 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>BRA</gdacs:iso3>
-      <gdacs:country>Brazil</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034700/rss_1034700.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Nigeria</title>
-      <description>On 13/12/2026, a forest fire started in Nigeria,  until 25/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034657</link>
-      <pubDate>Sun, 20 Dec 2026 04:21:42 GMT</pubDate>
-      <gdacs:dateadded>Sun, 20 Dec 2026 04:21:42 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Mon, 28 Dec 2026 20:11:01 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034657</guid>
-      <geo:Point>
-        <geo:lat>8.2770833270297377</geo:lat>
-        <geo:long>5.14673275675916</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>1.14673275675916 9.14673275675916 4.27708332702974 12.2770833270297</gdacs:bbox>
-      <georss:point>8.2770833270297377 5.14673275675916</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034657/cap_1034657.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034657</gdacs:eventid>
-      <gdacs:episodeid>7</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="8120">Green impact for forestfire in 8120 ha</gdacs:severity>
-      <gdacs:population unit="" value="204">204 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>NGA</gdacs:iso3>
-      <gdacs:country>Nigeria</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034657/rss_1034657.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in Central African Republic, Chad</title>
-      <description>On 13/12/2026, a forest fire started in Central African Republic, Chad,  until 25/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034650</link>
-      <pubDate>Sat, 19 Dec 2026 16:13:29 GMT</pubDate>
-      <gdacs:dateadded>Sat, 19 Dec 2026 16:13:29 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Mon, 28 Dec 2026 20:10:25 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Sun, 13 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>2</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034650</guid>
-      <geo:Point>
-        <geo:lat>8.400780307082961</geo:lat>
-        <geo:long>18.557013961307923</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>14.5570139613079 22.5570139613079 4.40078030708296 12.400780307083</gdacs:bbox>
-      <georss:point>8.400780307082961 18.557013961307923</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034650/cap_1034650.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034650</gdacs:eventid>
-      <gdacs:episodeid>11</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="12946">Green impact for forestfire in 12946 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>CAF</gdacs:iso3>
-      <gdacs:country>Central African Republic, Chad</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034650/rss_1034650.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green forest fire notification in South Sudan, Central African Republic</title>
-      <description>On 15/12/2026, a forest fire started in South Sudan, Central African Republic,  until 25/12/2026.</description>
-      <enclosure type="image/png" length="1" url="" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034616</link>
-      <pubDate>Fri, 18 Dec 2026 16:03:34 GMT</pubDate>
-      <gdacs:dateadded>Fri, 18 Dec 2026 16:03:34 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Wed, 30 Dec 2026 21:21:36 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Tue, 15 Dec 2026 00:00:00 GMT</gdacs:fromdate>
-      <gdacs:todate>Fri, 25 Dec 2026 00:00:00 GMT</gdacs:todate>
-      <gdacs:durationinweek>1</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>WF1</dc:subject>
-      <guid isPermaLink="false">WF1034616</guid>
-      <geo:Point>
-        <geo:lat>6.5987240054244092</geo:lat>
-        <geo:long>26.535193110819478</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>22.5351931108195 30.5351931108195 2.59872400542441 10.5987240054244</gdacs:bbox>
-      <georss:point>6.5987240054244092 26.535193110819478</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034616/cap_1034616.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
-      <gdacs:version>0</gdacs:version>
-      <gdacs:eventtype>WF</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>1</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1034616</gdacs:eventid>
-      <gdacs:episodeid>22</gdacs:episodeid>
-      <gdacs:calculationtype />
-      <gdacs:severity unit="ha" value="24928">Green impact for forestfire in 24928 ha</gdacs:severity>
-      <gdacs:population unit="" value="0">0 people affected in the area</gdacs:population>
-      <gdacs:vulnerability value="0" />
-      <gdacs:iso3>SSD</gdacs:iso3>
-      <gdacs:country>South Sudan, Central African Republic</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/WF/1034616/rss_1034616.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
-    <item>
-      <title>Green earthquake (Magnitude 4.8M, Depth:106.938km) in Japan 24/12/2026 23:00 UTC, 39.6 million in 100km.</title>
-      <description>On 12/24/2026 11:00:23 PM, an earthquake occurred in Japan potentially affecting 39.6 million in 100km. The earthquake had Magnitude 4.8M, Depth:106.938km.</description>
-      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1754322_1.png" />
-      <gdacs:temporary>false</gdacs:temporary>
-      <link>http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1584235</link>
-      <pubDate>Thu, 24 Dec 2026 23:43:26 GMT</pubDate>
-      <gdacs:dateadded>Thu, 24 Dec 2026 23:43:26 GMT</gdacs:dateadded>
-      <gdacs:datemodified>Thu, 24 Dec 2026 23:43:26 GMT</gdacs:datemodified>
-      <gdacs:iscurrent>false</gdacs:iscurrent>
-      <gdacs:fromdate>Thu, 24 Dec 2026 23:00:23 GMT</gdacs:fromdate>
-      <gdacs:todate>Thu, 24 Dec 2026 23:00:23 GMT</gdacs:todate>
-      <gdacs:durationinweek>0</gdacs:durationinweek>
-      <gdacs:year>2026</gdacs:year>
-      <dc:subject>EQ1</dc:subject>
-      <guid isPermaLink="false">EQ1584235</guid>
-      <geo:Point>
-        <geo:lat>35.4465</geo:lat>
-        <geo:long>139.4503</geo:long>
-      </geo:Point>
-      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
-      <gdacs:bbox>135.4503 143.4503 31.4465 39.4465</gdacs:bbox>
-      <georss:point>35.4465 139.4503</georss:point>
-      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1584235/cap_1584235.xml</gdacs:cap>
-      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
-      <gdacs:version>1</gdacs:version>
-      <gdacs:eventtype>EQ</gdacs:eventtype>
-      <gdacs:alertlevel>Green</gdacs:alertlevel>
-      <gdacs:alertscore>0</gdacs:alertscore>
-      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
-      <gdacs:episodealertscore>1</gdacs:episodealertscore>
-      <gdacs:eventname />
-      <gdacs:eventid>1584235</gdacs:eventid>
-      <gdacs:episodeid>1754322</gdacs:episodeid>
-      <gdacs:calculationtype>earthquakeonly</gdacs:calculationtype>
-      <gdacs:severity unit="M" value="4.8">Magnitude 4.8M, Depth:106.9km</gdacs:severity>
-      <gdacs:population unit="in MMI IV" value="29915211">29.9 million in MMI IV</gdacs:population>
-      <gdacs:vulnerability value="1.3145341380124" />
-      <gdacs:iso3>JPN</gdacs:iso3>
-      <gdacs:country>Japan</gdacs:country>
-      <gdacs:glide />
-      <gdacs:mapimage />
-      <gdacs:maplink />
-      <gdacs:gtsimage />
-      <gdacs:gtslink />
-      <gdacs:resources>
-        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="http://www.gdacs.org//datareport/resources/EQ/1584235/rss_1584235.xml" type="rss">
-          <gdacs:title>Event in rss format</gdacs:title>
-          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
-          <gdacs:acknowledgements>Copyright notice: European Union (CC BY 4.0), reuse is allowed, provided appropriate credit to GDACS is given.</gdacs:acknowledgements>
-          <gdacs:accesslevel>Public</gdacs:accesslevel>
-        </gdacs:resource>
-      </gdacs:resources>
-    </item>
   </channel>
-</rss><!--End 12/31/2026 10:33:16 PM-->
+</rss><!--End 1/1/2027 3:11:44 AM-->
